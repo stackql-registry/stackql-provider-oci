@@ -11,8 +11,9 @@ keywords:
   - cloud inventory
 description: Query, deploy and manage Oracle Cloud Infrastructure resources using SQL
 custom_edit_url: null
-image: /img/stackql-cover.png
+image: /img/stackql-oci-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';
