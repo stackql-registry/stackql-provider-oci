@@ -117,7 +117,10 @@ const BIN = findStackqlBin();
 function runStackql(query, { auth, registryRoot, extraEnv = {} }) {
   // file://C:/... (forward slashes, no third slash) is the form the Windows
   // binary resolves; POSIX paths already start with a slash and are unchanged.
-  const registry = JSON.stringify({ url: `file://${registryRoot.replace(/\\/g, '/')}`, verifyConfig: { nopVerify: true } });
+  // stackql v1 resolves a file registry's documents from localDocRoot; without
+  // it the engine looks under the approot and finds no oci provider
+  const registryPath = registryRoot.replace(/\\/g, '/');
+  const registry = JSON.stringify({ url: `file://${registryPath}`, localDocRoot: registryPath, verifyConfig: { nopVerify: true } });
   const res = spawnSync(BIN, [
     'exec', query,
     `--registry=${registry}`,
