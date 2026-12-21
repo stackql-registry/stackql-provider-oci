@@ -6,6 +6,10 @@
 //    vendor placeholder hosts. The {region} variable defaults to
 //    us-ashburn-1 and resolves from OCI_REGION via x-stackQL-envVar
 //    (WHERE-supplied value -> env var -> default; any-sdk v0.5.4-alpha01).
+//    stackql v1 (omnisdk) applies no OpenAPI default to a variable that
+//    declares an environment source, so the fallback is declared as the
+//    default key of a one-entry x-stackQL-envVarSelector; without it every
+//    query fails while OCI_REGION is unset.
 //
 // 2. pagination - service-level x-stackQL-config for the OCI convention
 //    (`page` request query parameter, `opc-next-page` response header),
@@ -108,7 +112,8 @@ function serversBlockFor(entry) {
         region: {
           default: REGION_DEFAULT,
           description: 'OCI region identifier (e.g. us-ashburn-1, ap-sydney-1); resolves from OCI_REGION when not supplied in the query.',
-          'x-stackQL-envVar': REGION_ENV_VAR
+          'x-stackQL-envVar': REGION_ENV_VAR,
+          'x-stackQL-envVarSelector': { default: REGION_DEFAULT, values: { [REGION_DEFAULT]: REGION_DEFAULT } }
         }
       }
     }
