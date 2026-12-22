@@ -137,7 +137,7 @@ One-off patch information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-An Oracle one-off patch for a specified database version.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An Oracle one-off patch for a specified database version.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -253,49 +253,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-oneoffPatchId"><code>oneoffPatchId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified one-off patch.&lt;br /&gt;</td>
+    <td>Gets information about the specified one-off patch.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists one-off patches in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists one-off patches in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-dbVersion"><code>dbVersion</code></a>, <a href="#parameter-releaseUpdate"><code>releaseUpdate</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates one-off patch for specified database version to download.&lt;br /&gt;</td>
+    <td>Creates one-off patch for specified database version to download.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-oneoffPatchId"><code>oneoffPatchId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the properties of the specified one-off patch.&lt;br /&gt;</td>
+    <td>Updates the properties of the specified one-off patch.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-oneoffPatchId"><code>oneoffPatchId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a one-off patch.&lt;br /&gt;</td>
+    <td>Deletes a one-off patch.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-oneoffPatchId"><code>oneoffPatchId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the one-off patch to the specified compartment.&lt;br /&gt;</td>
+    <td>Move the one-off patch to the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#download_oneoff_patch"><CopyableCode code="download_oneoff_patch" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-oneoffPatchId"><code>oneoffPatchId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Download one-off patch.&lt;br /&gt;</td>
+    <td>Download one-off patch.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -387,7 +387,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified one-off patch.&lt;br /&gt;
+Gets information about the specified one-off patch.<br />
 
 ```sql
 SELECT
@@ -416,7 +416,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists one-off patches in the specified compartment.&lt;br /&gt;
+Lists one-off patches in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -463,7 +463,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates one-off patch for specified database version to download.&lt;br /&gt;
+Creates one-off patch for specified database version to download.<br />
 
 ```sql
 INSERT INTO oci.database.oneoff_patches (
@@ -564,20 +564,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the properties of the specified one-off patch.&lt;br /&gt;
+Updates the properties of the specified one-off patch.<br />
 
 ```sql
-UPDATE oci.database.oneoff_patches
+REPLACE oci.database.oneoff_patches
 SET 
 definedTags = '{{ definedTags }}',
 freeformTags = '{{ freeformTags }}'
@@ -618,7 +618,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes a one-off patch.&lt;br /&gt;
+Deletes a one-off patch.<br />
 
 ```sql
 DELETE FROM oci.database.oneoff_patches
@@ -643,7 +643,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Move the one-off patch to the specified compartment.&lt;br /&gt;
+Move the one-off patch to the specified compartment.<br />
 
 ```sql
 EXEC oci.database.oneoff_patches.change_compartment 
@@ -661,7 +661,7 @@ EXEC oci.database.oneoff_patches.change_compartment
 </TabItem>
 <TabItem value="download_oneoff_patch">
 
-Download one-off patch.&lt;br /&gt;
+Download one-off patch.<br />
 
 ```sql
 EXEC oci.database.oneoff_patches.download_oneoff_patch 

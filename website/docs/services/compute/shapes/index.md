@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A compute instance shape that can be used in &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance).&lt;br /&gt;For more information, see &#91;Overview of the Compute Service&#93;(/iaas/Content/Compute/Concepts/computeoverview.htm) and&lt;br /&gt;&#91;Compute Shapes&#93;(/iaas/Content/Compute/References/computeshapes.htm).&lt;br /&gt;
+A compute instance shape that can be used in &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance).<br />For more information, see &#91;Overview of the Compute Service&#93;(/iaas/Content/Compute/Concepts/computeoverview.htm) and<br />&#91;Compute Shapes&#93;(/iaas/Content/Compute/References/computeshapes.htm).<br />
 
 <table>
 <thead>
@@ -231,7 +231,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-shape"><code>shape</code></a></td>
-    <td>Lists the shapes that can be used to launch an instance within the specified compartment. You can&lt;br /&gt;filter the list by compatibility with a specific image.&lt;br /&gt;</td>
+    <td>Lists the shapes that can be used to launch an instance within the specified compartment. You can<br />filter the list by compatibility with a specific image.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_image_shape_compatibility_entry"><CopyableCode code="remove_image_shape_compatibility_entry" /></a></td>
@@ -321,7 +321,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the shapes that can be used to launch an instance within the specified compartment. You can&lt;br /&gt;filter the list by compatibility with a specific image.&lt;br /&gt;
+Lists the shapes that can be used to launch an instance within the specified compartment. You can<br />filter the list by compatibility with a specific image.<br />
 
 ```sql
 SELECT

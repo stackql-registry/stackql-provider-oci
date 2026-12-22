@@ -177,7 +177,7 @@ The database backup information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A database backup.&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A database backup.<br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -340,18 +340,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-shapeFamily"><code>shapeFamily</code></a>, <a href="#parameter-version"><code>version</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-timeExpiryScheduledGreaterThanOrEqualTo"><code>timeExpiryScheduledGreaterThanOrEqualTo</code></a>, <a href="#parameter-timeExpiryScheduledLessThan"><code>timeExpiryScheduledLessThan</code></a>, <a href="#parameter-backupDestinationType"><code>backupDestinationType</code></a></td>
-    <td>Gets a list of backups based on the `databaseId` or `compartmentId` specified. Either one of these query parameters must be provided.&lt;br /&gt;</td>
+    <td>Gets a list of backups based on the `databaseId` or `compartmentId` specified. Either one of these query parameters must be provided.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new backup in the specified database based on the request parameters you provide. If you previously used RMAN or dbcli to configure backups and then you switch to using the Console or the API for backups, a new backup configuration is created and associated with your database. This means that you can no longer rely on your previously configured unmanaged backups to work.&lt;br /&gt;</td>
+    <td>Creates a new backup in the specified database based on the request parameters you provide. If you previously used RMAN or dbcli to configure backups and then you switch to using the Console or the API for backups, a new backup configuration is created and associated with your database. This means that you can no longer rely on your previously configured unmanaged backups to work.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-backupId"><code>backupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates database backup details.</td>
@@ -509,7 +509,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of backups based on the `databaseId` or `compartmentId` specified. Either one of these query parameters must be provided.&lt;br /&gt;
+Gets a list of backups based on the `databaseId` or `compartmentId` specified. Either one of these query parameters must be provided.<br />
 
 ```sql
 SELECT
@@ -567,7 +567,7 @@ AND backupDestinationType = '{{ backupDestinationType }}'
 >
 <TabItem value="create">
 
-Creates a new backup in the specified database based on the request parameters you provide. If you previously used RMAN or dbcli to configure backups and then you switch to using the Console or the API for backups, a new backup configuration is created and associated with your database. This means that you can no longer rely on your previously configured unmanaged backups to work.&lt;br /&gt;
+Creates a new backup in the specified database based on the request parameters you provide. If you previously used RMAN or dbcli to configure backups and then you switch to using the Console or the API for backups, a new backup configuration is created and associated with your database. This means that you can no longer rely on your previously configured unmanaged backups to work.<br />
 
 ```sql
 INSERT INTO oci.database.backups (
@@ -647,20 +647,20 @@ version
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates database backup details.
 
 ```sql
-UPDATE oci.database.backups
+REPLACE oci.database.backups
 SET 
 retentionPeriodInDays = {{ retentionPeriodInDays }},
 retentionPeriodInYears = {{ retentionPeriodInYears }}

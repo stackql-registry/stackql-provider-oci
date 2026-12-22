@@ -215,7 +215,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns a list of all the EKMS private endpoints in the specified compartment.&lt;br /&gt;</td>
+    <td>Returns a list of all the EKMS private endpoints in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
@@ -225,8 +225,8 @@ The following methods are available for this resource:
     <td>Create a new EKMS private endpoint used to connect to external key manager system</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ekmsPrivateEndpointId"><code>ekmsPrivateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates EKMS private endpoint.</td>
@@ -345,7 +345,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a list of all the EKMS private endpoints in the specified compartment.&lt;br /&gt;
+Returns a list of all the EKMS private endpoints in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -485,20 +485,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates EKMS private endpoint.
 
 ```sql
-UPDATE oci.kms.ekms_private_endpoints
+REPLACE oci.kms.ekms_private_endpoints
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

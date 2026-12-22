@@ -223,35 +223,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-scheduleId"><code>scheduleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the saved schedule.&lt;br /&gt;</td>
+    <td>Returns the saved schedule.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-name"><code>name</code></a></td>
-    <td>Returns the saved schedule list.&lt;br /&gt;</td>
+    <td>Returns the saved schedule list.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-resultLocation"><code>resultLocation</code></a>, <a href="#parameter-scheduleRecurrences"><code>scheduleRecurrences</code></a>, <a href="#parameter-timeScheduled"><code>timeScheduled</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Returns the created schedule.&lt;br /&gt;</td>
+    <td>Returns the created schedule.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-scheduleId"><code>scheduleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update a saved schedule.&lt;br /&gt;</td>
+    <td>Update a saved schedule.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-scheduleId"><code>scheduleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Delete a saved scheduled report by the OCID.&lt;br /&gt;</td>
+    <td>Delete a saved scheduled report by the OCID.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -338,7 +338,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the saved schedule.&lt;br /&gt;
+Returns the saved schedule.<br />
 
 ```sql
 SELECT
@@ -367,7 +367,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the saved schedule list.&lt;br /&gt;
+Returns the saved schedule list.<br />
 
 ```sql
 SELECT
@@ -407,7 +407,7 @@ AND name = '{{ name }}'
 >
 <TabItem value="create">
 
-Returns the created schedule.&lt;br /&gt;
+Returns the created schedule.<br />
 
 ```sql
 INSERT INTO oci.usage.schedules (
@@ -560,20 +560,20 @@ timeScheduled
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Update a saved schedule.&lt;br /&gt;
+Update a saved schedule.<br />
 
 ```sql
-UPDATE oci.usage.schedules
+REPLACE oci.usage.schedules
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',
@@ -617,7 +617,7 @@ timeScheduled;
 >
 <TabItem value="delete">
 
-Delete a saved scheduled report by the OCID.&lt;br /&gt;
+Delete a saved scheduled report by the OCID.<br />
 
 ```sql
 DELETE FROM oci.usage.schedules

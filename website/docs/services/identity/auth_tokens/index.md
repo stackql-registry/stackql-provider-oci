@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An `AuthToken` is an Oracle-generated token string that you can use to authenticate with third-party APIs&lt;br /&gt;that do not support Oracle Cloud Infrastructure's signature-based authentication. For example, use an `AuthToken`&lt;br /&gt;to authenticate with a Swift client with the Object Storage Service.&lt;br /&gt;&lt;br /&gt;The auth token is associated with the user's Console login. Auth tokens never expire. A user can have up to two&lt;br /&gt;auth tokens at a time.&lt;br /&gt;&lt;br /&gt;**Note:** The token is always an Oracle-generated string; you can't change it to a string of your choice.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;
+An `AuthToken` is an Oracle-generated token string that you can use to authenticate with third-party APIs<br />that do not support Oracle Cloud Infrastructure's signature-based authentication. For example, use an `AuthToken`<br />to authenticate with a Swift client with the Object Storage Service.<br /><br />The auth token is associated with the user's Console login. Auth tokens never expire. A user can have up to two<br />auth tokens at a time.<br /><br />**Note:** The token is always an Oracle-generated string; you can't change it to a string of your choice.<br /><br />For more information, see &#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).<br />
 
 <table>
 <thead>
@@ -116,28 +116,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the auth tokens for the specified user. The returned object contains the token's OCID, but not&lt;br /&gt;the token itself. The actual token is returned only upon creation.&lt;br /&gt;</td>
+    <td>Lists the auth tokens for the specified user. The returned object contains the token's OCID, but not<br />the token itself. The actual token is returned only upon creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new auth token for the specified user. For information about what auth tokens are for, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the auth token (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken).&lt;br /&gt;&lt;br /&gt;Every user has permission to create an auth token for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create an auth token for any user, including themselves.&lt;br /&gt;</td>
+    <td>Creates a new auth token for the specified user. For information about what auth tokens are for, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).<br /><br />You must specify a *description* for the auth token (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken).<br /><br />Every user has permission to create an auth token for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create an auth token for any user, including themselves.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-authTokenId"><code>authTokenId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified auth token's description.&lt;br /&gt;</td>
+    <td>Updates the specified auth token's description.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-authTokenId"><code>authTokenId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified auth token for the specified user.&lt;br /&gt;</td>
+    <td>Deletes the specified auth token for the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -193,7 +193,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the auth tokens for the specified user. The returned object contains the token's OCID, but not&lt;br /&gt;the token itself. The actual token is returned only upon creation.&lt;br /&gt;
+Lists the auth tokens for the specified user. The returned object contains the token's OCID, but not<br />the token itself. The actual token is returned only upon creation.<br />
 
 ```sql
 SELECT
@@ -225,7 +225,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a new auth token for the specified user. For information about what auth tokens are for, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the auth token (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken).&lt;br /&gt;&lt;br /&gt;Every user has permission to create an auth token for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create an auth token for any user, including themselves.&lt;br /&gt;
+Creates a new auth token for the specified user. For information about what auth tokens are for, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).<br /><br />You must specify a *description* for the auth token (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken).<br /><br />Every user has permission to create an auth token for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create an auth token for any user, including themselves.<br />
 
 ```sql
 INSERT INTO oci.identity.auth_tokens (
@@ -277,20 +277,20 @@ userId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified auth token's description.&lt;br /&gt;
+Updates the specified auth token's description.<br />
 
 ```sql
-UPDATE oci.identity.auth_tokens
+REPLACE oci.identity.auth_tokens
 SET 
 description = '{{ description }}'
 WHERE 
@@ -322,7 +322,7 @@ userId;
 >
 <TabItem value="delete">
 
-Deletes the specified auth token for the specified user.&lt;br /&gt;
+Deletes the specified auth token for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.auth_tokens

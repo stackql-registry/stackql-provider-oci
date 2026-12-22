@@ -117,7 +117,7 @@ The cluster network was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Summary information for a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;
+Summary information for a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />
 
 <table>
 <thead>
@@ -198,42 +198,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets information about a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;</td>
+    <td>Gets information about a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the &#91;cluster networks with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)&lt;br /&gt;in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the &#91;cluster networks with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)<br />in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-instancePools"><code>instancePools</code></a>, <a href="#parameter-placementConfiguration"><code>placementConfiguration</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;A cluster network is a group of high performance computing (HPC), GPU, or optimized bare metal&lt;br /&gt;instances that are connected with an ultra low-latency remote direct memory access (RDMA) network.&lt;br /&gt;Cluster networks with instance pools use instance pools to manage groups of identical instances.&lt;br /&gt;&lt;br /&gt;Use cluster networks with instance pools when you want predictable capacity for a specific number of identical&lt;br /&gt;instances that are managed as a group.&lt;br /&gt;&lt;br /&gt;If you want to manage instances in the RDMA network independently of each other or use different types of instances&lt;br /&gt;in the network group, create a compute cluster by using the &#91;CreateComputeCluster&#93;(#/en/iaas/latest/ComputeCluster/CreateComputeCluster)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create a cluster network,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
+    <td>Creates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />A cluster network is a group of high performance computing (HPC), GPU, or optimized bare metal<br />instances that are connected with an ultra low-latency remote direct memory access (RDMA) network.<br />Cluster networks with instance pools use instance pools to manage groups of identical instances.<br /><br />Use cluster networks with instance pools when you want predictable capacity for a specific number of identical<br />instances that are managed as a group.<br /><br />If you want to manage instances in the RDMA network independently of each other or use different types of instances<br />in the network group, create a compute cluster by using the &#91;CreateComputeCluster&#93;(#/en/iaas/latest/ComputeCluster/CreateComputeCluster)<br />operation.<br /><br />To determine whether capacity is available for a specific shape before you create a cluster network,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;The OCID of the cluster network remains the same.&lt;br /&gt;</td>
+    <td>Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />The OCID of the cluster network remains the same.<br /></td>
 </tr>
 <tr>
     <td><a href="#terminate"><CopyableCode code="terminate" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes (terminates) a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;&lt;br /&gt;When you delete a cluster network, all of its resources are permanently deleted,&lt;br /&gt;including associated instances and instance pools.&lt;br /&gt;</td>
+    <td>Deletes (terminates) a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br /><br />When you delete a cluster network, all of its resources are permanently deleted,<br />including associated instances and instance pools.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)&lt;br /&gt;into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move a cluster network to a different compartment, associated resources such as the instances&lt;br /&gt;in the cluster network, boot volumes, and VNICs are not moved.&lt;br /&gt;</td>
+    <td>Moves a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)<br />into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move a cluster network to a different compartment, associated resources such as the instances<br />in the cluster network, boot volumes, and VNICs are not moved.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -325,7 +325,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;
+Gets information about a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />
 
 ```sql
 SELECT
@@ -349,7 +349,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the &#91;cluster networks with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)&lt;br /&gt;in the specified compartment.&lt;br /&gt;
+Lists the &#91;cluster networks with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)<br />in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;A cluster network is a group of high performance computing (HPC), GPU, or optimized bare metal&lt;br /&gt;instances that are connected with an ultra low-latency remote direct memory access (RDMA) network.&lt;br /&gt;Cluster networks with instance pools use instance pools to manage groups of identical instances.&lt;br /&gt;&lt;br /&gt;Use cluster networks with instance pools when you want predictable capacity for a specific number of identical&lt;br /&gt;instances that are managed as a group.&lt;br /&gt;&lt;br /&gt;If you want to manage instances in the RDMA network independently of each other or use different types of instances&lt;br /&gt;in the network group, create a compute cluster by using the &#91;CreateComputeCluster&#93;(#/en/iaas/latest/ComputeCluster/CreateComputeCluster)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create a cluster network,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;
+Creates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />A cluster network is a group of high performance computing (HPC), GPU, or optimized bare metal<br />instances that are connected with an ultra low-latency remote direct memory access (RDMA) network.<br />Cluster networks with instance pools use instance pools to manage groups of identical instances.<br /><br />Use cluster networks with instance pools when you want predictable capacity for a specific number of identical<br />instances that are managed as a group.<br /><br />If you want to manage instances in the RDMA network independently of each other or use different types of instances<br />in the network group, create a compute cluster by using the &#91;CreateComputeCluster&#93;(#/en/iaas/latest/ComputeCluster/CreateComputeCluster)<br />operation.<br /><br />To determine whether capacity is available for a specific shape before you create a cluster network,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br />
 
 ```sql
 INSERT INTO oci.compute.cluster_networks (
@@ -492,20 +492,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;The OCID of the cluster network remains the same.&lt;br /&gt;
+Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />The OCID of the cluster network remains the same.<br />
 
 ```sql
-UPDATE oci.compute.cluster_networks
+REPLACE oci.compute.cluster_networks
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -544,7 +544,7 @@ timeUpdated;
 >
 <TabItem value="terminate">
 
-Deletes (terminates) a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;&lt;br /&gt;When you delete a cluster network, all of its resources are permanently deleted,&lt;br /&gt;including associated instances and instance pools.&lt;br /&gt;
+Deletes (terminates) a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br /><br />When you delete a cluster network, all of its resources are permanently deleted,<br />including associated instances and instance pools.<br />
 
 ```sql
 DELETE FROM oci.compute.cluster_networks
@@ -567,7 +567,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)&lt;br /&gt;into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move a cluster network to a different compartment, associated resources such as the instances&lt;br /&gt;in the cluster network, boot volumes, and VNICs are not moved.&lt;br /&gt;
+Moves a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm)<br />into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move a cluster network to a different compartment, associated resources such as the instances<br />in the cluster network, boot volumes, and VNICs are not moved.<br />
 
 ```sql
 EXEC oci.compute.cluster_networks.change_compartment 

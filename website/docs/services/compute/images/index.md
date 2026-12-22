@@ -137,7 +137,7 @@ The image was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A boot disk image for launching an instance. For more information, see&lt;br /&gt;&#91;Overview of the Compute Service&#93;(/iaas/Content/Compute/Concepts/computeoverview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A boot disk image for launching an instance. For more information, see<br />&#91;Overview of the Compute Service&#93;(/iaas/Content/Compute/Concepts/computeoverview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -260,21 +260,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-operatingSystem"><code>operatingSystem</code></a>, <a href="#parameter-operatingSystemVersion"><code>operatingSystemVersion</code></a>, <a href="#parameter-shape"><code>shape</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists a subset of images available in the specified compartment, including&lt;br /&gt;&#91;platform images&#93;(/iaas/Content/Compute/References/images.htm) and&lt;br /&gt;&#91;custom images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).&lt;br /&gt;The list of platform images includes the three most recently published versions&lt;br /&gt;of each major distribution. The list does not support filtering based on image tags.&lt;br /&gt;&lt;br /&gt;The list of images returned is ordered to first show the recent platform images,&lt;br /&gt;then all of the custom images.&lt;br /&gt;&lt;br /&gt;**Caution:** Platform images are refreshed regularly. When new images are released, older versions are replaced.&lt;br /&gt;The image OCIDs remain available, but when the platform image is replaced, the image OCIDs are no longer returned as part of the platform image list.&lt;br /&gt;</td>
+    <td>Lists a subset of images available in the specified compartment, including<br />&#91;platform images&#93;(/iaas/Content/Compute/References/images.htm) and<br />&#91;custom images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).<br />The list of platform images includes the three most recently published versions<br />of each major distribution. The list does not support filtering based on image tags.<br /><br />The list of images returned is ordered to first show the recent platform images,<br />then all of the custom images.<br /><br />**Caution:** Platform images are refreshed regularly. When new images are released, older versions are replaced.<br />The image OCIDs remain available, but when the platform image is replaced, the image OCIDs are no longer returned as part of the platform image list.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a boot disk image for the specified instance or imports an exported image from the Oracle Cloud Infrastructure Object Storage service.&lt;br /&gt;&lt;br /&gt;When creating a new image, you must provide the OCID of the instance you want to use as the basis for the image, and&lt;br /&gt;the OCID of the compartment containing that instance. For more information about images,&lt;br /&gt;see &#91;Managing Custom Images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).&lt;br /&gt;&lt;br /&gt;When importing an exported image from Object Storage, you specify the source information&lt;br /&gt;in &#91;ImageSourceDetails&#93;(#/en/iaas/latest/requests/ImageSourceDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the namespace, bucket name, and object name,&lt;br /&gt;use &#91;ImageSourceViaObjectStorageTupleDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageTupleDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the Object Storage URL, use&lt;br /&gt;&#91;ImageSourceViaObjectStorageUriDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageUriDetails).&lt;br /&gt;See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)&lt;br /&gt;for constructing URLs for image import/export.&lt;br /&gt;&lt;br /&gt;For more information about importing exported images, see&lt;br /&gt;&#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the image, which is simply a friendly name or description.&lt;br /&gt;It does not have to be unique, and you can change it. See &#91;UpdateImage&#93;(#/en/iaas/latest/Image/UpdateImage).&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a boot disk image for the specified instance or imports an exported image from the Oracle Cloud Infrastructure Object Storage service.<br /><br />When creating a new image, you must provide the OCID of the instance you want to use as the basis for the image, and<br />the OCID of the compartment containing that instance. For more information about images,<br />see &#91;Managing Custom Images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).<br /><br />When importing an exported image from Object Storage, you specify the source information<br />in &#91;ImageSourceDetails&#93;(#/en/iaas/latest/requests/ImageSourceDetails).<br /><br />When importing an image based on the namespace, bucket name, and object name,<br />use &#91;ImageSourceViaObjectStorageTupleDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageTupleDetails).<br /><br />When importing an image based on the Object Storage URL, use<br />&#91;ImageSourceViaObjectStorageUriDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageUriDetails).<br />See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)<br />for constructing URLs for image import/export.<br /><br />For more information about importing exported images, see<br />&#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).<br /><br />You may optionally specify a *display name* for the image, which is simply a friendly name or description.<br />It does not have to be unique, and you can change it. See &#91;UpdateImage&#93;(#/en/iaas/latest/Image/UpdateImage).<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the display name of the image. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the display name of the image. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -288,14 +288,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an image into a different compartment within the same tenancy. For information about moving&lt;br /&gt;resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves an image into a different compartment within the same tenancy. For information about moving<br />resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#export_image"><CopyableCode code="export_image" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-destinationType"><code>destinationType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Exports the specified image to the Oracle Cloud Infrastructure Object Storage service. You can use the Object Storage URL,&lt;br /&gt;or the namespace, bucket name, and object name when specifying the location to export to.&lt;br /&gt;&lt;br /&gt;For more information about exporting images, see &#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).&lt;br /&gt;&lt;br /&gt;To perform an image export, you need write access to the Object Storage bucket for the image,&lt;br /&gt;see &#91;Let Users Write Objects to Object Storage Buckets&#93;(/iaas/Content/Identity/Concepts/commonpolicies.htm#Let4).&lt;br /&gt;&lt;br /&gt;See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)&lt;br /&gt;for constructing URLs for image import/export.&lt;br /&gt;</td>
+    <td>Exports the specified image to the Oracle Cloud Infrastructure Object Storage service. You can use the Object Storage URL,<br />or the namespace, bucket name, and object name when specifying the location to export to.<br /><br />For more information about exporting images, see &#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).<br /><br />To perform an image export, you need write access to the Object Storage bucket for the image,<br />see &#91;Let Users Write Objects to Object Storage Buckets&#93;(/iaas/Content/Identity/Concepts/commonpolicies.htm#Let4).<br /><br />See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)<br />for constructing URLs for image import/export.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -430,7 +430,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists a subset of images available in the specified compartment, including&lt;br /&gt;&#91;platform images&#93;(/iaas/Content/Compute/References/images.htm) and&lt;br /&gt;&#91;custom images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).&lt;br /&gt;The list of platform images includes the three most recently published versions&lt;br /&gt;of each major distribution. The list does not support filtering based on image tags.&lt;br /&gt;&lt;br /&gt;The list of images returned is ordered to first show the recent platform images,&lt;br /&gt;then all of the custom images.&lt;br /&gt;&lt;br /&gt;**Caution:** Platform images are refreshed regularly. When new images are released, older versions are replaced.&lt;br /&gt;The image OCIDs remain available, but when the platform image is replaced, the image OCIDs are no longer returned as part of the platform image list.&lt;br /&gt;
+Lists a subset of images available in the specified compartment, including<br />&#91;platform images&#93;(/iaas/Content/Compute/References/images.htm) and<br />&#91;custom images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).<br />The list of platform images includes the three most recently published versions<br />of each major distribution. The list does not support filtering based on image tags.<br /><br />The list of images returned is ordered to first show the recent platform images,<br />then all of the custom images.<br /><br />**Caution:** Platform images are refreshed regularly. When new images are released, older versions are replaced.<br />The image OCIDs remain available, but when the platform image is replaced, the image OCIDs are no longer returned as part of the platform image list.<br />
 
 ```sql
 SELECT
@@ -479,7 +479,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a boot disk image for the specified instance or imports an exported image from the Oracle Cloud Infrastructure Object Storage service.&lt;br /&gt;&lt;br /&gt;When creating a new image, you must provide the OCID of the instance you want to use as the basis for the image, and&lt;br /&gt;the OCID of the compartment containing that instance. For more information about images,&lt;br /&gt;see &#91;Managing Custom Images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).&lt;br /&gt;&lt;br /&gt;When importing an exported image from Object Storage, you specify the source information&lt;br /&gt;in &#91;ImageSourceDetails&#93;(#/en/iaas/latest/requests/ImageSourceDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the namespace, bucket name, and object name,&lt;br /&gt;use &#91;ImageSourceViaObjectStorageTupleDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageTupleDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the Object Storage URL, use&lt;br /&gt;&#91;ImageSourceViaObjectStorageUriDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageUriDetails).&lt;br /&gt;See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)&lt;br /&gt;for constructing URLs for image import/export.&lt;br /&gt;&lt;br /&gt;For more information about importing exported images, see&lt;br /&gt;&#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the image, which is simply a friendly name or description.&lt;br /&gt;It does not have to be unique, and you can change it. See &#91;UpdateImage&#93;(#/en/iaas/latest/Image/UpdateImage).&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Creates a boot disk image for the specified instance or imports an exported image from the Oracle Cloud Infrastructure Object Storage service.<br /><br />When creating a new image, you must provide the OCID of the instance you want to use as the basis for the image, and<br />the OCID of the compartment containing that instance. For more information about images,<br />see &#91;Managing Custom Images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).<br /><br />When importing an exported image from Object Storage, you specify the source information<br />in &#91;ImageSourceDetails&#93;(#/en/iaas/latest/requests/ImageSourceDetails).<br /><br />When importing an image based on the namespace, bucket name, and object name,<br />use &#91;ImageSourceViaObjectStorageTupleDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageTupleDetails).<br /><br />When importing an image based on the Object Storage URL, use<br />&#91;ImageSourceViaObjectStorageUriDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageUriDetails).<br />See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)<br />for constructing URLs for image import/export.<br /><br />For more information about importing exported images, see<br />&#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).<br /><br />You may optionally specify a *display name* for the image, which is simply a friendly name or description.<br />It does not have to be unique, and you can change it. See &#91;UpdateImage&#93;(#/en/iaas/latest/Image/UpdateImage).<br />Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.compute.images (
@@ -597,20 +597,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the display name of the image. Avoid entering confidential information.&lt;br /&gt;
+Updates the display name of the image. Avoid entering confidential information.<br />
 
 ```sql
-UPDATE oci.compute.images
+REPLACE oci.compute.images
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -678,7 +678,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves an image into a different compartment within the same tenancy. For information about moving&lt;br /&gt;resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves an image into a different compartment within the same tenancy. For information about moving<br />resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.images.change_compartment 
@@ -696,7 +696,7 @@ EXEC oci.compute.images.change_compartment
 </TabItem>
 <TabItem value="export_image">
 
-Exports the specified image to the Oracle Cloud Infrastructure Object Storage service. You can use the Object Storage URL,&lt;br /&gt;or the namespace, bucket name, and object name when specifying the location to export to.&lt;br /&gt;&lt;br /&gt;For more information about exporting images, see &#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).&lt;br /&gt;&lt;br /&gt;To perform an image export, you need write access to the Object Storage bucket for the image,&lt;br /&gt;see &#91;Let Users Write Objects to Object Storage Buckets&#93;(/iaas/Content/Identity/Concepts/commonpolicies.htm#Let4).&lt;br /&gt;&lt;br /&gt;See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)&lt;br /&gt;for constructing URLs for image import/export.&lt;br /&gt;
+Exports the specified image to the Oracle Cloud Infrastructure Object Storage service. You can use the Object Storage URL,<br />or the namespace, bucket name, and object name when specifying the location to export to.<br /><br />For more information about exporting images, see &#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).<br /><br />To perform an image export, you need write access to the Object Storage bucket for the image,<br />see &#91;Let Users Write Objects to Object Storage Buckets&#93;(/iaas/Content/Identity/Concepts/commonpolicies.htm#Let4).<br /><br />See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)<br />for constructing URLs for image import/export.<br />
 
 ```sql
 EXEC oci.compute.images.export_image 

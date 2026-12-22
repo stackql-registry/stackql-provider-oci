@@ -118,35 +118,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-queryId"><code>queryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the saved query.&lt;br /&gt;</td>
+    <td>Returns the saved query.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Returns the saved query list.&lt;br /&gt;</td>
+    <td>Returns the saved query list.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-queryDefinition"><code>queryDefinition</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Returns the created query.&lt;br /&gt;</td>
+    <td>Returns the created query.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-queryId"><code>queryId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-queryDefinition"><code>queryDefinition</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update a saved query by the OCID.&lt;br /&gt;</td>
+    <td>Update a saved query by the OCID.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-queryId"><code>queryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Delete a saved query by the OCID.&lt;br /&gt;</td>
+    <td>Delete a saved query by the OCID.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -228,7 +228,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the saved query.&lt;br /&gt;
+Returns the saved query.<br />
 
 ```sql
 SELECT
@@ -244,7 +244,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the saved query list.&lt;br /&gt;
+Returns the saved query list.<br />
 
 ```sql
 SELECT
@@ -275,7 +275,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Returns the created query.&lt;br /&gt;
+Returns the created query.<br />
 
 ```sql
 INSERT INTO oci.usage.queries (
@@ -366,20 +366,20 @@ queryDefinition
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Update a saved query by the OCID.&lt;br /&gt;
+Update a saved query by the OCID.<br />
 
 ```sql
-UPDATE oci.usage.queries
+REPLACE oci.usage.queries
 SET 
 queryDefinition = '{{ queryDefinition }}'
 WHERE 
@@ -407,7 +407,7 @@ queryDefinition;
 >
 <TabItem value="delete">
 
-Delete a saved query by the OCID.&lt;br /&gt;
+Delete a saved query by the OCID.<br />
 
 ```sql
 DELETE FROM oci.usage.queries

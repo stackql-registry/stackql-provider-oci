@@ -111,7 +111,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-instancePoolLoadBalancerAttachmentId"><code>instancePoolLoadBalancerAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets information about a load balancer that is attached to the specified instance pool.&lt;br /&gt;</td>
+    <td>Gets information about a load balancer that is attached to the specified instance pool.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -157,7 +157,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a load balancer that is attached to the specified instance pool.&lt;br /&gt;
+Gets information about a load balancer that is attached to the specified instance pool.<br />
 
 ```sql
 SELECT

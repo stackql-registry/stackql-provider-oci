@@ -340,18 +340,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-targetType"><code>targetType</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of budgets in a compartment.&lt;br /&gt;&lt;br /&gt;By default, ListBudgets returns budgets of the 'COMPARTMENT' target type, and the budget records with only one target compartment OCID.&lt;br /&gt;&lt;br /&gt;To list all budgets, set the targetType query parameter to ALL (for example: 'targetType=ALL').&lt;br /&gt;&lt;br /&gt;Clients should ignore new targetTypes, or upgrade to the latest version of the client SDK to handle new targetTypes.&lt;br /&gt;</td>
+    <td>Gets a list of budgets in a compartment.<br /><br />By default, ListBudgets returns budgets of the 'COMPARTMENT' target type, and the budget records with only one target compartment OCID.<br /><br />To list all budgets, set the targetType query parameter to ALL (for example: 'targetType=ALL').<br /><br />Clients should ignore new targetTypes, or upgrade to the latest version of the client SDK to handle new targetTypes.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-amount"><code>amount</code></a>, <a href="#parameter-resetPeriod"><code>resetPeriod</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new budget.&lt;br /&gt;</td>
+    <td>Creates a new budget.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-budgetId"><code>budgetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update a budget identified by the OCID.</td>
@@ -495,7 +495,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of budgets in a compartment.&lt;br /&gt;&lt;br /&gt;By default, ListBudgets returns budgets of the 'COMPARTMENT' target type, and the budget records with only one target compartment OCID.&lt;br /&gt;&lt;br /&gt;To list all budgets, set the targetType query parameter to ALL (for example: 'targetType=ALL').&lt;br /&gt;&lt;br /&gt;Clients should ignore new targetTypes, or upgrade to the latest version of the client SDK to handle new targetTypes.&lt;br /&gt;
+Gets a list of budgets in a compartment.<br /><br />By default, ListBudgets returns budgets of the 'COMPARTMENT' target type, and the budget records with only one target compartment OCID.<br /><br />To list all budgets, set the targetType query parameter to ALL (for example: 'targetType=ALL').<br /><br />Clients should ignore new targetTypes, or upgrade to the latest version of the client SDK to handle new targetTypes.<br />
 
 ```sql
 SELECT
@@ -551,7 +551,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new budget.&lt;br /&gt;
+Creates a new budget.<br />
 
 ```sql
 INSERT INTO oci.budgets.budgets (
@@ -717,20 +717,20 @@ version
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update a budget identified by the OCID.
 
 ```sql
-UPDATE oci.budgets.budgets
+REPLACE oci.budgets.budgets
 SET 
 amount = {{ amount }},
 budgetProcessingPeriodStartOffset = {{ budgetProcessingPeriodStartOffset }},

@@ -250,18 +250,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-budgetId"><code>budgetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns a list of Alert Rules for a specified budget.&lt;br /&gt;</td>
+    <td>Returns a list of Alert Rules for a specified budget.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-budgetId"><code>budgetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-threshold"><code>threshold</code></a>, <a href="#parameter-thresholdType"><code>thresholdType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new Alert Rule.&lt;br /&gt;</td>
+    <td>Creates a new Alert Rule.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-budgetId"><code>budgetId</code></a>, <a href="#parameter-alertRuleId"><code>alertRuleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update an Alert Rule for the budget identified by the OCID.</td>
@@ -392,7 +392,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a list of Alert Rules for a specified budget.&lt;br /&gt;
+Returns a list of Alert Rules for a specified budget.<br />
 
 ```sql
 SELECT
@@ -438,7 +438,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new Alert Rule.&lt;br /&gt;
+Creates a new Alert Rule.<br />
 
 ```sql
 INSERT INTO oci.budgets.alert_rules (
@@ -559,20 +559,20 @@ version
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update an Alert Rule for the budget identified by the OCID.
 
 ```sql
-UPDATE oci.budgets.alert_rules
+REPLACE oci.budgets.alert_rules
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

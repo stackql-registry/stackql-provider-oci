@@ -102,7 +102,7 @@ The work request is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-Many of the API requests you use to create and configure load balancing do not take effect immediately.&lt;br /&gt;In these cases, the request spawns an asynchronous work flow to fulfill the request. WorkRequest objects provide visibility&lt;br /&gt;for in-progress work flows.&lt;br /&gt;For more information about work requests, see &#91;Viewing the State of a Work Request&#93;(/Content/Balance/Tasks/viewingworkrequest.htm).&lt;br /&gt;
+Many of the API requests you use to create and configure load balancing do not take effect immediately.<br />In these cases, the request spawns an asynchronous work flow to fulfill the request. WorkRequest objects provide visibility<br />for in-progress work flows.<br />For more information about work requests, see &#91;Viewing the State of a Work Request&#93;(/Content/Balance/Tasks/viewingworkrequest.htm).<br />
 
 <table>
 <thead>

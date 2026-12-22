@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-As the name suggests, a `CustomerSecretKeySummary` object contains information about a `CustomerSecretKey`.&lt;br /&gt;A `CustomerSecretKey` is an Oracle-provided key for using the Object Storage Service's Amazon S3 compatible API.&lt;br /&gt;
+As the name suggests, a `CustomerSecretKeySummary` object contains information about a `CustomerSecretKey`.<br />A `CustomerSecretKey` is an Oracle-provided key for using the Object Storage Service's Amazon S3 compatible API.<br />
 
 <table>
 <thead>
@@ -111,28 +111,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the secret keys for the specified user. The returned object contains the secret key's OCID, but not&lt;br /&gt;the secret key itself. The actual secret key is returned only upon creation.&lt;br /&gt;</td>
+    <td>Lists the secret keys for the specified user. The returned object contains the secret key's OCID, but not<br />the secret key itself. The actual secret key is returned only upon creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new secret key for the specified user. Secret keys are used for authentication with the Object Storage Service's Amazon S3&lt;br /&gt;compatible API. The secret key consists of an Access Key/Secret Key pair. For information, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the secret key (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateCustomerSecretKey&#93;(#/en/identity/20160918/CustomerSecretKeySummary/UpdateCustomerSecretKey).&lt;br /&gt;&lt;br /&gt;Every user has permission to create a secret key for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create a secret key for any user, including themselves.&lt;br /&gt;</td>
+    <td>Creates a new secret key for the specified user. Secret keys are used for authentication with the Object Storage Service's Amazon S3<br />compatible API. The secret key consists of an Access Key/Secret Key pair. For information, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).<br /><br />You must specify a *description* for the secret key (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateCustomerSecretKey&#93;(#/en/identity/20160918/CustomerSecretKeySummary/UpdateCustomerSecretKey).<br /><br />Every user has permission to create a secret key for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create a secret key for any user, including themselves.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-customerSecretKeyId"><code>customerSecretKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified secret key's description.&lt;br /&gt;</td>
+    <td>Updates the specified secret key's description.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-customerSecretKeyId"><code>customerSecretKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified secret key for the specified user.&lt;br /&gt;</td>
+    <td>Deletes the specified secret key for the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -188,7 +188,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the secret keys for the specified user. The returned object contains the secret key's OCID, but not&lt;br /&gt;the secret key itself. The actual secret key is returned only upon creation.&lt;br /&gt;
+Lists the secret keys for the specified user. The returned object contains the secret key's OCID, but not<br />the secret key itself. The actual secret key is returned only upon creation.<br />
 
 ```sql
 SELECT
@@ -219,7 +219,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a new secret key for the specified user. Secret keys are used for authentication with the Object Storage Service's Amazon S3&lt;br /&gt;compatible API. The secret key consists of an Access Key/Secret Key pair. For information, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the secret key (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateCustomerSecretKey&#93;(#/en/identity/20160918/CustomerSecretKeySummary/UpdateCustomerSecretKey).&lt;br /&gt;&lt;br /&gt;Every user has permission to create a secret key for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create a secret key for any user, including themselves.&lt;br /&gt;
+Creates a new secret key for the specified user. Secret keys are used for authentication with the Object Storage Service's Amazon S3<br />compatible API. The secret key consists of an Access Key/Secret Key pair. For information, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).<br /><br />You must specify a *description* for the secret key (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateCustomerSecretKey&#93;(#/en/identity/20160918/CustomerSecretKeySummary/UpdateCustomerSecretKey).<br /><br />Every user has permission to create a secret key for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create a secret key for any user, including themselves.<br />
 
 ```sql
 INSERT INTO oci.identity.customer_secret_keys (
@@ -270,20 +270,20 @@ userId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified secret key's description.&lt;br /&gt;
+Updates the specified secret key's description.<br />
 
 ```sql
-UPDATE oci.identity.customer_secret_keys
+REPLACE oci.identity.customer_secret_keys
 SET 
 displayName = '{{ displayName }}'
 WHERE 
@@ -314,7 +314,7 @@ userId;
 >
 <TabItem value="delete">
 
-Deletes the specified secret key for the specified user.&lt;br /&gt;
+Deletes the specified secret key for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.customer_secret_keys

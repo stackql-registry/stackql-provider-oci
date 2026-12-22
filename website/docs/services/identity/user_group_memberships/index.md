@@ -92,7 +92,7 @@ The membership was retrieved.
 </TabItem>
 <TabItem value="list">
 
-An object that represents the membership of a user in a group. When you add a user to a group, the result is a&lt;br /&gt;`UserGroupMembership` with its own OCID. To remove a user from a group, you delete the `UserGroupMembership` object.&lt;br /&gt;
+An object that represents the membership of a user in a group. When you add a user to a group, the result is a<br />`UserGroupMembership` with its own OCID. To remove a user from a group, you delete the `UserGroupMembership` object.<br />
 
 <table>
 <thead>
@@ -170,14 +170,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-groupId"><code>groupId</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists the `UserGroupMembership` objects in your tenancy. You must specify your tenancy's OCID&lt;br /&gt;as the value for the compartment ID&lt;br /&gt;(see &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five)).&lt;br /&gt;You must also then filter the list in one of these ways:&lt;br /&gt;&lt;br /&gt;- You can limit the results to just the memberships for a given user by specifying a `userId`.&lt;br /&gt;- Similarly, you can limit the results to just the memberships for a given group by specifying a `groupId`.&lt;br /&gt;- You can set both the `userId` and `groupId` to determine if the specified user is in the specified group.&lt;br /&gt;If the answer is no, the response is an empty list.&lt;br /&gt;- Although`userId` and `groupId` are not individually required, you must set one of them.&lt;br /&gt;</td>
+    <td>Lists the `UserGroupMembership` objects in your tenancy. You must specify your tenancy's OCID<br />as the value for the compartment ID<br />(see &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five)).<br />You must also then filter the list in one of these ways:<br /><br />- You can limit the results to just the memberships for a given user by specifying a `userId`.<br />- Similarly, you can limit the results to just the memberships for a given group by specifying a `groupId`.<br />- You can set both the `userId` and `groupId` to determine if the specified user is in the specified group.<br />If the answer is no, the response is an empty list.<br />- Although`userId` and `groupId` are not individually required, you must set one of them.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_user_to_group"><CopyableCode code="add_user_to_group" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-groupId"><code>groupId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds the specified user to the specified group and returns a `UserGroupMembership` object with its own OCID.&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;</td>
+    <td>Adds the specified user to the specified group and returns a `UserGroupMembership` object with its own OCID.<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_user_from_group"><CopyableCode code="remove_user_from_group" /></a></td>
@@ -280,7 +280,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the `UserGroupMembership` objects in your tenancy. You must specify your tenancy's OCID&lt;br /&gt;as the value for the compartment ID&lt;br /&gt;(see &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five)).&lt;br /&gt;You must also then filter the list in one of these ways:&lt;br /&gt;&lt;br /&gt;- You can limit the results to just the memberships for a given user by specifying a `userId`.&lt;br /&gt;- Similarly, you can limit the results to just the memberships for a given group by specifying a `groupId`.&lt;br /&gt;- You can set both the `userId` and `groupId` to determine if the specified user is in the specified group.&lt;br /&gt;If the answer is no, the response is an empty list.&lt;br /&gt;- Although`userId` and `groupId` are not individually required, you must set one of them.&lt;br /&gt;
+Lists the `UserGroupMembership` objects in your tenancy. You must specify your tenancy's OCID<br />as the value for the compartment ID<br />(see &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five)).<br />You must also then filter the list in one of these ways:<br /><br />- You can limit the results to just the memberships for a given user by specifying a `userId`.<br />- Similarly, you can limit the results to just the memberships for a given group by specifying a `groupId`.<br />- You can set both the `userId` and `groupId` to determine if the specified user is in the specified group.<br />If the answer is no, the response is an empty list.<br />- Although`userId` and `groupId` are not individually required, you must set one of them.<br />
 
 ```sql
 SELECT
@@ -315,7 +315,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="add_user_to_group">
 
-Adds the specified user to the specified group and returns a `UserGroupMembership` object with its own OCID.&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;
+Adds the specified user to the specified group and returns a `UserGroupMembership` object with its own OCID.<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br />
 
 ```sql
 EXEC oci.identity.user_group_memberships.add_user_to_group 

@@ -137,7 +137,7 @@ The specified Exadata Cloud@Customer VM cluster network.
 </TabItem>
 <TabItem value="list">
 
-Details of the VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Details of the VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />
 
 <table>
 <thead>
@@ -253,63 +253,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To get information about a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;GetCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/GetCloudVmCluster) operation.&lt;br /&gt;</td>
+    <td>Gets information about the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To get information about a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;GetCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/GetCloudVmCluster) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of the VM cluster networks in the specified compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Gets a list of the VM cluster networks in the specified compartment. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-scans"><code>scans</code></a>, <a href="#parameter-vmNetworks"><code>vmNetworks</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates the VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To create a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;CreateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster) operation.&lt;br /&gt;</td>
+    <td>Creates the VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To create a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;CreateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster) operation.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;UpdateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmCluster) operation.&lt;br /&gt;</td>
+    <td>Updates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To update a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;UpdateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmCluster) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To delete a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;DeleteCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/DeleteCloudVmCluster) operation.&lt;br /&gt;</td>
+    <td>Deletes the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To delete a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;DeleteCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/DeleteCloudVmCluster) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#generate_recommended_vm_cluster_network"><CopyableCode code="generate_recommended_vm_cluster_network" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-networks"><code>networks</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Generates a recommended Cloud@Customer VM cluster network configuration.&lt;br /&gt;</td>
+    <td>Generates a recommended Cloud@Customer VM cluster network configuration.<br /></td>
 </tr>
 <tr>
     <td><a href="#download_vm_cluster_network_config_file"><CopyableCode code="download_vm_cluster_network_config_file" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Downloads the configuration file for the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Downloads the configuration file for the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#resize_vm_cluster_network"><CopyableCode code="resize_vm_cluster_network" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-vmNetworks"><code>vmNetworks</code></a>, <a href="#parameter-action"><code>action</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Adds or removes Db server network nodes to extend or shrink the existing VM cluster network. Applies to Exadata&lt;br /&gt;Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Adds or removes Db server network nodes to extend or shrink the existing VM cluster network. Applies to Exadata<br />Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#validate_vm_cluster_network"><CopyableCode code="validate_vm_cluster_network" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-vmClusterNetworkId"><code>vmClusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Validates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Validates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -406,7 +406,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To get information about a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;GetCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/GetCloudVmCluster) operation.&lt;br /&gt;
+Gets information about the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To get information about a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;GetCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/GetCloudVmCluster) operation.<br />
 
 ```sql
 SELECT
@@ -436,7 +436,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the VM cluster networks in the specified compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Gets a list of the VM cluster networks in the specified compartment. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 SELECT
@@ -484,7 +484,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates the VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To create a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;CreateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster) operation.&lt;br /&gt;
+Creates the VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To create a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;CreateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster) operation.<br />
 
 ```sql
 INSERT INTO oci.database.vm_cluster_networks (
@@ -614,20 +614,20 @@ vmNetworks
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;UpdateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmCluster) operation.&lt;br /&gt;
+Updates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To update a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;UpdateCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmCluster) operation.<br />
 
 ```sql
-UPDATE oci.database.vm_cluster_networks
+REPLACE oci.database.vm_cluster_networks
 SET 
 definedTags = '{{ definedTags }}',
 dns = '{{ dns }}',
@@ -674,7 +674,7 @@ vmNetworks;
 >
 <TabItem value="delete">
 
-Deletes the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To delete a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;DeleteCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/DeleteCloudVmCluster) operation.&lt;br /&gt;
+Deletes the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />To delete a cloud VM cluster in an Exadata Cloud Service instance, use the &#91;DeleteCloudVmCluster &#93;(#/en/database/latest/CloudVmCluster/DeleteCloudVmCluster) operation.<br />
 
 ```sql
 DELETE FROM oci.database.vm_cluster_networks
@@ -702,7 +702,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="generate_recommended_vm_cluster_network">
 
-Generates a recommended Cloud@Customer VM cluster network configuration.&lt;br /&gt;
+Generates a recommended Cloud@Customer VM cluster network configuration.<br />
 
 ```sql
 EXEC oci.database.vm_cluster_networks.generate_recommended_vm_cluster_network 
@@ -727,7 +727,7 @@ EXEC oci.database.vm_cluster_networks.generate_recommended_vm_cluster_network
 </TabItem>
 <TabItem value="download_vm_cluster_network_config_file">
 
-Downloads the configuration file for the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Downloads the configuration file for the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 EXEC oci.database.vm_cluster_networks.download_vm_cluster_network_config_file 
@@ -741,7 +741,7 @@ EXEC oci.database.vm_cluster_networks.download_vm_cluster_network_config_file
 </TabItem>
 <TabItem value="resize_vm_cluster_network">
 
-Adds or removes Db server network nodes to extend or shrink the existing VM cluster network. Applies to Exadata&lt;br /&gt;Cloud@Customer instances only.&lt;br /&gt;
+Adds or removes Db server network nodes to extend or shrink the existing VM cluster network. Applies to Exadata<br />Cloud@Customer instances only.<br />
 
 ```sql
 EXEC oci.database.vm_cluster_networks.resize_vm_cluster_network 
@@ -761,7 +761,7 @@ EXEC oci.database.vm_cluster_networks.resize_vm_cluster_network
 </TabItem>
 <TabItem value="validate_vm_cluster_network">
 
-Validates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Validates the specified VM cluster network. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 EXEC oci.database.vm_cluster_networks.validate_vm_cluster_network 

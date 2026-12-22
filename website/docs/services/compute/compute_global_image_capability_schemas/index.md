@@ -170,7 +170,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists Compute Global Image Capability Schema in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists Compute Global Image Capability Schema in the specified compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -261,7 +261,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists Compute Global Image Capability Schema in the specified compartment.&lt;br /&gt;
+Lists Compute Global Image Capability Schema in the specified compartment.<br />
 
 ```sql
 SELECT

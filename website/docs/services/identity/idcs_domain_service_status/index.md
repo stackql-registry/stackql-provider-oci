@@ -81,7 +81,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Internal API to get the IDCS domain service status, value being true specifies secondary domain can be created in&lt;br /&gt;region being build , value being false signifies otherwise&lt;br /&gt;</td>
+    <td>Internal API to get the IDCS domain service status, value being true specifies secondary domain can be created in<br />region being build , value being false signifies otherwise<br /></td>
 </tr>
 </tbody>
 </table>
@@ -122,7 +122,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Internal API to get the IDCS domain service status, value being true specifies secondary domain can be created in&lt;br /&gt;region being build , value being false signifies otherwise&lt;br /&gt;
+Internal API to get the IDCS domain service status, value being true specifies secondary domain can be created in<br />region being build , value being false signifies otherwise<br />
 
 ```sql
 SELECT

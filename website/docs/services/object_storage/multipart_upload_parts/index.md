@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Gets summary information about multipart uploads.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Gets summary information about multipart uploads.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access,<br />see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-uploadId"><code>uploadId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Lists the parts of an in-progress multipart upload.&lt;br /&gt;</td>
+    <td>Lists the parts of an in-progress multipart upload.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -167,7 +167,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the parts of an in-progress multipart upload.&lt;br /&gt;
+Lists the parts of an in-progress multipart upload.<br />
 
 ```sql
 SELECT

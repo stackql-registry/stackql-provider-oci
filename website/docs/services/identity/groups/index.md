@@ -102,7 +102,7 @@ The group was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A collection of users who all need the same type of access to a particular set of resources or compartment.&lt;br /&gt;For conceptual information about groups and other IAM Service components, see&lt;br /&gt;&#91;Overview of IAM&#93;(/Content/Identity/getstarted/identity-domains.htm).&lt;br /&gt;&lt;br /&gt;If you're federating with an identity provider (IdP), you need to create mappings between the groups&lt;br /&gt;defined in the IdP and groups you define in the IAM service. For more information, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm). Also see&lt;br /&gt;&#91;IdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/) and&lt;br /&gt;&#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values&lt;br /&gt;using the API.&lt;br /&gt;
+A collection of users who all need the same type of access to a particular set of resources or compartment.<br />For conceptual information about groups and other IAM Service components, see<br />&#91;Overview of IAM&#93;(/Content/Identity/getstarted/identity-domains.htm).<br /><br />If you're federating with an identity provider (IdP), you need to create mappings between the groups<br />defined in the IdP and groups you define in the IAM service. For more information, see<br />&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm). Also see<br />&#91;IdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/) and<br />&#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values<br />using the API.<br />
 
 <table>
 <thead>
@@ -183,25 +183,25 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-groupId"><code>groupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified group's information.&lt;br /&gt;&lt;br /&gt;This operation does not return a list of all the users in the group. To do that, use&lt;br /&gt;&#91;ListUserGroupMemberships&#93;(#/en/identity/20160918/UserGroupMembership/ListUserGroupMemberships) and&lt;br /&gt;provide the group's OCID as a query parameter in the request.&lt;br /&gt;</td>
+    <td>Gets the specified group's information.<br /><br />This operation does not return a list of all the users in the group. To do that, use<br />&#91;ListUserGroupMemberships&#93;(#/en/identity/20160918/UserGroupMembership/ListUserGroupMemberships) and<br />provide the group's OCID as a query parameter in the request.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the groups in your tenancy. You must specify your tenancy's OCID as the value for&lt;br /&gt;the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;</td>
+    <td>Lists the groups in your tenancy. You must specify your tenancy's OCID as the value for<br />the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new group in your tenancy.&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy&lt;br /&gt;is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)&lt;br /&gt;reside within the tenancy itself, unlike cloud resources such as compute instances, which typically&lt;br /&gt;reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the group, which must be unique across all groups in your tenancy and&lt;br /&gt;cannot be changed. You can use this name or the OCID when writing policies that apply to the group. For more&lt;br /&gt;information about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the group (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdateGroup&#93;(#/en/identity/20160918/Group/UpdateGroup).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;After creating the group, you need to put users in it and write policies for it.&lt;br /&gt;See &#91;AddUserToGroup&#93;(#/en/identity/20160918/UserGroupMembership/AddUserToGroup) and&lt;br /&gt;&#91;CreatePolicy&#93;(#/en/identity/20160918/Policy/CreatePolicy).&lt;br /&gt;</td>
+    <td>Creates a new group in your tenancy.<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy<br />is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)<br />reside within the tenancy itself, unlike cloud resources such as compute instances, which typically<br />reside within compartments inside the tenancy. For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the group, which must be unique across all groups in your tenancy and<br />cannot be changed. You can use this name or the OCID when writing policies that apply to the group. For more<br />information about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).<br /><br />You must also specify a *description* for the group (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdateGroup&#93;(#/en/identity/20160918/Group/UpdateGroup).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />After creating the group, you need to put users in it and write policies for it.<br />See &#91;AddUserToGroup&#93;(#/en/identity/20160918/UserGroupMembership/AddUserToGroup) and<br />&#91;CreatePolicy&#93;(#/en/identity/20160918/Policy/CreatePolicy).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-groupId"><code>groupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified group.</td>
@@ -211,7 +211,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-groupId"><code>groupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified group. The group must be empty.&lt;br /&gt;</td>
+    <td>Deletes the specified group. The group must be empty.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -298,7 +298,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified group's information.&lt;br /&gt;&lt;br /&gt;This operation does not return a list of all the users in the group. To do that, use&lt;br /&gt;&#91;ListUserGroupMemberships&#93;(#/en/identity/20160918/UserGroupMembership/ListUserGroupMemberships) and&lt;br /&gt;provide the group's OCID as a query parameter in the request.&lt;br /&gt;
+Gets the specified group's information.<br /><br />This operation does not return a list of all the users in the group. To do that, use<br />&#91;ListUserGroupMemberships&#93;(#/en/identity/20160918/UserGroupMembership/ListUserGroupMemberships) and<br />provide the group's OCID as a query parameter in the request.<br />
 
 ```sql
 SELECT
@@ -319,7 +319,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the groups in your tenancy. You must specify your tenancy's OCID as the value for&lt;br /&gt;the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;
+Lists the groups in your tenancy. You must specify your tenancy's OCID as the value for<br />the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />
 
 ```sql
 SELECT
@@ -358,7 +358,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new group in your tenancy.&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy&lt;br /&gt;is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)&lt;br /&gt;reside within the tenancy itself, unlike cloud resources such as compute instances, which typically&lt;br /&gt;reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the group, which must be unique across all groups in your tenancy and&lt;br /&gt;cannot be changed. You can use this name or the OCID when writing policies that apply to the group. For more&lt;br /&gt;information about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the group (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdateGroup&#93;(#/en/identity/20160918/Group/UpdateGroup).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;After creating the group, you need to put users in it and write policies for it.&lt;br /&gt;See &#91;AddUserToGroup&#93;(#/en/identity/20160918/UserGroupMembership/AddUserToGroup) and&lt;br /&gt;&#91;CreatePolicy&#93;(#/en/identity/20160918/Policy/CreatePolicy).&lt;br /&gt;
+Creates a new group in your tenancy.<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy<br />is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)<br />reside within the tenancy itself, unlike cloud resources such as compute instances, which typically<br />reside within compartments inside the tenancy. For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the group, which must be unique across all groups in your tenancy and<br />cannot be changed. You can use this name or the OCID when writing policies that apply to the group. For more<br />information about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).<br /><br />You must also specify a *description* for the group (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdateGroup&#93;(#/en/identity/20160918/Group/UpdateGroup).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />After creating the group, you need to put users in it and write policies for it.<br />See &#91;AddUserToGroup&#93;(#/en/identity/20160918/UserGroupMembership/AddUserToGroup) and<br />&#91;CreatePolicy&#93;(#/en/identity/20160918/Policy/CreatePolicy).<br />
 
 ```sql
 INSERT INTO oci.identity.groups (
@@ -435,20 +435,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified group.
 
 ```sql
-UPDATE oci.identity.groups
+REPLACE oci.identity.groups
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',
@@ -482,7 +482,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified group. The group must be empty.&lt;br /&gt;
+Deletes the specified group. The group must be empty.<br />
 
 ```sql
 DELETE FROM oci.identity.groups

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Condensed instance data when listing instances on a dedicated VM host.&lt;br /&gt;
+Condensed instance data when listing instances on a dedicated VM host.<br />
 
 <table>
 <thead>
@@ -111,7 +111,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-dedicatedVmHostId"><code>dedicatedVmHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-isMemoryEncryptionEnabled"><code>isMemoryEncryptionEnabled</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Returns the list of instances on the dedicated virtual machine hosts that match the specified criteria.&lt;br /&gt;</td>
+    <td>Returns the list of instances on the dedicated virtual machine hosts that match the specified criteria.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the list of instances on the dedicated virtual machine hosts that match the specified criteria.&lt;br /&gt;
+Returns the list of instances on the dedicated virtual machine hosts that match the specified criteria.<br />
 
 ```sql
 SELECT

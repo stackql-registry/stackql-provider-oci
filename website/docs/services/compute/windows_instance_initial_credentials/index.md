@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Deprecated. Use &#91;GetInstanceDefaultCredentials&#93;(#/en/iaas/latest/InstanceCredentials/GetInstanceDefaultCredentials) instead.&lt;br /&gt;&lt;br /&gt;Gets the generated credentials for the instance. Only works for instances that require a password to log in, such as Windows.&lt;br /&gt;For certain operating systems, users will be forced to change the initial credentials.&lt;br /&gt;</td>
+    <td>Deprecated. Use &#91;GetInstanceDefaultCredentials&#93;(#/en/iaas/latest/InstanceCredentials/GetInstanceDefaultCredentials) instead.<br /><br />Gets the generated credentials for the instance. Only works for instances that require a password to log in, such as Windows.<br />For certain operating systems, users will be forced to change the initial credentials.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Deprecated. Use &#91;GetInstanceDefaultCredentials&#93;(#/en/iaas/latest/InstanceCredentials/GetInstanceDefaultCredentials) instead.&lt;br /&gt;&lt;br /&gt;Gets the generated credentials for the instance. Only works for instances that require a password to log in, such as Windows.&lt;br /&gt;For certain operating systems, users will be forced to change the initial credentials.&lt;br /&gt;
+Deprecated. Use &#91;GetInstanceDefaultCredentials&#93;(#/en/iaas/latest/InstanceCredentials/GetInstanceDefaultCredentials) instead.<br /><br />Gets the generated credentials for the instance. Only works for instances that require a password to log in, such as Windows.<br />For certain operating systems, users will be forced to change the initial credentials.<br />
 
 ```sql
 SELECT

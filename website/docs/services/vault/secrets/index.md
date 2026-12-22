@@ -130,7 +130,7 @@ The specified secret object.
 <tr>
     <td><CopyableCode code="secretGenerationContext" /></td>
     <td><code>object</code></td>
-    <td>Captures a configurable set of secret generation rules such as length, base characters, additional characters, and so on. (x-example: &#123;&lt;br /&gt;  "generationType": "SSH_KEY",&lt;br /&gt;  "generationTemplate": "RSA_3072"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Captures a configurable set of secret generation rules such as length, base characters, additional characters, and so on. (x-example: &#123;<br />  "generationType": "SSH_KEY",<br />  "generationTemplate": "RSA_3072"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="secretName" /></td>
@@ -246,7 +246,7 @@ The details of the secret, excluding the contents of the secret.
 <tr>
     <td><CopyableCode code="secretGenerationContext" /></td>
     <td><code>object</code></td>
-    <td>Captures a configurable set of secret generation rules such as length, base characters, additional characters, and so on. (x-example: &#123;&lt;br /&gt;  "generationType": "SSH_KEY",&lt;br /&gt;  "generationTemplate": "RSA_3072"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Captures a configurable set of secret generation rules such as length, base characters, additional characters, and so on. (x-example: &#123;<br />  "generationType": "SSH_KEY",<br />  "generationTemplate": "RSA_3072"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="secretName" /></td>
@@ -317,49 +317,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-secretName"><code>secretName</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-keyId"><code>keyId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new secret according to the details of the request.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;</td>
+    <td>Creates a new secret according to the details of the request.<br /><br />This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the properties of a secret. Specifically, you can update the version number of the secret to make&lt;br /&gt;that version number the current version. You can also update a secret's description, its free-form or defined tags, rules&lt;br /&gt;and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the&lt;br /&gt;same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;</td>
+    <td>Updates the properties of a secret. Specifically, you can update the version number of the secret to make<br />that version number the current version. You can also update a secret's description, its free-form or defined tags, rules<br />and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the<br />same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.<br /><br />This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_secret_deletion"><CopyableCode code="cancel_secret_deletion" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Cancels the pending deletion of the specified secret. Canceling&lt;br /&gt;a scheduled deletion restores the secret's lifecycle state to what&lt;br /&gt;it was before you scheduled the secret for deletion.&lt;br /&gt;</td>
+    <td>Cancels the pending deletion of the specified secret. Canceling<br />a scheduled deletion restores the secret's lifecycle state to what<br />it was before you scheduled the secret for deletion.<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_secret_rotation"><CopyableCode code="cancel_secret_rotation" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Cancels the ongoing secret rotation. The cancellation is contingent on how&lt;br /&gt;far the rotation process has progressed. Upon cancelling a rotation, all &lt;br /&gt;future rotations are also disabled.&lt;br /&gt;</td>
+    <td>Cancels the ongoing secret rotation. The cancellation is contingent on how<br />far the rotation process has progressed. Upon cancelling a rotation, all <br />future rotations are also disabled.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a secret into a different compartment within the same tenancy. For information about&lt;br /&gt;moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When provided, if-match is checked against the ETag values of the secret.&lt;br /&gt;</td>
+    <td>Moves a secret into a different compartment within the same tenancy. For information about<br />moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When provided, if-match is checked against the ETag values of the secret.<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_secret"><CopyableCode code="rotate_secret" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>API to force rotation of an existing secret in Vault and the specified target system; expects secret to have a valid Target System Details object&lt;br /&gt;</td>
+    <td>API to force rotation of an existing secret in Vault and the specified target system; expects secret to have a valid Target System Details object<br /></td>
 </tr>
 <tr>
     <td><a href="#schedule_secret_deletion"><CopyableCode code="schedule_secret_deletion" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Schedules the deletion of the specified secret. This sets the lifecycle state of the secret&lt;br /&gt;to `PENDING_DELETION` and then deletes it after the specified retention period ends.&lt;br /&gt;</td>
+    <td>Schedules the deletion of the specified secret. This sets the lifecycle state of the secret<br />to `PENDING_DELETION` and then deletes it after the specified retention period ends.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -543,7 +543,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new secret according to the details of the request.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;
+Creates a new secret according to the details of the request.<br /><br />This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.<br />
 
 ```sql
 INSERT INTO oci.vault.secrets (
@@ -697,20 +697,20 @@ vaultId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the properties of a secret. Specifically, you can update the version number of the secret to make&lt;br /&gt;that version number the current version. You can also update a secret's description, its free-form or defined tags, rules&lt;br /&gt;and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the&lt;br /&gt;same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;
+Updates the properties of a secret. Specifically, you can update the version number of the secret to make<br />that version number the current version. You can also update a secret's description, its free-form or defined tags, rules<br />and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the<br />same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.<br /><br />This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.<br />
 
 ```sql
-UPDATE oci.vault.secrets
+REPLACE oci.vault.secrets
 SET 
 currentVersionNumber = {{ currentVersionNumber }},
 definedTags = '{{ definedTags }}',
@@ -769,7 +769,7 @@ vaultId;
 >
 <TabItem value="cancel_secret_deletion">
 
-Cancels the pending deletion of the specified secret. Canceling&lt;br /&gt;a scheduled deletion restores the secret's lifecycle state to what&lt;br /&gt;it was before you scheduled the secret for deletion.&lt;br /&gt;
+Cancels the pending deletion of the specified secret. Canceling<br />a scheduled deletion restores the secret's lifecycle state to what<br />it was before you scheduled the secret for deletion.<br />
 
 ```sql
 EXEC oci.vault.secrets.cancel_secret_deletion 
@@ -782,7 +782,7 @@ EXEC oci.vault.secrets.cancel_secret_deletion
 </TabItem>
 <TabItem value="cancel_secret_rotation">
 
-Cancels the ongoing secret rotation. The cancellation is contingent on how&lt;br /&gt;far the rotation process has progressed. Upon cancelling a rotation, all &lt;br /&gt;future rotations are also disabled.&lt;br /&gt;
+Cancels the ongoing secret rotation. The cancellation is contingent on how<br />far the rotation process has progressed. Upon cancelling a rotation, all <br />future rotations are also disabled.<br />
 
 ```sql
 EXEC oci.vault.secrets.cancel_secret_rotation 
@@ -795,7 +795,7 @@ EXEC oci.vault.secrets.cancel_secret_rotation
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a secret into a different compartment within the same tenancy. For information about&lt;br /&gt;moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When provided, if-match is checked against the ETag values of the secret.&lt;br /&gt;
+Moves a secret into a different compartment within the same tenancy. For information about<br />moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When provided, if-match is checked against the ETag values of the secret.<br />
 
 ```sql
 EXEC oci.vault.secrets.change_compartment 
@@ -813,7 +813,7 @@ EXEC oci.vault.secrets.change_compartment
 </TabItem>
 <TabItem value="rotate_secret">
 
-API to force rotation of an existing secret in Vault and the specified target system; expects secret to have a valid Target System Details object&lt;br /&gt;
+API to force rotation of an existing secret in Vault and the specified target system; expects secret to have a valid Target System Details object<br />
 
 ```sql
 EXEC oci.vault.secrets.rotate_secret 
@@ -827,7 +827,7 @@ EXEC oci.vault.secrets.rotate_secret
 </TabItem>
 <TabItem value="schedule_secret_deletion">
 
-Schedules the deletion of the specified secret. This sets the lifecycle state of the secret&lt;br /&gt;to `PENDING_DELETION` and then deletes it after the specified retention period ends.&lt;br /&gt;
+Schedules the deletion of the specified secret. This sets the lifecycle state of the secret<br />to `PENDING_DELETION` and then deletes it after the specified retention period ends.<br />
 
 ```sql
 EXEC oci.vault.secrets.schedule_secret_deletion 

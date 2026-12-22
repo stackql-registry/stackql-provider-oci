@@ -111,7 +111,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-schedulingPolicyId"><code>schedulingPolicyId</code></a>, <a href="#parameter-schedulingPolicyTargetResourceId"><code>schedulingPolicyTargetResourceId</code></a>, <a href="#parameter-planIntent"><code>planIntent</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns a recommended Scheduled Actions configuration for a given resource, plan intent and scheduling policy.&lt;br /&gt;</td>
+    <td>Returns a recommended Scheduled Actions configuration for a given resource, plan intent and scheduling policy.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -177,7 +177,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a recommended Scheduled Actions configuration for a given resource, plan intent and scheduling policy.&lt;br /&gt;
+Returns a recommended Scheduled Actions configuration for a given resource, plan intent and scheduling policy.<br />
 
 ```sql
 SELECT

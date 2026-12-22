@@ -87,7 +87,7 @@ The console connection information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-The `InstanceConsoleConnection` API provides you with console access to dbnode&lt;br /&gt;enabling you to troubleshoot malfunctioning dbnode.&lt;br /&gt;
+The `InstanceConsoleConnection` API provides you with console access to dbnode<br />enabling you to troubleshoot malfunctioning dbnode.<br />
 
 <table>
 <thead>
@@ -160,14 +160,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the console connections for the specified database node.&lt;br /&gt;</td>
+    <td>Lists the console connections for the specified database node.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-publicKey"><code>publicKey</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new console connection to the specified database node.&lt;br /&gt;After the console connection has been created and is available,&lt;br /&gt;you connect to the console using SSH.&lt;br /&gt;</td>
+    <td>Creates a new console connection to the specified database node.<br />After the console connection has been created and is available,<br />you connect to the console using SSH.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -250,7 +250,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the console connections for the specified database node.&lt;br /&gt;
+Lists the console connections for the specified database node.<br />
 
 ```sql
 SELECT
@@ -280,7 +280,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a new console connection to the specified database node.&lt;br /&gt;After the console connection has been created and is available,&lt;br /&gt;you connect to the console using SSH.&lt;br /&gt;
+Creates a new console connection to the specified database node.<br />After the console connection has been created and is available,<br />you connect to the console using SSH.<br />
 
 ```sql
 INSERT INTO oci.database.console_connections (

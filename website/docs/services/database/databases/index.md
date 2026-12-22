@@ -232,7 +232,7 @@ The database information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-An Oracle Database on a bare metal or virtual machine DB system. For more information, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An Oracle Database on a bare metal or virtual machine DB system. For more information, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -450,28 +450,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-dbHomeId"><code>dbHomeId</code></a>, <a href="#parameter-systemId"><code>systemId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-dbName"><code>dbName</code></a></td>
-    <td>Gets a list of the databases in the specified Database Home.&lt;br /&gt;</td>
+    <td>Gets a list of the databases in the specified Database Home.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-source"><code>source</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new database in the specified Database Home. If the database version is provided, it must match the version of the Database Home. Applies to Exadata and Exadata Cloud@Customer systems.&lt;br /&gt;</td>
+    <td>Creates a new database in the specified Database Home. If the database version is provided, it must match the version of the Database Home. Applies to Exadata and Exadata Cloud@Customer systems.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update the specified database based on the request parameters provided.&lt;br /&gt;</td>
+    <td>Update the specified database based on the request parameters provided.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-performFinalBackup"><code>performFinalBackup</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified database. Applies only to Exadata systems.&lt;br /&gt;&lt;br /&gt;The data in this database is local to the Exadata system and will be lost when the database is deleted. Oracle recommends that you back up any data in the Exadata system prior to deleting it. You can use the `performFinalBackup` parameter to have the Exadata system database backed up before it is deleted.&lt;br /&gt;</td>
+    <td>Deletes the specified database. Applies only to Exadata systems.<br /><br />The data in this database is local to the Exadata system and will be lost when the database is deleted. Oracle recommends that you back up any data in the Exadata system prior to deleting it. You can use the `performFinalBackup` parameter to have the Exadata system database backed up before it is deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_encryption_key_location"><CopyableCode code="change_encryption_key_location" /></a></td>
@@ -485,14 +485,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-action"><code>action</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Converts a non-container database to a pluggable database.&lt;br /&gt;</td>
+    <td>Converts a non-container database to a pluggable database.<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_database_management"><CopyableCode code="disable_database_management" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disables the Database Management service for the database.&lt;br /&gt;</td>
+    <td>Disables the Database Management service for the database.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_database_management"><CopyableCode code="enable_database_management" /></a></td>
@@ -520,14 +520,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Reschedule the Managed Database Software Update&lt;br /&gt;</td>
+    <td>Reschedule the Managed Database Software Update<br /></td>
 </tr>
 <tr>
     <td><a href="#restore_database"><CopyableCode code="restore_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Restore a Database based on the request parameters you provide.&lt;br /&gt;</td>
+    <td>Restore a Database based on the request parameters you provide.<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_vault_key"><CopyableCode code="rotate_vault_key" /></a></td>
@@ -541,7 +541,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-action"><code>action</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Upgrades the specified Oracle Database instance.&lt;br /&gt;</td>
+    <td>Upgrades the specified Oracle Database instance.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -695,7 +695,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the databases in the specified Database Home.&lt;br /&gt;
+Gets a list of the databases in the specified Database Home.<br />
 
 ```sql
 SELECT
@@ -762,7 +762,7 @@ AND dbName = '{{ dbName }}'
 >
 <TabItem value="create">
 
-Creates a new database in the specified Database Home. If the database version is provided, it must match the version of the Database Home. Applies to Exadata and Exadata Cloud@Customer systems.&lt;br /&gt;
+Creates a new database in the specified Database Home. If the database version is provided, it must match the version of the Database Home. Applies to Exadata and Exadata Cloud@Customer systems.<br />
 
 ```sql
 INSERT INTO oci.database.databases (
@@ -872,20 +872,20 @@ vmClusterId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Update the specified database based on the request parameters provided.&lt;br /&gt;
+Update the specified database based on the request parameters provided.<br />
 
 ```sql
-UPDATE oci.database.databases
+REPLACE oci.database.databases
 SET 
 dbBackupConfig = '{{ dbBackupConfig }}',
 dbHomeId = '{{ dbHomeId }}',
@@ -951,7 +951,7 @@ vmClusterId;
 >
 <TabItem value="delete">
 
-Deletes the specified database. Applies only to Exadata systems.&lt;br /&gt;&lt;br /&gt;The data in this database is local to the Exadata system and will be lost when the database is deleted. Oracle recommends that you back up any data in the Exadata system prior to deleting it. You can use the `performFinalBackup` parameter to have the Exadata system database backed up before it is deleted.&lt;br /&gt;
+Deletes the specified database. Applies only to Exadata systems.<br /><br />The data in this database is local to the Exadata system and will be lost when the database is deleted. Oracle recommends that you back up any data in the Exadata system prior to deleting it. You can use the `performFinalBackup` parameter to have the Exadata system database backed up before it is deleted.<br />
 
 ```sql
 DELETE FROM oci.database.databases
@@ -1003,7 +1003,7 @@ EXEC oci.database.databases.change_encryption_key_location
 </TabItem>
 <TabItem value="convert_to_pdb">
 
-Converts a non-container database to a pluggable database.&lt;br /&gt;
+Converts a non-container database to a pluggable database.<br />
 
 ```sql
 EXEC oci.database.databases.convert_to_pdb 
@@ -1021,7 +1021,7 @@ EXEC oci.database.databases.convert_to_pdb
 </TabItem>
 <TabItem value="disable_database_management">
 
-Disables the Database Management service for the database.&lt;br /&gt;
+Disables the Database Management service for the database.<br />
 
 ```sql
 EXEC oci.database.databases.disable_database_management 
@@ -1099,7 +1099,7 @@ EXEC oci.database.databases.modify_database_management
 </TabItem>
 <TabItem value="reschedule_managed_db_software_update">
 
-Reschedule the Managed Database Software Update&lt;br /&gt;
+Reschedule the Managed Database Software Update<br />
 
 ```sql
 EXEC oci.database.databases.reschedule_managed_db_software_update 
@@ -1113,7 +1113,7 @@ EXEC oci.database.databases.reschedule_managed_db_software_update
 </TabItem>
 <TabItem value="restore_database">
 
-Restore a Database based on the request parameters you provide.&lt;br /&gt;
+Restore a Database based on the request parameters you provide.<br />
 
 ```sql
 EXEC oci.database.databases.restore_database 
@@ -1146,7 +1146,7 @@ EXEC oci.database.databases.rotate_vault_key
 </TabItem>
 <TabItem value="upgrade_database">
 
-Upgrades the specified Oracle Database instance.&lt;br /&gt;
+Upgrades the specified Oracle Database instance.<br />
 
 ```sql
 EXEC oci.database.databases.upgrade_database 

@@ -102,7 +102,7 @@ The route distribution was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A route distribution establishes how routes get imported into DRG route tables and exported through the DRG attachments.&lt;br /&gt;&lt;br /&gt;A route distribution is a list of statements. Each statement consists of a set of matches, all of which must be `True` for the statement's action to take place. Each statement determines which routes are propagated.&lt;br /&gt;&lt;br /&gt;You can assign a route distribution as a route table's import distribution. The statements in an import&lt;br /&gt;route distribution specify how how incoming route advertisements through a referenced attachment or all attachments of a certain type are inserted into the route table.&lt;br /&gt;&lt;br /&gt;You can assign a route distribution as a DRG attachment's export distribution unless the&lt;br /&gt;attachment has the type `VCN`. Exporting routes through a VCN attachment is unsupported. Export&lt;br /&gt;route distribution statements specify how routes in a DRG attachment's assigned table are&lt;br /&gt;advertised out through the attachment. When a DRG is created, a route distribution is created&lt;br /&gt;with a single ACCEPT statement with match criteria MATCH_ALL. By default, all DRG attachments&lt;br /&gt;(except for those of type VCN), are assigned this distribution. You can't create a new export route distribution, one is created for you when the DRG is created.&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;The two auto-generated DRG route tables (one as the default for VCN attachments, and the other for all other types of attachments)&lt;br /&gt;are each assigned an auto generated import route distribution. The default VCN table's import distribution has a single statement with match criteria MATCH_ALL to import routes from&lt;br /&gt;each DRG attachment type. The other table's import distribution has a statement to import routes from attachments with the VCN type.&lt;br /&gt;&lt;br /&gt;The route distribution is always in the same compartment as the DRG.&lt;br /&gt;
+A route distribution establishes how routes get imported into DRG route tables and exported through the DRG attachments.<br /><br />A route distribution is a list of statements. Each statement consists of a set of matches, all of which must be `True` for the statement's action to take place. Each statement determines which routes are propagated.<br /><br />You can assign a route distribution as a route table's import distribution. The statements in an import<br />route distribution specify how how incoming route advertisements through a referenced attachment or all attachments of a certain type are inserted into the route table.<br /><br />You can assign a route distribution as a DRG attachment's export distribution unless the<br />attachment has the type `VCN`. Exporting routes through a VCN attachment is unsupported. Export<br />route distribution statements specify how routes in a DRG attachment's assigned table are<br />advertised out through the attachment. When a DRG is created, a route distribution is created<br />with a single ACCEPT statement with match criteria MATCH_ALL. By default, all DRG attachments<br />(except for those of type VCN), are assigned this distribution. You can't create a new export route distribution, one is created for you when the DRG is created.<br /><br /><br />The two auto-generated DRG route tables (one as the default for VCN attachments, and the other for all other types of attachments)<br />are each assigned an auto generated import route distribution. The default VCN table's import distribution has a single statement with match criteria MATCH_ALL to import routes from<br />each DRG attachment type. The other table's import distribution has a statement to import routes from attachments with the VCN type.<br /><br />The route distribution is always in the same compartment as the DRG.<br />
 
 <table>
 <thead>
@@ -190,42 +190,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the route distributions in the specified DRG.&lt;br /&gt;&lt;br /&gt;To retrieve the statements in a distribution, use the&lt;br /&gt;ListDrgRouteDistributionStatements operation.&lt;br /&gt;</td>
+    <td>Lists the route distributions in the specified DRG.<br /><br />To retrieve the statements in a distribution, use the<br />ListDrgRouteDistributionStatements operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-distributionType"><code>distributionType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new route distribution for the specified DRG.&lt;br /&gt;Assign the route distribution as an import distribution to a DRG route table using the `UpdateDrgRouteTable` or `CreateDrgRouteTable` operations.&lt;br /&gt;Assign the route distribution as an export distribution to a DRG attachment&lt;br /&gt;using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.&lt;br /&gt;</td>
+    <td>Creates a new route distribution for the specified DRG.<br />Assign the route distribution as an import distribution to a DRG route table using the `UpdateDrgRouteTable` or `CreateDrgRouteTable` operations.<br />Assign the route distribution as an export distribution to a DRG attachment<br />using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified route distribution&lt;br /&gt;</td>
+    <td>Updates the specified route distribution<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified route distribution. You can't delete a route distribution currently in use by a DRG attachment or DRG route table.&lt;br /&gt;&lt;br /&gt;Remove the DRG route distribution from a DRG attachment or DRG route table by using the "RemoveExportDrgRouteDistribution" or "RemoveImportDrgRouteDistribution' operations.&lt;br /&gt;</td>
+    <td>Deletes the specified route distribution. You can't delete a route distribution currently in use by a DRG attachment or DRG route table.<br /><br />Remove the DRG route distribution from a DRG attachment or DRG route table by using the "RemoveExportDrgRouteDistribution" or "RemoveImportDrgRouteDistribution' operations.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_drg_route_distribution_statements"><CopyableCode code="add_drg_route_distribution_statements" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-statements"><code>statements</code></a></td>
     <td></td>
-    <td>Adds one or more route distribution statements to the specified route distribution.&lt;br /&gt;</td>
+    <td>Adds one or more route distribution statements to the specified route distribution.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_drg_route_distribution_statements"><CopyableCode code="remove_drg_route_distribution_statements" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Removes one or more route distribution statements from the specified route distribution's map.&lt;br /&gt;</td>
+    <td>Removes one or more route distribution statements from the specified route distribution's map.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -333,7 +333,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the route distributions in the specified DRG.&lt;br /&gt;&lt;br /&gt;To retrieve the statements in a distribution, use the&lt;br /&gt;ListDrgRouteDistributionStatements operation.&lt;br /&gt;
+Lists the route distributions in the specified DRG.<br /><br />To retrieve the statements in a distribution, use the<br />ListDrgRouteDistributionStatements operation.<br />
 
 ```sql
 SELECT
@@ -372,7 +372,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new route distribution for the specified DRG.&lt;br /&gt;Assign the route distribution as an import distribution to a DRG route table using the `UpdateDrgRouteTable` or `CreateDrgRouteTable` operations.&lt;br /&gt;Assign the route distribution as an export distribution to a DRG attachment&lt;br /&gt;using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.&lt;br /&gt;
+Creates a new route distribution for the specified DRG.<br />Assign the route distribution as an import distribution to a DRG route table using the `UpdateDrgRouteTable` or `CreateDrgRouteTable` operations.<br />Assign the route distribution as an export distribution to a DRG attachment<br />using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.<br />
 
 ```sql
 INSERT INTO oci.network.drg_route_distributions (
@@ -449,20 +449,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified route distribution&lt;br /&gt;
+Updates the specified route distribution<br />
 
 ```sql
-UPDATE oci.network.drg_route_distributions
+REPLACE oci.network.drg_route_distributions
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -496,7 +496,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified route distribution. You can't delete a route distribution currently in use by a DRG attachment or DRG route table.&lt;br /&gt;&lt;br /&gt;Remove the DRG route distribution from a DRG attachment or DRG route table by using the "RemoveExportDrgRouteDistribution" or "RemoveImportDrgRouteDistribution' operations.&lt;br /&gt;
+Deletes the specified route distribution. You can't delete a route distribution currently in use by a DRG attachment or DRG route table.<br /><br />Remove the DRG route distribution from a DRG attachment or DRG route table by using the "RemoveExportDrgRouteDistribution" or "RemoveImportDrgRouteDistribution' operations.<br />
 
 ```sql
 DELETE FROM oci.network.drg_route_distributions
@@ -520,7 +520,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_drg_route_distribution_statements">
 
-Adds one or more route distribution statements to the specified route distribution.&lt;br /&gt;
+Adds one or more route distribution statements to the specified route distribution.<br />
 
 ```sql
 EXEC oci.network.drg_route_distributions.add_drg_route_distribution_statements 
@@ -535,7 +535,7 @@ EXEC oci.network.drg_route_distributions.add_drg_route_distribution_statements
 </TabItem>
 <TabItem value="remove_drg_route_distribution_statements">
 
-Removes one or more route distribution statements from the specified route distribution's map.&lt;br /&gt;
+Removes one or more route distribution statements from the specified route distribution's map.<br />
 
 ```sql
 EXEC oci.network.drg_route_distributions.remove_drg_route_distribution_statements 

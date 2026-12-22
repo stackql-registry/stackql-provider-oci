@@ -163,14 +163,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-patchHistoryEntryId"><code>patchHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the patch history details for the specified patch history entry.&lt;br /&gt;</td>
+    <td>Gets the patch history details for the specified patch history entry.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the history of the patch actions performed on the specified VM cluster in an Exadata Cloud@Customer system.&lt;br /&gt;</td>
+    <td>Gets the history of the patch actions performed on the specified VM cluster in an Exadata Cloud@Customer system.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -227,7 +227,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the patch history details for the specified patch history entry.&lt;br /&gt;
+Gets the patch history details for the specified patch history entry.<br />
 
 ```sql
 SELECT
@@ -247,7 +247,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets the history of the patch actions performed on the specified VM cluster in an Exadata Cloud@Customer system.&lt;br /&gt;
+Gets the history of the patch actions performed on the specified VM cluster in an Exadata Cloud@Customer system.<br />
 
 ```sql
 SELECT

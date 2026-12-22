@@ -51,11 +51,11 @@ The following methods are available for this resource:
 </thead>
 <tbody>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the capabilities of the specified user.&lt;br /&gt;</td>
+    <td>Updates the capabilities of the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -91,20 +91,20 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 </tbody>
 </table>
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the capabilities of the specified user.&lt;br /&gt;
+Updates the capabilities of the specified user.<br />
 
 ```sql
-UPDATE oci.identity.user_capabilities
+REPLACE oci.identity.user_capabilities
 SET 
 canUseApiKeys = {{ canUseApiKeys }},
 canUseAuthTokens = {{ canUseAuthTokens }},

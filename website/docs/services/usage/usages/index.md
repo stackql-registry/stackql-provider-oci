@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-tenantId"><code>tenantId</code></a>, <a href="#parameter-timeUsageStarted"><code>timeUsageStarted</code></a>, <a href="#parameter-timeUsageEnded"><code>timeUsageEnded</code></a>, <a href="#parameter-granularity"><code>granularity</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Returns usage for the given account.&lt;br /&gt;</td>
+    <td>Returns usage for the given account.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -106,7 +106,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="request_summarized_usages">
 
-Returns usage for the given account.&lt;br /&gt;
+Returns usage for the given account.<br />
 
 ```sql
 EXEC oci.usage.usages.request_summarized_usages 

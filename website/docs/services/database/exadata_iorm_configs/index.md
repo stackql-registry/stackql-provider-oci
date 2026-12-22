@@ -96,14 +96,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the IORM configuration settings for the specified cloud Exadata DB system.&lt;br /&gt;All Exadata service instances have default IORM settings.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;The &#91;GetCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/GetCloudVmClusterIormConfig/) API is used for this operation with Exadata systems using the&lt;br /&gt;new resource model.&lt;br /&gt;</td>
+    <td>Gets the IORM configuration settings for the specified cloud Exadata DB system.<br />All Exadata service instances have default IORM settings.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />The &#91;GetCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/GetCloudVmClusterIormConfig/) API is used for this operation with Exadata systems using the<br />new resource model.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates IORM settings for the specified Exadata DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;The &#91;UpdateCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmClusterIormConfig/) API is used for Exadata systems using the&lt;br /&gt;new resource model.&lt;br /&gt;</td>
+    <td>Updates IORM settings for the specified Exadata DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />The &#91;UpdateCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmClusterIormConfig/) API is used for Exadata systems using the<br />new resource model.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -154,7 +154,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the IORM configuration settings for the specified cloud Exadata DB system.&lt;br /&gt;All Exadata service instances have default IORM settings.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;The &#91;GetCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/GetCloudVmClusterIormConfig/) API is used for this operation with Exadata systems using the&lt;br /&gt;new resource model.&lt;br /&gt;
+Gets the IORM configuration settings for the specified cloud Exadata DB system.<br />All Exadata service instances have default IORM settings.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />The &#91;GetCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/GetCloudVmClusterIormConfig/) API is used for this operation with Exadata systems using the<br />new resource model.<br />
 
 ```sql
 SELECT
@@ -172,20 +172,20 @@ AND opc-request-id = '{{ opc-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates IORM settings for the specified Exadata DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;The &#91;UpdateCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmClusterIormConfig/) API is used for Exadata systems using the&lt;br /&gt;new resource model.&lt;br /&gt;
+Updates IORM settings for the specified Exadata DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />The &#91;UpdateCloudVmClusterIormConfig&#93;(#/en/database/latest/CloudVmCluster/UpdateCloudVmClusterIormConfig/) API is used for Exadata systems using the<br />new resource model.<br />
 
 ```sql
-UPDATE oci.database.exadata_iorm_configs
+REPLACE oci.database.exadata_iorm_configs
 SET 
 dbPlans = '{{ dbPlans }}',
 objective = '{{ objective }}'

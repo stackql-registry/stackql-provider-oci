@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-List of object summaries, including optional prefixes and, in a truncated response, the name of the object to&lt;br /&gt;start next page of results.&lt;br /&gt;
+List of object summaries, including optional prefixes and, in a truncated response, the name of the object to<br />start next page of results.<br />
 
 <table>
 <thead>
@@ -116,14 +116,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-prefix"><code>prefix</code></a>, <a href="#parameter-start"><code>start</code></a>, <a href="#parameter-end"><code>end</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-delimiter"><code>delimiter</code></a>, <a href="#parameter-fields"><code>fields</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-startAfter"><code>startAfter</code></a></td>
-    <td>Lists the objects in a bucket. By default, ListObjects returns object names only. See the `fields`&lt;br /&gt;parameter for other fields that you can optionally include in ListObjects response.&lt;br /&gt;&lt;br /&gt;ListObjects returns at most 1000 objects. To paginate through more objects, use the returned 'nextStartWith'&lt;br /&gt;value with the 'start' parameter. To filter which objects ListObjects returns, use the 'start' and 'end'&lt;br /&gt;parameters.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;</td>
+    <td>Lists the objects in a bucket. By default, ListObjects returns object names only. See the `fields`<br />parameter for other fields that you can optionally include in ListObjects response.<br /><br />ListObjects returns at most 1000 objects. To paginate through more objects, use the returned 'nextStartWith'<br />value with the 'start' parameter. To filter which objects ListObjects returns, use the 'start' and 'end'<br />parameters.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-versionId"><code>versionId</code></a></td>
-    <td>Deletes an object.&lt;br /&gt;</td>
+    <td>Deletes an object.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -224,7 +224,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the objects in a bucket. By default, ListObjects returns object names only. See the `fields`&lt;br /&gt;parameter for other fields that you can optionally include in ListObjects response.&lt;br /&gt;&lt;br /&gt;ListObjects returns at most 1000 objects. To paginate through more objects, use the returned 'nextStartWith'&lt;br /&gt;value with the 'start' parameter. To filter which objects ListObjects returns, use the 'start' and 'end'&lt;br /&gt;parameters.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Lists the objects in a bucket. By default, ListObjects returns object names only. See the `fields`<br />parameter for other fields that you can optionally include in ListObjects response.<br /><br />ListObjects returns at most 1000 objects. To paginate through more objects, use the returned 'nextStartWith'<br />value with the 'start' parameter. To filter which objects ListObjects returns, use the 'start' and 'end'<br />parameters.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 ```sql
 SELECT
@@ -264,7 +264,7 @@ AND startAfter = '{{ startAfter }}'
 >
 <TabItem value="delete">
 
-Deletes an object.&lt;br /&gt;
+Deletes an object.<br />
 
 ```sql
 DELETE FROM oci.object_storage.objects

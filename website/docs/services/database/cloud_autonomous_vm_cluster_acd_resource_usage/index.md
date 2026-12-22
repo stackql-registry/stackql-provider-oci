@@ -136,7 +136,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloudAutonomousVmClusterId"><code>cloudAutonomousVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the list of resource usage details for all the Cloud Autonomous Container Database&lt;br /&gt;in the specified Cloud Autonomous Exadata VM cluster.&lt;br /&gt;</td>
+    <td>Gets the list of resource usage details for all the Cloud Autonomous Container Database<br />in the specified Cloud Autonomous Exadata VM cluster.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -197,7 +197,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets the list of resource usage details for all the Cloud Autonomous Container Database&lt;br /&gt;in the specified Cloud Autonomous Exadata VM cluster.&lt;br /&gt;
+Gets the list of resource usage details for all the Cloud Autonomous Container Database<br />in the specified Cloud Autonomous Exadata VM cluster.<br />
 
 ```sql
 SELECT

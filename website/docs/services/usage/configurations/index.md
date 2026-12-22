@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tenantId"><code>tenantId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the configurations list for the UI drop-down list.&lt;br /&gt;</td>
+    <td>Returns the configurations list for the UI drop-down list.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="request_summarized_configurations">
 
-Returns the configurations list for the UI drop-down list.&lt;br /&gt;
+Returns the configurations list for the UI drop-down list.<br />
 
 ```sql
 EXEC oci.usage.configurations.request_summarized_configurations 

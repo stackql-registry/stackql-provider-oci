@@ -193,28 +193,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Retrieves configuration details for the specified HSM Cluster resource.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Retrieves configuration details for the specified HSM Cluster resource.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists all HSM cluster resources contained within the specified compartment.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Lists all HSM cluster resources contained within the specified compartment.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new HSM cluster resource.&lt;br /&gt;</td>
+    <td>Creates a new HSM cluster resource.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_hsm_cluster_deletion"><CopyableCode code="cancel_hsm_cluster_deletion" /></a></td>
@@ -228,28 +228,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a HSM Cluster resource to a different compartment within the same tenancy.&lt;br /&gt;</td>
+    <td>Moves a HSM Cluster resource to a different compartment within the same tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#download_certificate_signing_request"><CopyableCode code="download_certificate_signing_request" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Retrieves the certificate signing request for the designated HSM Cluster resource.&lt;br /&gt;</td>
+    <td>Retrieves the certificate signing request for the designated HSM Cluster resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#schedule_hsm_cluster_deletion"><CopyableCode code="schedule_hsm_cluster_deletion" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Schedules HSM cluster for deletion, update its lifecycle state to 'PENDING_DELETION' &lt;br /&gt;and deletes it after the retention period.&lt;br /&gt;</td>
+    <td>Schedules HSM cluster for deletion, update its lifecycle state to 'PENDING_DELETION' <br />and deletes it after the retention period.<br /></td>
 </tr>
 <tr>
     <td><a href="#upload_partition_certificates"><CopyableCode code="upload_partition_certificates" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-partitionCertificate"><code>partitionCertificate</code></a>, <a href="#parameter-partitionOwnerCertificate"><code>partitionOwnerCertificate</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Uploads the partition owner certificates to the HSM Cluster resource.&lt;br /&gt;</td>
+    <td>Uploads the partition owner certificates to the HSM Cluster resource.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -331,7 +331,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves configuration details for the specified HSM Cluster resource.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Retrieves configuration details for the specified HSM Cluster resource.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -354,7 +354,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists all HSM cluster resources contained within the specified compartment.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Lists all HSM cluster resources contained within the specified compartment.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -393,7 +393,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new HSM cluster resource.&lt;br /&gt;
+Creates a new HSM cluster resource.<br />
 
 ```sql
 INSERT INTO oci.kms.hsm_clusters (
@@ -470,20 +470,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
-UPDATE oci.kms.hsm_clusters
+REPLACE oci.kms.hsm_clusters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -537,7 +537,7 @@ EXEC oci.kms.hsm_clusters.cancel_hsm_cluster_deletion
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a HSM Cluster resource to a different compartment within the same tenancy.&lt;br /&gt;
+Moves a HSM Cluster resource to a different compartment within the same tenancy.<br />
 
 ```sql
 EXEC oci.kms.hsm_clusters.change_compartment 
@@ -555,7 +555,7 @@ EXEC oci.kms.hsm_clusters.change_compartment
 </TabItem>
 <TabItem value="download_certificate_signing_request">
 
-Retrieves the certificate signing request for the designated HSM Cluster resource.&lt;br /&gt;
+Retrieves the certificate signing request for the designated HSM Cluster resource.<br />
 
 ```sql
 EXEC oci.kms.hsm_clusters.download_certificate_signing_request 
@@ -569,7 +569,7 @@ EXEC oci.kms.hsm_clusters.download_certificate_signing_request
 </TabItem>
 <TabItem value="schedule_hsm_cluster_deletion">
 
-Schedules HSM cluster for deletion, update its lifecycle state to 'PENDING_DELETION' &lt;br /&gt;and deletes it after the retention period.&lt;br /&gt;
+Schedules HSM cluster for deletion, update its lifecycle state to 'PENDING_DELETION' <br />and deletes it after the retention period.<br />
 
 ```sql
 EXEC oci.kms.hsm_clusters.schedule_hsm_cluster_deletion 
@@ -587,7 +587,7 @@ EXEC oci.kms.hsm_clusters.schedule_hsm_cluster_deletion
 </TabItem>
 <TabItem value="upload_partition_certificates">
 
-Uploads the partition owner certificates to the HSM Cluster resource.&lt;br /&gt;
+Uploads the partition owner certificates to the HSM Cluster resource.<br />
 
 ```sql
 EXEC oci.kms.hsm_clusters.upload_partition_certificates 

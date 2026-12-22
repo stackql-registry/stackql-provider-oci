@@ -107,7 +107,7 @@ The DRG route table was retrieved.
 </TabItem>
 <TabItem value="list">
 
-All routing inside the DRG is driven by the contents of DRG route tables.&lt;br /&gt;DRG route tables contain rules which route packets to a particular network destination,&lt;br /&gt;represented as a DRG attachment.&lt;br /&gt;The routing decision for a packet entering a DRG is determined by the rules in the DRG route table&lt;br /&gt;assigned to the attachment-of-entry.&lt;br /&gt;&lt;br /&gt;Each DRG attachment can inject routes in any DRG route table, provided there is a statement corresponding to the attachment in the route table's `importDrgRouteDistribution`.&lt;br /&gt;You can also insert static routes into the DRG route tables.&lt;br /&gt;&lt;br /&gt;The DRG route table is always in the same compartment as the DRG. There must always be a default&lt;br /&gt;DRG route table for each attachment type.&lt;br /&gt;
+All routing inside the DRG is driven by the contents of DRG route tables.<br />DRG route tables contain rules which route packets to a particular network destination,<br />represented as a DRG attachment.<br />The routing decision for a packet entering a DRG is determined by the rules in the DRG route table<br />assigned to the attachment-of-entry.<br /><br />Each DRG attachment can inject routes in any DRG route table, provided there is a statement corresponding to the attachment in the route table's `importDrgRouteDistribution`.<br />You can also insert static routes into the DRG route tables.<br /><br />The DRG route table is always in the same compartment as the DRG. There must always be a default<br />DRG route table for each attachment type.<br />
 
 <table>
 <thead>
@@ -200,49 +200,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-importDrgRouteDistributionId"><code>importDrgRouteDistributionId</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the DRG route tables for the specified DRG.&lt;br /&gt;&lt;br /&gt;Use the `ListDrgRouteRules` operation to retrieve the route rules in a table.&lt;br /&gt;</td>
+    <td>Lists the DRG route tables for the specified DRG.<br /><br />Use the `ListDrgRouteRules` operation to retrieve the route rules in a table.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-drgId"><code>drgId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new DRG route table for the specified DRG. Assign the DRG route table to a DRG attachment&lt;br /&gt;using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.&lt;br /&gt;</td>
+    <td>Creates a new DRG route table for the specified DRG. Assign the DRG route table to a DRG attachment<br />using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified DRG route table.&lt;br /&gt;</td>
+    <td>Updates the specified DRG route table.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified DRG route table. There must not be any DRG attachments assigned.&lt;br /&gt;</td>
+    <td>Deletes the specified DRG route table. There must not be any DRG attachments assigned.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_drg_route_rules"><CopyableCode code="add_drg_route_rules" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds one or more static route rules to the specified DRG route table.&lt;br /&gt;</td>
+    <td>Adds one or more static route rules to the specified DRG route table.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_drg_route_rules"><CopyableCode code="remove_drg_route_rules" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Removes one or more route rules from the specified DRG route table.&lt;br /&gt;</td>
+    <td>Removes one or more route rules from the specified DRG route table.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_import_drg_route_distribution"><CopyableCode code="remove_import_drg_route_distribution" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removes the import route distribution from the DRG route table so no routes are imported&lt;br /&gt;into it.&lt;br /&gt;</td>
+    <td>Removes the import route distribution from the DRG route table so no routes are imported<br />into it.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -361,7 +361,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the DRG route tables for the specified DRG.&lt;br /&gt;&lt;br /&gt;Use the `ListDrgRouteRules` operation to retrieve the route rules in a table.&lt;br /&gt;
+Lists the DRG route tables for the specified DRG.<br /><br />Use the `ListDrgRouteRules` operation to retrieve the route rules in a table.<br />
 
 ```sql
 SELECT
@@ -402,7 +402,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new DRG route table for the specified DRG. Assign the DRG route table to a DRG attachment&lt;br /&gt;using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.&lt;br /&gt;
+Creates a new DRG route table for the specified DRG. Assign the DRG route table to a DRG attachment<br />using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.<br />
 
 ```sql
 INSERT INTO oci.network.drg_route_tables (
@@ -488,20 +488,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified DRG route table.&lt;br /&gt;
+Updates the specified DRG route table.<br />
 
 ```sql
-UPDATE oci.network.drg_route_tables
+REPLACE oci.network.drg_route_tables
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -538,7 +538,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified DRG route table. There must not be any DRG attachments assigned.&lt;br /&gt;
+Deletes the specified DRG route table. There must not be any DRG attachments assigned.<br />
 
 ```sql
 DELETE FROM oci.network.drg_route_tables
@@ -563,7 +563,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_drg_route_rules">
 
-Adds one or more static route rules to the specified DRG route table.&lt;br /&gt;
+Adds one or more static route rules to the specified DRG route table.<br />
 
 ```sql
 EXEC oci.network.drg_route_tables.add_drg_route_rules 
@@ -579,7 +579,7 @@ EXEC oci.network.drg_route_tables.add_drg_route_rules
 </TabItem>
 <TabItem value="remove_drg_route_rules">
 
-Removes one or more route rules from the specified DRG route table.&lt;br /&gt;
+Removes one or more route rules from the specified DRG route table.<br />
 
 ```sql
 EXEC oci.network.drg_route_tables.remove_drg_route_rules 
@@ -594,7 +594,7 @@ EXEC oci.network.drg_route_tables.remove_drg_route_rules
 </TabItem>
 <TabItem value="remove_import_drg_route_distribution">
 
-Removes the import route distribution from the DRG route table so no routes are imported&lt;br /&gt;into it.&lt;br /&gt;
+Removes the import route distribution from the DRG route table so no routes are imported<br />into it.<br />
 
 ```sql
 EXEC oci.network.drg_route_tables.remove_import_drg_route_distribution 

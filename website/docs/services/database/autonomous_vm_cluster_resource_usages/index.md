@@ -181,7 +181,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousVmClusterId"><code>autonomousVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Get the resource usage details for the specified Autonomous Exadata VM cluster.&lt;br /&gt;</td>
+    <td>Get the resource usage details for the specified Autonomous Exadata VM cluster.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -227,7 +227,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get the resource usage details for the specified Autonomous Exadata VM cluster.&lt;br /&gt;
+Get the resource usage details for the specified Autonomous Exadata VM cluster.<br />
 
 ```sql
 SELECT

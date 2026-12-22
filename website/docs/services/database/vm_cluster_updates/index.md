@@ -102,7 +102,7 @@ The maintenance update package.
 </TabItem>
 <TabItem value="list">
 
-A maintenance update for a VM cluster. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A maintenance update for a VM cluster. Applies to Exadata Cloud@Customer instances only.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -183,14 +183,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-updateId"><code>updateId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about a specified maintenance update package for a VM cluster. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Gets information about a specified maintenance update package for a VM cluster. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-updateType"><code>updateType</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the maintenance updates that can be applied to the specified VM cluster. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Lists the maintenance updates that can be applied to the specified VM cluster. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -262,7 +262,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a specified maintenance update package for a VM cluster. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Gets information about a specified maintenance update package for a VM cluster. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 SELECT
@@ -285,7 +285,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the maintenance updates that can be applied to the specified VM cluster. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Lists the maintenance updates that can be applied to the specified VM cluster. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 SELECT

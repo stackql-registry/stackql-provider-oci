@@ -91,14 +91,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the Autonomous AI Database regional wallet details.&lt;br /&gt;</td>
+    <td>Gets the Autonomous AI Database regional wallet details.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Autonomous AI Database regional wallet.&lt;br /&gt;</td>
+    <td>Updates the Autonomous AI Database regional wallet.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the Autonomous AI Database regional wallet details.&lt;br /&gt;
+Gets the Autonomous AI Database regional wallet details.<br />
 
 ```sql
 SELECT
@@ -155,20 +155,20 @@ AND opc-request-id = '{{ opc-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the Autonomous AI Database regional wallet.&lt;br /&gt;
+Updates the Autonomous AI Database regional wallet.<br />
 
 ```sql
-UPDATE oci.database.autonomous_database_regional_wallets
+REPLACE oci.database.autonomous_database_regional_wallets
 SET 
 gracePeriod = {{ gracePeriod }},
 shouldRotate = {{ shouldRotate }}

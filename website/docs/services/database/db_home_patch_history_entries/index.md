@@ -163,14 +163,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbHomeId"><code>dbHomeId</code></a>, <a href="#parameter-patchHistoryEntryId"><code>patchHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the patch history details for the specified patchHistoryEntryId&lt;br /&gt;</td>
+    <td>Gets the patch history details for the specified patchHistoryEntryId<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbHomeId"><code>dbHomeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the history of patch operations on the specified Database Home.&lt;br /&gt;</td>
+    <td>Lists the history of patch operations on the specified Database Home.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -227,7 +227,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the patch history details for the specified patchHistoryEntryId&lt;br /&gt;
+Gets the patch history details for the specified patchHistoryEntryId<br />
 
 ```sql
 SELECT
@@ -247,7 +247,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the history of patch operations on the specified Database Home.&lt;br /&gt;
+Lists the history of patch operations on the specified Database Home.<br />
 
 ```sql
 SELECT

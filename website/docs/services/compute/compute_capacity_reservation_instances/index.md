@@ -111,7 +111,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-capacityReservationId"><code>capacityReservationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the instances launched under a capacity reservation. You can filter results by specifying criteria.&lt;br /&gt;</td>
+    <td>Lists the instances launched under a capacity reservation. You can filter results by specifying criteria.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -187,7 +187,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the instances launched under a capacity reservation. You can filter results by specifying criteria.&lt;br /&gt;
+Lists the instances launched under a capacity reservation. You can filter results by specifying criteria.<br />
 
 ```sql
 SELECT

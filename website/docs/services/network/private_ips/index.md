@@ -147,7 +147,7 @@ The private IP.
 </TabItem>
 <TabItem value="list">
 
-A *private IP* is a conceptual term that refers to an IPv4 private IP address and related properties.&lt;br /&gt;The `privateIp` object is the API representation of a private IP.&lt;br /&gt;&lt;br /&gt;**Note:** For information about IPv6 addresses, see &#91;Ipv6&#93;(#/en/iaas/latest/Ipv6/).&lt;br /&gt;&lt;br /&gt;Each instance has a *primary private IP* that is automatically created and&lt;br /&gt;assigned to the primary VNIC during instance launch. If you add a secondary&lt;br /&gt;VNIC to the instance, it also automatically gets a primary private IP. You&lt;br /&gt;can't remove a primary private IP from its VNIC. The primary private IP is&lt;br /&gt;automatically deleted when the VNIC is terminated.&lt;br /&gt;&lt;br /&gt;You can add *secondary private IPs* to a VNIC after it's created. For more&lt;br /&gt;information, see the `privateIp` operations and also&lt;br /&gt;&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).&lt;br /&gt;&lt;br /&gt;**Note:** Only&lt;br /&gt;&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps) and&lt;br /&gt;&#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp) work with&lt;br /&gt;*primary* private IPs. To create and update primary private IPs, you instead&lt;br /&gt;work with instance and VNIC operations. For example, a primary private IP's&lt;br /&gt;properties come from the values you specify in&lt;br /&gt;&#91;CreateVnicDetails&#93;(#/en/iaas/latest/CreateVnicDetails/) when calling either&lt;br /&gt;&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) or&lt;br /&gt;&#91;AttachVnic&#93;(#/en/iaas/latest/VnicAttachment/AttachVnic). To update the hostname&lt;br /&gt;for a primary private IP, you use &#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;`PrivateIp` objects that are created for use with the Oracle Cloud VMware Solution are&lt;br /&gt;assigned to a VLAN and not a VNIC in a subnet. See the&lt;br /&gt;descriptions of the relevant attributes in the `PrivateIp` object. Also see&lt;br /&gt;&#91;Vlan&#93;(#/en/iaas/latest/Vlan).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A *private IP* is a conceptual term that refers to an IPv4 private IP address and related properties.<br />The `privateIp` object is the API representation of a private IP.<br /><br />**Note:** For information about IPv6 addresses, see &#91;Ipv6&#93;(#/en/iaas/latest/Ipv6/).<br /><br />Each instance has a *primary private IP* that is automatically created and<br />assigned to the primary VNIC during instance launch. If you add a secondary<br />VNIC to the instance, it also automatically gets a primary private IP. You<br />can't remove a primary private IP from its VNIC. The primary private IP is<br />automatically deleted when the VNIC is terminated.<br /><br />You can add *secondary private IPs* to a VNIC after it's created. For more<br />information, see the `privateIp` operations and also<br />&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).<br /><br />**Note:** Only<br />&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps) and<br />&#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp) work with<br />*primary* private IPs. To create and update primary private IPs, you instead<br />work with instance and VNIC operations. For example, a primary private IP's<br />properties come from the values you specify in<br />&#91;CreateVnicDetails&#93;(#/en/iaas/latest/CreateVnicDetails/) when calling either<br />&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) or<br />&#91;AttachVnic&#93;(#/en/iaas/latest/VnicAttachment/AttachVnic). To update the hostname<br />for a primary private IP, you use &#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br /><br />`PrivateIp` objects that are created for use with the Oracle Cloud VMware Solution are<br />assigned to a VLAN and not a VNIC in a subnet. See the<br />descriptions of the relevant attributes in the `PrivateIp` object. Also see<br />&#91;Vlan&#93;(#/en/iaas/latest/Vlan).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -273,56 +273,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-privateIpId"><code>privateIpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Alternatively, you can get the object by using&lt;br /&gt;&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps)&lt;br /&gt;with the private IP address (for example, 10.0.3.3) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Gets the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Alternatively, you can get the object by using<br />&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps)<br />with the private IP address (for example, 10.0.3.3) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-ipAddress"><code>ipAddress</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-vnicId"><code>vnicId</code></a>, <a href="#parameter-ipState"><code>ipState</code></a>, <a href="#parameter-lifetime"><code>lifetime</code></a>, <a href="#parameter-vlanId"><code>vlanId</code></a></td>
-    <td>Lists the &#91;PrivateIp&#93;(#/en/iaas/latest/PrivateIp/) objects based&lt;br /&gt;on one of these filters:&lt;br /&gt;&lt;br /&gt;  - Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  - VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  - Both private IP address and subnet OCID: This lets&lt;br /&gt;  you get a `privateIP` object based on its private IP&lt;br /&gt;  address (for example, 10.0.3.3) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,&lt;br /&gt;  &#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp)&lt;br /&gt;  requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;If you're listing all the private IPs associated with a given subnet&lt;br /&gt;or VNIC, the response includes both primary and secondary private IPs.&lt;br /&gt;&lt;br /&gt;If you are an Oracle Cloud VMware Solution customer and have VLANs&lt;br /&gt;in your VCN, you can filter the list by VLAN &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). See &#91;Vlan&#93;(#/en/iaas/latest/Vlan).&lt;br /&gt;</td>
+    <td>Lists the &#91;PrivateIp&#93;(#/en/iaas/latest/PrivateIp/) objects based<br />on one of these filters:<br /><br />  - Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  - VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  - Both private IP address and subnet OCID: This lets<br />  you get a `privateIP` object based on its private IP<br />  address (for example, 10.0.3.3) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,<br />  &#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp)<br />  requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />If you're listing all the private IPs associated with a given subnet<br />or VNIC, the response includes both primary and secondary private IPs.<br /><br />If you are an Oracle Cloud VMware Solution customer and have VLANs<br />in your VCN, you can filter the list by VLAN &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). See &#91;Vlan&#93;(#/en/iaas/latest/Vlan).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a private IP.&lt;br /&gt;For more information about private IPs, see&lt;br /&gt;&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).&lt;br /&gt;</td>
+    <td>Creates a private IP.<br />For more information about private IPs, see<br />&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-privateIpId"><code>privateIpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  - Move a secondary private IP to a different VNIC in the same subnet.&lt;br /&gt;  - Change the display name for a secondary private IP.&lt;br /&gt;  - Change the hostname for a secondary private IP.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs.&lt;br /&gt;To update the hostname for the primary IP on a VNIC, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;</td>
+    <td>Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Use this operation if you want to:<br /><br />  - Move a secondary private IP to a different VNIC in the same subnet.<br />  - Change the display name for a secondary private IP.<br />  - Change the hostname for a secondary private IP.<br /><br />This operation cannot be used with primary private IPs.<br />To update the hostname for the primary IP on a VNIC, use<br />&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-privateIpId"><code>privateIpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Unassigns and deletes the specified private IP. You must&lt;br /&gt;specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). The private IP address is returned to&lt;br /&gt;the subnet's pool of available addresses.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs, which are&lt;br /&gt;automatically unassigned and deleted when the VNIC is terminated.&lt;br /&gt;&lt;br /&gt;**Important:** If a secondary private IP is the&lt;br /&gt;&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),&lt;br /&gt;unassigning it from the VNIC causes that route rule to blackhole and the traffic&lt;br /&gt;will be dropped.&lt;br /&gt;</td>
+    <td>Unassigns and deletes the specified private IP. You must<br />specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). The private IP address is returned to<br />the subnet's pool of available addresses.<br /><br />This operation cannot be used with primary private IPs, which are<br />automatically unassigned and deleted when the VNIC is terminated.<br /><br />**Important:** If a secondary private IP is the<br />&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),<br />unassigning it from the VNIC causes that route rule to blackhole and the traffic<br />will be dropped.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_create_private_ips"><CopyableCode code="bulk_create_private_ips" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkCreatePrivateIpItem"><code>bulkCreatePrivateIpItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Create secondary private IPv4 addresses.&lt;br /&gt;</td>
+    <td>Create secondary private IPv4 addresses.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_delete_private_ips"><CopyableCode code="bulk_delete_private_ips" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkDeletePrivateIpItem"><code>bulkDeletePrivateIpItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Unassign and delete secondary private IPv4s for a VNIC.&lt;br /&gt;</td>
+    <td>Unassign and delete secondary private IPv4s for a VNIC.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_detach_private_ips"><CopyableCode code="bulk_detach_private_ips" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkDetachPrivateIpItem"><code>bulkDetachPrivateIpItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Unassign the specified private IP addresses from the Virtual Network Interface Card (VNIC). You must specify the PrivateIP object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Unassign the specified private IP addresses from the Virtual Network Interface Card (VNIC). You must specify the PrivateIP object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_update_private_ips"><CopyableCode code="bulk_update_private_ips" /></a></td>
@@ -336,7 +336,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-privateIpId"><code>privateIpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Unassign the specified PrivateIP address from Virtual Network Interface Card (VNIC). You must specify the PrivateIP &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Unassign the specified PrivateIP address from Virtual Network Interface Card (VNIC). You must specify the PrivateIP &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -433,7 +433,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Alternatively, you can get the object by using&lt;br /&gt;&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps)&lt;br /&gt;with the private IP address (for example, 10.0.3.3) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Gets the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Alternatively, you can get the object by using<br />&#91;ListPrivateIps&#93;(#/en/iaas/latest/PrivateIp/ListPrivateIps)<br />with the private IP address (for example, 10.0.3.3) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -463,7 +463,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the &#91;PrivateIp&#93;(#/en/iaas/latest/PrivateIp/) objects based&lt;br /&gt;on one of these filters:&lt;br /&gt;&lt;br /&gt;  - Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  - VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  - Both private IP address and subnet OCID: This lets&lt;br /&gt;  you get a `privateIP` object based on its private IP&lt;br /&gt;  address (for example, 10.0.3.3) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,&lt;br /&gt;  &#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp)&lt;br /&gt;  requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;If you're listing all the private IPs associated with a given subnet&lt;br /&gt;or VNIC, the response includes both primary and secondary private IPs.&lt;br /&gt;&lt;br /&gt;If you are an Oracle Cloud VMware Solution customer and have VLANs&lt;br /&gt;in your VCN, you can filter the list by VLAN &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). See &#91;Vlan&#93;(#/en/iaas/latest/Vlan).&lt;br /&gt;
+Lists the &#91;PrivateIp&#93;(#/en/iaas/latest/PrivateIp/) objects based<br />on one of these filters:<br /><br />  - Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  - VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  - Both private IP address and subnet OCID: This lets<br />  you get a `privateIP` object based on its private IP<br />  address (for example, 10.0.3.3) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,<br />  &#91;GetPrivateIp&#93;(#/en/iaas/latest/PrivateIp/GetPrivateIp)<br />  requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />If you're listing all the private IPs associated with a given subnet<br />or VNIC, the response includes both primary and secondary private IPs.<br /><br />If you are an Oracle Cloud VMware Solution customer and have VLANs<br />in your VCN, you can filter the list by VLAN &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). See &#91;Vlan&#93;(#/en/iaas/latest/Vlan).<br />
 
 ```sql
 SELECT
@@ -512,7 +512,7 @@ AND vlanId = '{{ vlanId }}'
 >
 <TabItem value="create">
 
-Creates a private IP.&lt;br /&gt;For more information about private IPs, see&lt;br /&gt;&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).&lt;br /&gt;
+Creates a private IP.<br />For more information about private IPs, see<br />&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).<br />
 
 ```sql
 INSERT INTO oci.network.private_ips (
@@ -666,20 +666,20 @@ vnicId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  - Move a secondary private IP to a different VNIC in the same subnet.&lt;br /&gt;  - Change the display name for a secondary private IP.&lt;br /&gt;  - Change the hostname for a secondary private IP.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs.&lt;br /&gt;To update the hostname for the primary IP on a VNIC, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;
+Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Use this operation if you want to:<br /><br />  - Move a secondary private IP to a different VNIC in the same subnet.<br />  - Change the display name for a secondary private IP.<br />  - Change the hostname for a secondary private IP.<br /><br />This operation cannot be used with primary private IPs.<br />To update the hostname for the primary IP on a VNIC, use<br />&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br />
 
 ```sql
-UPDATE oci.network.private_ips
+REPLACE oci.network.private_ips
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -726,7 +726,7 @@ vnicId;
 >
 <TabItem value="delete">
 
-Unassigns and deletes the specified private IP. You must&lt;br /&gt;specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). The private IP address is returned to&lt;br /&gt;the subnet's pool of available addresses.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs, which are&lt;br /&gt;automatically unassigned and deleted when the VNIC is terminated.&lt;br /&gt;&lt;br /&gt;**Important:** If a secondary private IP is the&lt;br /&gt;&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),&lt;br /&gt;unassigning it from the VNIC causes that route rule to blackhole and the traffic&lt;br /&gt;will be dropped.&lt;br /&gt;
+Unassigns and deletes the specified private IP. You must<br />specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). The private IP address is returned to<br />the subnet's pool of available addresses.<br /><br />This operation cannot be used with primary private IPs, which are<br />automatically unassigned and deleted when the VNIC is terminated.<br /><br />**Important:** If a secondary private IP is the<br />&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),<br />unassigning it from the VNIC causes that route rule to blackhole and the traffic<br />will be dropped.<br />
 
 ```sql
 DELETE FROM oci.network.private_ips
@@ -753,7 +753,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="bulk_create_private_ips">
 
-Create secondary private IPv4 addresses.&lt;br /&gt;
+Create secondary private IPv4 addresses.<br />
 
 ```sql
 EXEC oci.network.private_ips.bulk_create_private_ips 
@@ -772,7 +772,7 @@ EXEC oci.network.private_ips.bulk_create_private_ips
 </TabItem>
 <TabItem value="bulk_delete_private_ips">
 
-Unassign and delete secondary private IPv4s for a VNIC.&lt;br /&gt;
+Unassign and delete secondary private IPv4s for a VNIC.<br />
 
 ```sql
 EXEC oci.network.private_ips.bulk_delete_private_ips 
@@ -791,7 +791,7 @@ EXEC oci.network.private_ips.bulk_delete_private_ips
 </TabItem>
 <TabItem value="bulk_detach_private_ips">
 
-Unassign the specified private IP addresses from the Virtual Network Interface Card (VNIC). You must specify the PrivateIP object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Unassign the specified private IP addresses from the Virtual Network Interface Card (VNIC). You must specify the PrivateIP object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 EXEC oci.network.private_ips.bulk_detach_private_ips 
@@ -825,7 +825,7 @@ EXEC oci.network.private_ips.bulk_update_private_ips
 </TabItem>
 <TabItem value="private_ip_vnic_detach">
 
-Unassign the specified PrivateIP address from Virtual Network Interface Card (VNIC). You must specify the PrivateIP &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Unassign the specified PrivateIP address from Virtual Network Interface Card (VNIC). You must specify the PrivateIP &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 EXEC oci.network.private_ips.private_ip_vnic_detach 

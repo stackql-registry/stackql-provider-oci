@@ -111,21 +111,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-backupId"><code>backupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets information about the specified external backup job.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;</td>
+    <td>Gets information about the specified external backup job.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-dbVersion"><code>dbVersion</code></a>, <a href="#parameter-dbName"><code>dbName</code></a>, <a href="#parameter-externalDatabaseIdentifier"><code>externalDatabaseIdentifier</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-characterSet"><code>characterSet</code></a>, <a href="#parameter-ncharacterSet"><code>ncharacterSet</code></a>, <a href="#parameter-databaseMode"><code>databaseMode</code></a>, <a href="#parameter-databaseEdition"><code>databaseEdition</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new backup resource and returns the information the caller needs to back up an on-premises Oracle Database to Oracle Cloud Infrastructure.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;</td>
+    <td>Creates a new backup resource and returns the information the caller needs to back up an on-premises Oracle Database to Oracle Cloud Infrastructure.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br /></td>
 </tr>
 <tr>
     <td><a href="#complete_external_backup_job"><CopyableCode code="complete_external_backup_job" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-backupId"><code>backupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Changes the status of the standalone backup resource to `ACTIVE` after the backup is created from the on-premises database and placed in Oracle Cloud Infrastructure Object Storage.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;</td>
+    <td>Changes the status of the standalone backup resource to `ACTIVE` after the backup is created from the on-premises database and placed in Oracle Cloud Infrastructure Object Storage.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -176,7 +176,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified external backup job.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;
+Gets information about the specified external backup job.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br />
 
 ```sql
 SELECT
@@ -207,7 +207,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a new backup resource and returns the information the caller needs to back up an on-premises Oracle Database to Oracle Cloud Infrastructure.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;
+Creates a new backup resource and returns the information the caller needs to back up an on-premises Oracle Database to Oracle Cloud Infrastructure.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br />
 
 ```sql
 INSERT INTO oci.database.external_backup_jobs (
@@ -331,7 +331,7 @@ userName
 >
 <TabItem value="complete_external_backup_job">
 
-Changes the status of the standalone backup resource to `ACTIVE` after the backup is created from the on-premises database and placed in Oracle Cloud Infrastructure Object Storage.&lt;br /&gt;&lt;br /&gt;**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.&lt;br /&gt;
+Changes the status of the standalone backup resource to `ACTIVE` after the backup is created from the on-premises database and placed in Oracle Cloud Infrastructure Object Storage.<br /><br />**Note:** This API is used by an Oracle Cloud Infrastructure Python script that is packaged with the Oracle Cloud Infrastructure CLI. Oracle recommends that you use the script instead using the API directly. See &#91;Migrating an On-Premises Database to Oracle Cloud Infrastructure by Creating a Backup in the Cloud&#93;(/Content/Database/Tasks/mig-onprembackup.htm) for more information.<br />
 
 ```sql
 EXEC oci.database.external_backup_jobs.complete_external_backup_job 

@@ -137,7 +137,7 @@ The IPv6 was retrievd.
 </TabItem>
 <TabItem value="list">
 
-An *IPv6* is a conceptual term that refers to an IPv6 address and related properties.&lt;br /&gt;The `IPv6` object is the API representation of an IPv6.&lt;br /&gt;&lt;br /&gt;You can create and assign an IPv6 to any VNIC that is in an IPv6-enabled subnet in an&lt;br /&gt;IPv6-enabled VCN.&lt;br /&gt;&lt;br /&gt;**Note:** IPv6 addressing is supported for all commercial and government regions. For important&lt;br /&gt;details about IPv6 addressing in a VCN, see &#91;IPv6 Addresses&#93;(/iaas/Content/Network/Concepts/ipv6.htm).&lt;br /&gt;
+An *IPv6* is a conceptual term that refers to an IPv6 address and related properties.<br />The `IPv6` object is the API representation of an IPv6.<br /><br />You can create and assign an IPv6 to any VNIC that is in an IPv6-enabled subnet in an<br />IPv6-enabled VCN.<br /><br />**Note:** IPv6 addressing is supported for all commercial and government regions. For important<br />details about IPv6 addressing in a VCN, see &#91;IPv6 Addresses&#93;(/iaas/Content/Network/Concepts/ipv6.htm).<br />
 
 <table>
 <thead>
@@ -253,70 +253,70 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipv6Id"><code>ipv6Id</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Alternatively, you can get the object by using&lt;br /&gt;&#91;ListIpv6s&#93;(#/en/iaas/latest/Ipv6/ListIpv6s)&lt;br /&gt;with the IPv6 address (for example, 2001:0db8:0123:1111:98fe:dcba:9876:4321) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Gets the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Alternatively, you can get the object by using<br />&#91;ListIpv6s&#93;(#/en/iaas/latest/Ipv6/ListIpv6s)<br />with the IPv6 address (for example, 2001:0db8:0123:1111:98fe:dcba:9876:4321) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-ipAddress"><code>ipAddress</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-vnicId"><code>vnicId</code></a>, <a href="#parameter-ipState"><code>ipState</code></a>, <a href="#parameter-lifetime"><code>lifetime</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the &#91;IPv6&#93;(#/en/iaas/latest/Ipv6/) objects based&lt;br /&gt;on one of these filters:&lt;br /&gt;&lt;br /&gt;  * Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  * VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  * Both IPv6 address and subnet OCID: This lets you get an `Ipv6` object based on its private&lt;br /&gt;  IPv6 address (for example, 2001:0db8:0123:1111:abcd:ef01:2345:6789) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,&lt;br /&gt;  &#91;GetIpv6&#93;(#/en/iaas/latest/Ipv6/GetIpv6) requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Lists the &#91;IPv6&#93;(#/en/iaas/latest/Ipv6/) objects based<br />on one of these filters:<br /><br />  * Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  * VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  * Both IPv6 address and subnet OCID: This lets you get an `Ipv6` object based on its private<br />  IPv6 address (for example, 2001:0db8:0123:1111:abcd:ef01:2345:6789) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,<br />  &#91;GetIpv6&#93;(#/en/iaas/latest/Ipv6/GetIpv6) requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates an IPv6 for the specified VNIC.&lt;br /&gt;</td>
+    <td>Creates an IPv6 for the specified VNIC.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipv6Id"><code>ipv6Id</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  * Move an IPv6 to a different VNIC in the same subnet.&lt;br /&gt;  * Enable/disable internet access for an IPv6.&lt;br /&gt;  * Change the display name for an IPv6.&lt;br /&gt;  * Update resource tags for an IPv6.&lt;br /&gt;</td>
+    <td>Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Use this operation if you want to:<br /><br />  * Move an IPv6 to a different VNIC in the same subnet.<br />  * Enable/disable internet access for an IPv6.<br />  * Change the display name for an IPv6.<br />  * Update resource tags for an IPv6.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-ipv6Id"><code>ipv6Id</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Unassigns and deletes the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;The IPv6 address is returned to the subnet's pool of available addresses.&lt;br /&gt;</td>
+    <td>Unassigns and deletes the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />The IPv6 address is returned to the subnet's pool of available addresses.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_create_ipv6s"><CopyableCode code="bulk_create_ipv6s" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkCreateIpv6sItem"><code>bulkCreateIpv6sItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Create new IPv6s in bulk for a VNIC or subnet.&lt;br /&gt;</td>
+    <td>Create new IPv6s in bulk for a VNIC or subnet.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_delete_ipv6s"><CopyableCode code="bulk_delete_ipv6s" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkDeleteIpv6sItem"><code>bulkDeleteIpv6sItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Unassign and delete IPv6s for a VNIC in bulk.&lt;br /&gt;</td>
+    <td>Unassign and delete IPv6s for a VNIC in bulk.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_detach_ipv6s"><CopyableCode code="bulk_detach_ipv6s" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkDetachIpv6sItem"><code>bulkDetachIpv6sItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Detach the specified IPv6s.&lt;br /&gt;</td>
+    <td>Detach the specified IPv6s.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_update_ipv6s"><CopyableCode code="bulk_update_ipv6s" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bulkUpdateIpv6sItem"><code>bulkUpdateIpv6sItem</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified IPv6s in bulk.&lt;br /&gt;</td>
+    <td>Updates the specified IPv6s in bulk.<br /></td>
 </tr>
 <tr>
     <td><a href="#ipv6_vnic_detach"><CopyableCode code="ipv6_vnic_detach" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-ipv6Id"><code>ipv6Id</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Unassign the specified IPv6 address from Virtual Network Interface Card (VNIC). You must specify the IPv6 &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Unassign the specified IPv6 address from Virtual Network Interface Card (VNIC). You must specify the IPv6 &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -408,7 +408,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Alternatively, you can get the object by using&lt;br /&gt;&#91;ListIpv6s&#93;(#/en/iaas/latest/Ipv6/ListIpv6s)&lt;br /&gt;with the IPv6 address (for example, 2001:0db8:0123:1111:98fe:dcba:9876:4321) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Gets the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Alternatively, you can get the object by using<br />&#91;ListIpv6s&#93;(#/en/iaas/latest/Ipv6/ListIpv6s)<br />with the IPv6 address (for example, 2001:0db8:0123:1111:98fe:dcba:9876:4321) and subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -437,7 +437,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the &#91;IPv6&#93;(#/en/iaas/latest/Ipv6/) objects based&lt;br /&gt;on one of these filters:&lt;br /&gt;&lt;br /&gt;  * Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  * VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;  * Both IPv6 address and subnet OCID: This lets you get an `Ipv6` object based on its private&lt;br /&gt;  IPv6 address (for example, 2001:0db8:0123:1111:abcd:ef01:2345:6789) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,&lt;br /&gt;  &#91;GetIpv6&#93;(#/en/iaas/latest/Ipv6/GetIpv6) requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Lists the &#91;IPv6&#93;(#/en/iaas/latest/Ipv6/) objects based<br />on one of these filters:<br /><br />  * Subnet &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  * VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />  * Both IPv6 address and subnet OCID: This lets you get an `Ipv6` object based on its private<br />  IPv6 address (for example, 2001:0db8:0123:1111:abcd:ef01:2345:6789) and not its &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For comparison,<br />  &#91;GetIpv6&#93;(#/en/iaas/latest/Ipv6/GetIpv6) requires the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -484,7 +484,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates an IPv6 for the specified VNIC.&lt;br /&gt;
+Creates an IPv6 for the specified VNIC.<br />
 
 ```sql
 INSERT INTO oci.network.ipv6s (
@@ -628,20 +628,20 @@ vnicId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  * Move an IPv6 to a different VNIC in the same subnet.&lt;br /&gt;  * Enable/disable internet access for an IPv6.&lt;br /&gt;  * Change the display name for an IPv6.&lt;br /&gt;  * Update resource tags for an IPv6.&lt;br /&gt;
+Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />Use this operation if you want to:<br /><br />  * Move an IPv6 to a different VNIC in the same subnet.<br />  * Enable/disable internet access for an IPv6.<br />  * Change the display name for an IPv6.<br />  * Update resource tags for an IPv6.<br />
 
 ```sql
-UPDATE oci.network.ipv6s
+REPLACE oci.network.ipv6s
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -687,7 +687,7 @@ vnicId;
 >
 <TabItem value="delete">
 
-Unassigns and deletes the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;The IPv6 address is returned to the subnet's pool of available addresses.&lt;br /&gt;
+Unassigns and deletes the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />The IPv6 address is returned to the subnet's pool of available addresses.<br />
 
 ```sql
 DELETE FROM oci.network.ipv6s
@@ -715,7 +715,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="bulk_create_ipv6s">
 
-Create new IPv6s in bulk for a VNIC or subnet.&lt;br /&gt;
+Create new IPv6s in bulk for a VNIC or subnet.<br />
 
 ```sql
 EXEC oci.network.ipv6s.bulk_create_ipv6s 
@@ -733,7 +733,7 @@ EXEC oci.network.ipv6s.bulk_create_ipv6s
 </TabItem>
 <TabItem value="bulk_delete_ipv6s">
 
-Unassign and delete IPv6s for a VNIC in bulk.&lt;br /&gt;
+Unassign and delete IPv6s for a VNIC in bulk.<br />
 
 ```sql
 EXEC oci.network.ipv6s.bulk_delete_ipv6s 
@@ -751,7 +751,7 @@ EXEC oci.network.ipv6s.bulk_delete_ipv6s
 </TabItem>
 <TabItem value="bulk_detach_ipv6s">
 
-Detach the specified IPv6s.&lt;br /&gt;
+Detach the specified IPv6s.<br />
 
 ```sql
 EXEC oci.network.ipv6s.bulk_detach_ipv6s 
@@ -768,7 +768,7 @@ EXEC oci.network.ipv6s.bulk_detach_ipv6s
 </TabItem>
 <TabItem value="bulk_update_ipv6s">
 
-Updates the specified IPv6s in bulk.&lt;br /&gt;
+Updates the specified IPv6s in bulk.<br />
 
 ```sql
 EXEC oci.network.ipv6s.bulk_update_ipv6s 
@@ -785,7 +785,7 @@ EXEC oci.network.ipv6s.bulk_update_ipv6s
 </TabItem>
 <TabItem value="ipv6_vnic_detach">
 
-Unassign the specified IPv6 address from Virtual Network Interface Card (VNIC). You must specify the IPv6 &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Unassign the specified IPv6 address from Virtual Network Interface Card (VNIC). You must specify the IPv6 &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 EXEC oci.network.ipv6s.ipv6_vnic_detach 

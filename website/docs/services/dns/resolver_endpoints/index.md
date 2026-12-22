@@ -112,7 +112,7 @@ A Response containing a single resolver endpoint object.
 </TabItem>
 <TabItem value="list">
 
-An OCI DNS resolver endpoint.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An OCI DNS resolver endpoint.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -203,35 +203,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-resolverEndpointName"><code>resolverEndpointName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about a specific resolver endpoint.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a resolver endpoint in the DELETED lifecycle state will result&lt;br /&gt;in a `404` response to be consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets information about a specific resolver endpoint.<br /><br />Note that attempting to get a resolver endpoint in the DELETED lifecycle state will result<br />in a `404` response to be consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets a list of all endpoints within a resolver. The collection can be filtered by name or lifecycle state.&lt;br /&gt;It can be sorted on creation time or name both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include resolver endpoints in the DELETED&lt;br /&gt;lifecycle state to be consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets a list of all endpoints within a resolver. The collection can be filtered by name or lifecycle state.<br />It can be sorted on creation time or name both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include resolver endpoints in the DELETED<br />lifecycle state to be consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-isForwarding"><code>isForwarding</code></a>, <a href="#parameter-isListening"><code>isListening</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Creates a new resolver endpoint in the same compartment as the resolver.&lt;br /&gt;</td>
+    <td>Creates a new resolver endpoint in the same compartment as the resolver.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-resolverEndpointName"><code>resolverEndpointName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the specified resolver endpoint with your new information.&lt;br /&gt;</td>
+    <td>Updates the specified resolver endpoint with your new information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-resolverEndpointName"><code>resolverEndpointName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Deletes the specified resolver endpoint.&lt;br /&gt;&lt;br /&gt;Note that attempting to delete a resolver endpoint in the DELETED lifecycle state will result in&lt;br /&gt;a `404` response to be consistent with other operations of the API. Resolver endpoints may not&lt;br /&gt;be deleted if they are referenced by a resolver rule.&lt;br /&gt;</td>
+    <td>Deletes the specified resolver endpoint.<br /><br />Note that attempting to delete a resolver endpoint in the DELETED lifecycle state will result in<br />a `404` response to be consistent with other operations of the API. Resolver endpoints may not<br />be deleted if they are referenced by a resolver rule.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -343,7 +343,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a specific resolver endpoint.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a resolver endpoint in the DELETED lifecycle state will result&lt;br /&gt;in a `404` response to be consistent with other operations of the API.&lt;br /&gt;
+Gets information about a specific resolver endpoint.<br /><br />Note that attempting to get a resolver endpoint in the DELETED lifecycle state will result<br />in a `404` response to be consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -371,7 +371,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all endpoints within a resolver. The collection can be filtered by name or lifecycle state.&lt;br /&gt;It can be sorted on creation time or name both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include resolver endpoints in the DELETED&lt;br /&gt;lifecycle state to be consistent with other operations of the API.&lt;br /&gt;
+Gets a list of all endpoints within a resolver. The collection can be filtered by name or lifecycle state.<br />It can be sorted on creation time or name both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include resolver endpoints in the DELETED<br />lifecycle state to be consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -414,7 +414,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="create">
 
-Creates a new resolver endpoint in the same compartment as the resolver.&lt;br /&gt;
+Creates a new resolver endpoint in the same compartment as the resolver.<br />
 
 ```sql
 INSERT INTO oci.dns.resolver_endpoints (
@@ -514,20 +514,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified resolver endpoint with your new information.&lt;br /&gt;
+Updates the specified resolver endpoint with your new information.<br />
 
 ```sql
-UPDATE oci.dns.resolver_endpoints
+REPLACE oci.dns.resolver_endpoints
 SET 
 endpointType = '{{ endpointType }}'
 WHERE 
@@ -565,7 +565,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes the specified resolver endpoint.&lt;br /&gt;&lt;br /&gt;Note that attempting to delete a resolver endpoint in the DELETED lifecycle state will result in&lt;br /&gt;a `404` response to be consistent with other operations of the API. Resolver endpoints may not&lt;br /&gt;be deleted if they are referenced by a resolver rule.&lt;br /&gt;
+Deletes the specified resolver endpoint.<br /><br />Note that attempting to delete a resolver endpoint in the DELETED lifecycle state will result in<br />a `404` response to be consistent with other operations of the API. Resolver endpoints may not<br />be deleted if they are referenced by a resolver rule.<br />
 
 ```sql
 DELETE FROM oci.dns.resolver_endpoints

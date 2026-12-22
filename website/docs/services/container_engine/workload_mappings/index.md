@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Create the specified workloadMapping for a cluster.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-clusterId"><code>clusterId</code></a>, <a href="#parameter-workloadMappingId"><code>workloadMappingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update workloadMapping details for a cluster.</td>
@@ -447,20 +447,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update workloadMapping details for a cluster.
 
 ```sql
-UPDATE oci.container_engine.workload_mappings
+REPLACE oci.container_engine.workload_mappings
 SET 
 definedTags = '{{ definedTags }}',
 freeformTags = '{{ freeformTags }}',

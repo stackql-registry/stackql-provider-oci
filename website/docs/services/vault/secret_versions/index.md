@@ -188,7 +188,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-secretVersionNumber"><code>secretVersionNumber</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified version of a secret.&lt;br /&gt;</td>
+    <td>Gets information about the specified version of a secret.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
@@ -267,7 +267,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified version of a secret.&lt;br /&gt;
+Gets information about the specified version of a secret.<br />
 
 ```sql
 SELECT

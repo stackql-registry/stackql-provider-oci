@@ -152,7 +152,7 @@ The information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Information about a single IPSec tunnel in an IPSec connection. This object does not include the tunnel's&lt;br /&gt;shared secret (pre-shared key), which is found in the&lt;br /&gt;&#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/) object.&lt;br /&gt;
+Information about a single IPSec tunnel in an IPSec connection. This object does not include the tunnel's<br />shared secret (pre-shared key), which is found in the<br />&#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/) object.<br />
 
 <table>
 <thead>
@@ -283,21 +283,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified tunnel's information. The resulting object does not include the tunnel's&lt;br /&gt;shared secret (pre-shared key). To retrieve that, use&lt;br /&gt;&#91;GetIPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/GetIPSecConnectionTunnelSharedSecret).&lt;br /&gt;</td>
+    <td>Gets the specified tunnel's information. The resulting object does not include the tunnel's<br />shared secret (pre-shared key). To retrieve that, use<br />&#91;GetIPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/GetIPSecConnectionTunnelSharedSecret).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the tunnel information for the specified IPSec connection.&lt;br /&gt;</td>
+    <td>Lists the tunnel information for the specified IPSec connection.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified tunnel. This operation lets you change tunnel attributes such as the&lt;br /&gt;routing type (BGP dynamic routing or static routing). Here are some important notes:&lt;br /&gt;&lt;br /&gt;  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go&lt;br /&gt;    down while it's reprovisioned.&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's&lt;br /&gt;    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the&lt;br /&gt;    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR&lt;br /&gt;    static route.&lt;br /&gt;</td>
+    <td>Updates the specified tunnel. This operation lets you change tunnel attributes such as the<br />routing type (BGP dynamic routing or static routing). Here are some important notes:<br /><br />  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go<br />    down while it's reprovisioned.<br /><br />  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's<br />    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).<br /><br />  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the<br />    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR<br />    static route.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -364,7 +364,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified tunnel's information. The resulting object does not include the tunnel's&lt;br /&gt;shared secret (pre-shared key). To retrieve that, use&lt;br /&gt;&#91;GetIPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/GetIPSecConnectionTunnelSharedSecret).&lt;br /&gt;
+Gets the specified tunnel's information. The resulting object does not include the tunnel's<br />shared secret (pre-shared key). To retrieve that, use<br />&#91;GetIPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/GetIPSecConnectionTunnelSharedSecret).<br />
 
 ```sql
 SELECT
@@ -396,7 +396,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the tunnel information for the specified IPSec connection.&lt;br /&gt;
+Lists the tunnel information for the specified IPSec connection.<br />
 
 ```sql
 SELECT
@@ -430,20 +430,20 @@ AND page = '{{ page }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified tunnel. This operation lets you change tunnel attributes such as the&lt;br /&gt;routing type (BGP dynamic routing or static routing). Here are some important notes:&lt;br /&gt;&lt;br /&gt;  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go&lt;br /&gt;    down while it's reprovisioned.&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's&lt;br /&gt;    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the&lt;br /&gt;    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR&lt;br /&gt;    static route.&lt;br /&gt;
+Updates the specified tunnel. This operation lets you change tunnel attributes such as the<br />routing type (BGP dynamic routing or static routing). Here are some important notes:<br /><br />  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go<br />    down while it's reprovisioned.<br /><br />  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's<br />    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).<br /><br />  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the<br />    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR<br />    static route.<br />
 
 ```sql
-UPDATE oci.network.ip_sec_connection_tunnels
+REPLACE oci.network.ip_sec_connection_tunnels
 SET 
 bgpSessionConfig = '{{ bgpSessionConfig }}',
 displayName = '{{ displayName }}',

@@ -137,7 +137,7 @@ The configuration information is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-The properties that define a Data Guard association.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an&lt;br /&gt;administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about endpoints and signing API requests, see&lt;br /&gt;&#91;About the API&#93;(/Content/API/Concepts/usingapi.htm). For information about available SDKs and tools, see&lt;br /&gt;&#91;SDKS and Other Tools&#93;(/Content/API/Concepts/sdks.htm).&lt;br /&gt;
+The properties that define a Data Guard association.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an<br />administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about endpoints and signing API requests, see<br />&#91;About the API&#93;(/Content/API/Concepts/usingapi.htm). For information about available SDKs and tools, see<br />&#91;SDKS and Other Tools&#93;(/Content/API/Concepts/sdks.htm).<br />
 
 <table>
 <thead>
@@ -253,56 +253,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified Data Guard association's configuration information.&lt;br /&gt;</td>
+    <td>Gets the specified Data Guard association's configuration information.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists all Data Guard associations for the specified database.&lt;br /&gt;</td>
+    <td>Lists all Data Guard associations for the specified database.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a>, <a href="#parameter-protectionMode"><code>protectionMode</code></a>, <a href="#parameter-transportType"><code>transportType</code></a>, <a href="#parameter-creationType"><code>creationType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new Data Guard association.  A Data Guard association represents the replication relationship between the&lt;br /&gt;specified database and a peer database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including Data Guard associations, get an Oracle-assigned, unique ID&lt;br /&gt;called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID in the response.&lt;br /&gt;You can also retrieve a resource's OCID by using a List API operation on that resource type, or by viewing the&lt;br /&gt;resource in the Console. For more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Creates a new Data Guard association.  A Data Guard association represents the replication relationship between the<br />specified database and a peer database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).<br /><br />All Oracle Cloud Infrastructure resources, including Data Guard associations, get an Oracle-assigned, unique ID<br />called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID in the response.<br />You can also retrieve a resource's OCID by using a List API operation on that resource type, or by viewing the<br />resource in the Console. For more information, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.&lt;br /&gt;</td>
+    <td>Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.<br /></td>
 </tr>
 <tr>
     <td><a href="#failover_data_guard_association"><CopyableCode code="failover_data_guard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs a failover to transition the standby database identified by the `databaseId` parameter into the&lt;br /&gt;specified Data Guard association's primary role after the existing primary database fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover might result in data loss depending on the protection mode in effect at the time of the primary&lt;br /&gt;database failure.&lt;br /&gt;</td>
+    <td>Performs a failover to transition the standby database identified by the `databaseId` parameter into the<br />specified Data Guard association's primary role after the existing primary database fails or becomes unreachable.<br /><br />A failover might result in data loss depending on the protection mode in effect at the time of the primary<br />database failure.<br /></td>
 </tr>
 <tr>
     <td><a href="#migrate_data_guard_association_to_multi_data_guards"><CopyableCode code="migrate_data_guard_association_to_multi_data_guards" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Migrates the existing Data Guard association to new Data Guard model to support multiple standby databases functionality.        &lt;br /&gt;&lt;br /&gt;This operation should always be performed on primary.&lt;br /&gt;</td>
+    <td>Migrates the existing Data Guard association to new Data Guard model to support multiple standby databases functionality.        <br /><br />This operation should always be performed on primary.<br /></td>
 </tr>
 <tr>
     <td><a href="#reinstate_data_guard_association"><CopyableCode code="reinstate_data_guard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.&lt;br /&gt;</td>
+    <td>Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.<br /></td>
 </tr>
 <tr>
     <td><a href="#switchover_data_guard_association"><CopyableCode code="switchover_data_guard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs a switchover to transition the primary database of a Data Guard association into a standby role. The&lt;br /&gt;standby database associated with the `dataGuardAssociationId` assumes the primary database role.&lt;br /&gt;&lt;br /&gt;A switchover guarantees no data loss.&lt;br /&gt;</td>
+    <td>Performs a switchover to transition the primary database of a Data Guard association into a standby role. The<br />standby database associated with the `dataGuardAssociationId` assumes the primary database role.<br /><br />A switchover guarantees no data loss.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -374,7 +374,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified Data Guard association's configuration information.&lt;br /&gt;
+Gets the specified Data Guard association's configuration information.<br />
 
 ```sql
 SELECT
@@ -403,7 +403,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists all Data Guard associations for the specified database.&lt;br /&gt;
+Lists all Data Guard associations for the specified database.<br />
 
 ```sql
 SELECT
@@ -445,7 +445,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new Data Guard association.  A Data Guard association represents the replication relationship between the&lt;br /&gt;specified database and a peer database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including Data Guard associations, get an Oracle-assigned, unique ID&lt;br /&gt;called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID in the response.&lt;br /&gt;You can also retrieve a resource's OCID by using a List API operation on that resource type, or by viewing the&lt;br /&gt;resource in the Console. For more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Creates a new Data Guard association.  A Data Guard association represents the replication relationship between the<br />specified database and a peer database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).<br /><br />All Oracle Cloud Infrastructure resources, including Data Guard associations, get an Oracle-assigned, unique ID<br />called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID in the response.<br />You can also retrieve a resource's OCID by using a List API operation on that resource type, or by viewing the<br />resource in the Console. For more information, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 INSERT INTO oci.database.data_guard_associations (
@@ -571,20 +571,20 @@ transportType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.&lt;br /&gt;
+Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.<br />
 
 ```sql
-UPDATE oci.database.data_guard_associations
+REPLACE oci.database.data_guard_associations
 SET 
 databaseAdminPassword = '{{ databaseAdminPassword }}',
 isActiveDataGuardEnabled = {{ isActiveDataGuardEnabled }},
@@ -631,7 +631,7 @@ transportType;
 >
 <TabItem value="failover_data_guard_association">
 
-Performs a failover to transition the standby database identified by the `databaseId` parameter into the&lt;br /&gt;specified Data Guard association's primary role after the existing primary database fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover might result in data loss depending on the protection mode in effect at the time of the primary&lt;br /&gt;database failure.&lt;br /&gt;
+Performs a failover to transition the standby database identified by the `databaseId` parameter into the<br />specified Data Guard association's primary role after the existing primary database fails or becomes unreachable.<br /><br />A failover might result in data loss depending on the protection mode in effect at the time of the primary<br />database failure.<br />
 
 ```sql
 EXEC oci.database.data_guard_associations.failover_data_guard_association 
@@ -648,7 +648,7 @@ EXEC oci.database.data_guard_associations.failover_data_guard_association
 </TabItem>
 <TabItem value="migrate_data_guard_association_to_multi_data_guards">
 
-Migrates the existing Data Guard association to new Data Guard model to support multiple standby databases functionality.        &lt;br /&gt;&lt;br /&gt;This operation should always be performed on primary.&lt;br /&gt;
+Migrates the existing Data Guard association to new Data Guard model to support multiple standby databases functionality.        <br /><br />This operation should always be performed on primary.<br />
 
 ```sql
 EXEC oci.database.data_guard_associations.migrate_data_guard_association_to_multi_data_guards 
@@ -663,7 +663,7 @@ EXEC oci.database.data_guard_associations.migrate_data_guard_association_to_mult
 </TabItem>
 <TabItem value="reinstate_data_guard_association">
 
-Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.&lt;br /&gt;
+Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.<br />
 
 ```sql
 EXEC oci.database.data_guard_associations.reinstate_data_guard_association 
@@ -680,7 +680,7 @@ EXEC oci.database.data_guard_associations.reinstate_data_guard_association
 </TabItem>
 <TabItem value="switchover_data_guard_association">
 
-Performs a switchover to transition the primary database of a Data Guard association into a standby role. The&lt;br /&gt;standby database associated with the `dataGuardAssociationId` assumes the primary database role.&lt;br /&gt;&lt;br /&gt;A switchover guarantees no data loss.&lt;br /&gt;
+Performs a switchover to transition the primary database of a Data Guard association into a standby role. The<br />standby database associated with the `dataGuardAssociationId` assumes the primary database role.<br /><br />A switchover guarantees no data loss.<br />
 
 ```sql
 EXEC oci.database.data_guard_associations.switchover_data_guard_association 

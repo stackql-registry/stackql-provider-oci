@@ -162,7 +162,7 @@ A response containing a single zone object.
 </TabItem>
 <TabItem value="list">
 
-A DNS zone.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A DNS zone.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -283,56 +283,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Gets information about the specified zone, including its creation date, zone type, and serial.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query&lt;br /&gt;parameter then the viewId query parameter is required.&lt;br /&gt;</td>
+    <td>Gets information about the specified zone, including its creation date, zone type, and serial.<br /><br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query<br />parameter then the viewId query parameter is required.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-nameContains"><code>nameContains</code></a>, <a href="#parameter-zoneType"><code>zoneType</code></a>, <a href="#parameter-timeCreatedGreaterThanOrEqualTo"><code>timeCreatedGreaterThanOrEqualTo</code></a>, <a href="#parameter-timeCreatedLessThan"><code>timeCreatedLessThan</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-tsigKeyId"><code>tsigKeyId</code></a>, <a href="#parameter-dnssecState"><code>dnssecState</code></a></td>
-    <td>Gets a list of all zones in the specified compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by name, time created, scope, associated view, and zone type.&lt;br /&gt;Filtering by view is only supported for private zones.&lt;br /&gt;</td>
+    <td>Gets a list of all zones in the specified compartment.<br /><br />The collection can be filtered by name, time created, scope, associated view, and zone type.<br />Filtering by view is only supported for private zones.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a></td>
-    <td>Creates a new zone in the specified compartment.&lt;br /&gt;&lt;br /&gt;Private zones must have a zone type of `PRIMARY`. Creating a private zone at or under `oraclevcn.com`&lt;br /&gt;within the default protected view of a VCN-dedicated resolver is not permitted.&lt;br /&gt;</td>
+    <td>Creates a new zone in the specified compartment.<br /><br />Private zones must have a zone type of `PRIMARY`. Creating a private zone at or under `oraclevcn.com`<br />within the default protected view of a VCN-dedicated resolver is not permitted.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Updates the zone with the specified information.&lt;br /&gt;&lt;br /&gt;Global secondary zones may have their external masters updated. For more information about secondary&lt;br /&gt;zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name&lt;br /&gt;is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId&lt;br /&gt;query parameter is required.&lt;br /&gt;</td>
+    <td>Updates the zone with the specified information.<br /><br />Global secondary zones may have their external masters updated. For more information about secondary<br />zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name<br />is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId<br />query parameter is required.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Deletes the specified zone and all its steering policy attachments.&lt;br /&gt;&lt;br /&gt;A `204` response indicates that the zone has been successfully deleted. Protected zones cannot be deleted.&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter&lt;br /&gt;then the viewId query parameter is required.&lt;br /&gt;</td>
+    <td>Deletes the specified zone and all its steering policy attachments.<br /><br />A `204` response indicates that the zone has been successfully deleted. Protected zones cannot be deleted.<br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter<br />then the viewId query parameter is required.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneId"><code>zoneId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Moves a zone into a different compartment.&lt;br /&gt;&lt;br /&gt;Protected zones cannot have their compartment changed. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;&lt;br /&gt;**Note:** All SteeringPolicyAttachment objects associated with this zone will also be moved into&lt;br /&gt;the provided compartment.&lt;br /&gt;</td>
+    <td>Moves a zone into a different compartment.<br /><br />Protected zones cannot have their compartment changed. When the zone name is provided as a path<br />parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br /><br />**Note:** All SteeringPolicyAttachment objects associated with this zone will also be moved into<br />the provided compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#promote_zone_dnssec_key_version"><CopyableCode code="promote_zone_dnssec_key_version" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneId"><code>zoneId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-dnssecKeyVersionUuid"><code>dnssecKeyVersionUuid</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Promotes a specified `DnssecKeyVersion` on the zone.&lt;br /&gt;&lt;br /&gt;If the `DnssecKeyVersion` identified in the request body is a key signing key (KSK) that is replacing&lt;br /&gt;another `DnssecKeyVersion`, then the old `DnssecKeyVersion` is scheduled for removal from the zone.&lt;br /&gt;&lt;br /&gt;For key signing keys (KSKs), you must create the DS record with the new key information **before** promoting&lt;br /&gt;the new key to establish a chain of trust. To avoid a service disruption, remove the old DS record as soon&lt;br /&gt;as its TTL (time to live) expires.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm).&lt;br /&gt;</td>
+    <td>Promotes a specified `DnssecKeyVersion` on the zone.<br /><br />If the `DnssecKeyVersion` identified in the request body is a key signing key (KSK) that is replacing<br />another `DnssecKeyVersion`, then the old `DnssecKeyVersion` is scheduled for removal from the zone.<br /><br />For key signing keys (KSKs), you must create the DS record with the new key information **before** promoting<br />the new key to establish a chain of trust. To avoid a service disruption, remove the old DS record as soon<br />as its TTL (time to live) expires.<br /><br />For more information, see &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#stage_zone_dnssec_key_version"><CopyableCode code="stage_zone_dnssec_key_version" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneId"><code>zoneId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-predecessorDnssecKeyVersionUuid"><code>predecessorDnssecKeyVersionUuid</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Stages a new `DnssecKeyVersion` on the zone. Staging is a process that generates a new "successor" key version&lt;br /&gt;that replaces an existing "predecessor" key version.&lt;br /&gt;**Note:** A new key-signing key (KSK) version is inert until you update the parent zone DS records.&lt;br /&gt;&lt;br /&gt;For more information, see the &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm) documentation.&lt;br /&gt;</td>
+    <td>Stages a new `DnssecKeyVersion` on the zone. Staging is a process that generates a new "successor" key version<br />that replaces an existing "predecessor" key version.<br />**Note:** A new key-signing key (KSK) version is inert until you update the parent zone DS records.<br /><br />For more information, see the &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm) documentation.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -489,7 +489,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified zone, including its creation date, zone type, and serial.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query&lt;br /&gt;parameter then the viewId query parameter is required.&lt;br /&gt;
+Gets information about the specified zone, including its creation date, zone type, and serial.<br /><br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query<br />parameter then the viewId query parameter is required.<br />
 
 ```sql
 SELECT
@@ -528,7 +528,7 @@ AND compartmentId = '{{ compartmentId }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all zones in the specified compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by name, time created, scope, associated view, and zone type.&lt;br /&gt;Filtering by view is only supported for private zones.&lt;br /&gt;
+Gets a list of all zones in the specified compartment.<br /><br />The collection can be filtered by name, time created, scope, associated view, and zone type.<br />Filtering by view is only supported for private zones.<br />
 
 ```sql
 SELECT
@@ -584,7 +584,7 @@ AND dnssecState = '{{ dnssecState }}'
 >
 <TabItem value="create">
 
-Creates a new zone in the specified compartment.&lt;br /&gt;&lt;br /&gt;Private zones must have a zone type of `PRIMARY`. Creating a private zone at or under `oraclevcn.com`&lt;br /&gt;within the default protected view of a VCN-dedicated resolver is not permitted.&lt;br /&gt;
+Creates a new zone in the specified compartment.<br /><br />Private zones must have a zone type of `PRIMARY`. Creating a private zone at or under `oraclevcn.com`<br />within the default protected view of a VCN-dedicated resolver is not permitted.<br />
 
 ```sql
 INSERT INTO oci.dns.zones (
@@ -700,20 +700,20 @@ zoneType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the zone with the specified information.&lt;br /&gt;&lt;br /&gt;Global secondary zones may have their external masters updated. For more information about secondary&lt;br /&gt;zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name&lt;br /&gt;is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId&lt;br /&gt;query parameter is required.&lt;br /&gt;
+Updates the zone with the specified information.<br /><br />Global secondary zones may have their external masters updated. For more information about secondary<br />zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name<br />is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId<br />query parameter is required.<br />
 
 ```sql
-UPDATE oci.dns.zones
+REPLACE oci.dns.zones
 SET 
 definedTags = '{{ definedTags }}',
 dnssecState = '{{ dnssecState }}',
@@ -767,7 +767,7 @@ zoneType;
 >
 <TabItem value="delete">
 
-Deletes the specified zone and all its steering policy attachments.&lt;br /&gt;&lt;br /&gt;A `204` response indicates that the zone has been successfully deleted. Protected zones cannot be deleted.&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter&lt;br /&gt;then the viewId query parameter is required.&lt;br /&gt;
+Deletes the specified zone and all its steering policy attachments.<br /><br />A `204` response indicates that the zone has been successfully deleted. Protected zones cannot be deleted.<br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter<br />then the viewId query parameter is required.<br />
 
 ```sql
 DELETE FROM oci.dns.zones
@@ -797,7 +797,7 @@ AND compartmentId = '{{ compartmentId }}'
 >
 <TabItem value="change_compartment">
 
-Moves a zone into a different compartment.&lt;br /&gt;&lt;br /&gt;Protected zones cannot have their compartment changed. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;&lt;br /&gt;**Note:** All SteeringPolicyAttachment objects associated with this zone will also be moved into&lt;br /&gt;the provided compartment.&lt;br /&gt;
+Moves a zone into a different compartment.<br /><br />Protected zones cannot have their compartment changed. When the zone name is provided as a path<br />parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br /><br />**Note:** All SteeringPolicyAttachment objects associated with this zone will also be moved into<br />the provided compartment.<br />
 
 ```sql
 EXEC oci.dns.zones.change_compartment 
@@ -816,7 +816,7 @@ EXEC oci.dns.zones.change_compartment
 </TabItem>
 <TabItem value="promote_zone_dnssec_key_version">
 
-Promotes a specified `DnssecKeyVersion` on the zone.&lt;br /&gt;&lt;br /&gt;If the `DnssecKeyVersion` identified in the request body is a key signing key (KSK) that is replacing&lt;br /&gt;another `DnssecKeyVersion`, then the old `DnssecKeyVersion` is scheduled for removal from the zone.&lt;br /&gt;&lt;br /&gt;For key signing keys (KSKs), you must create the DS record with the new key information **before** promoting&lt;br /&gt;the new key to establish a chain of trust. To avoid a service disruption, remove the old DS record as soon&lt;br /&gt;as its TTL (time to live) expires.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm).&lt;br /&gt;
+Promotes a specified `DnssecKeyVersion` on the zone.<br /><br />If the `DnssecKeyVersion` identified in the request body is a key signing key (KSK) that is replacing<br />another `DnssecKeyVersion`, then the old `DnssecKeyVersion` is scheduled for removal from the zone.<br /><br />For key signing keys (KSKs), you must create the DS record with the new key information **before** promoting<br />the new key to establish a chain of trust. To avoid a service disruption, remove the old DS record as soon<br />as its TTL (time to live) expires.<br /><br />For more information, see &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm).<br />
 
 ```sql
 EXEC oci.dns.zones.promote_zone_dnssec_key_version 
@@ -836,7 +836,7 @@ EXEC oci.dns.zones.promote_zone_dnssec_key_version
 </TabItem>
 <TabItem value="stage_zone_dnssec_key_version">
 
-Stages a new `DnssecKeyVersion` on the zone. Staging is a process that generates a new "successor" key version&lt;br /&gt;that replaces an existing "predecessor" key version.&lt;br /&gt;**Note:** A new key-signing key (KSK) version is inert until you update the parent zone DS records.&lt;br /&gt;&lt;br /&gt;For more information, see the &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm) documentation.&lt;br /&gt;
+Stages a new `DnssecKeyVersion` on the zone. Staging is a process that generates a new "successor" key version<br />that replaces an existing "predecessor" key version.<br />**Note:** A new key-signing key (KSK) version is inert until you update the parent zone DS records.<br /><br />For more information, see the &#91;DNSSEC&#93;(/iaas/Content/DNS/Concepts/dnssec.htm) documentation.<br />
 
 ```sql
 EXEC oci.dns.zones.stage_zone_dnssec_key_version 

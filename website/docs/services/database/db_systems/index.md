@@ -332,7 +332,7 @@ The DB system information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-The Database Service supports several types of DB systems, ranging in size, price, and performance. For details about&lt;br /&gt;each type of system, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service instances using the new &#91;resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).&lt;br /&gt;To provision and manage new Exadata Cloud Service systems, use the&lt;br /&gt;&#91;CloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/) and &#91;CloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/).&lt;br /&gt;See &#91;Exadata Cloud Service&#93;(/Content/Database/Concepts/exaoverview.htm) for more information on Exadata systems.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;For information about availability domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;&lt;br /&gt;To get a list of availability domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity Service API.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+The Database Service supports several types of DB systems, ranging in size, price, and performance. For details about<br />each type of system, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm).<br /><br />**Note:** Deprecated for Exadata Cloud Service instances using the new &#91;resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).<br />To provision and manage new Exadata Cloud Service systems, use the<br />&#91;CloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/) and &#91;CloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/).<br />See &#91;Exadata Cloud Service&#93;(/Content/Database/Concepts/exaoverview.htm) for more information on Exadata systems.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about access control and compartments, see<br />&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />For information about availability domains, see<br />&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br /><br />To get a list of availability domains, use the `ListAvailabilityDomains` operation<br />in the Identity Service API.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -638,63 +638,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets information about the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;</td>
+    <td>Gets information about the specified DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-backupId"><code>backupId</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Lists the DB systems in the specified compartment. You can specify a `backupId` to list only the DB systems that support creating a database using this backup in this compartment.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;</td>
+    <td>Lists the DB systems in the specified compartment. You can specify a `backupId` to list only the DB systems that support creating a database using this backup in this compartment.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /></td>
 </tr>
 <tr>
     <td><a href="#launch"><CopyableCode code="launch" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-shape"><code>shape</code></a>, <a href="#parameter-sshPublicKeys"><code>sshPublicKeys</code></a>, <a href="#parameter-hostname"><code>hostname</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new DB system in the specified compartment and availability domain. The Oracle&lt;br /&gt;Database edition that you specify applies to all the databases on that DB system. The selected edition cannot be changed.&lt;br /&gt;&lt;br /&gt;An initial database is created on the DB system based on the request parameters you provide and some default&lt;br /&gt;options. For detailed information about default options, see &#91;Bare metal and virtual machine DB system default options.&#93;(/Content/Database/Tasks/creatingDBsystem.htm#Default)&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;Use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure/) and &#91;CreateCloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster/) APIs to provision a new Exadata Cloud Service instance.&lt;br /&gt;</td>
+    <td>Creates a new DB system in the specified compartment and availability domain. The Oracle<br />Database edition that you specify applies to all the databases on that DB system. The selected edition cannot be changed.<br /><br />An initial database is created on the DB system based on the request parameters you provide and some default<br />options. For detailed information about default options, see &#91;Bare metal and virtual machine DB system default options.&#93;(/Content/Database/Tasks/creatingDBsystem.htm#Default)<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />Use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure/) and &#91;CreateCloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster/) APIs to provision a new Exadata Cloud Service instance.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the properties of the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;</td>
+    <td>Updates the properties of the specified DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /></td>
 </tr>
 <tr>
     <td><a href="#terminate"><CopyableCode code="terminate" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Terminates a DB system and permanently deletes it and any databases running on it, and any storage volumes attached to it. The database data is local to the DB system and will be lost when the system is terminated. Oracle recommends that you back up any data in the DB system prior to terminating it.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;</td>
+    <td>Terminates a DB system and permanently deletes it and any databases running on it, and any storage volumes attached to it. The database data is local to the DB system and will be lost when the system is terminated. Oracle recommends that you back up any data in the DB system prior to terminating it.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Moves the DB system and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving DB systems, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves the DB system and its dependent resources to the specified compartment.<br />For more information about moving DB systems, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#migrate_exadata_db_system_resource_model"><CopyableCode code="migrate_exadata_db_system_resource_model" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Migrates the Exadata DB system to the new &#91;Exadata resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).&lt;br /&gt;All related resources will be migrated.&lt;br /&gt;</td>
+    <td>Migrates the Exadata DB system to the new &#91;Exadata resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).<br />All related resources will be migrated.<br /></td>
 </tr>
 <tr>
     <td><a href="#execute_db_system_os_patch"><CopyableCode code="execute_db_system_os_patch" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-action"><code>action</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Execute an operating system (OS) patch action on a DB system. Returns 202 and a work request. Some updates may require a reboot.&lt;br /&gt;</td>
+    <td>Execute an operating system (OS) patch action on a DB system. Returns 202 and a work request. Some updates may require a reboot.<br /></td>
 </tr>
 <tr>
     <td><a href="#upgrade_db_system"><CopyableCode code="upgrade_db_system" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-action"><code>action</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Upgrades the operating system and grid infrastructure of the DB system.&lt;br /&gt;</td>
+    <td>Upgrades the operating system and grid infrastructure of the DB system.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -796,7 +796,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;
+Gets information about the specified DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br />
 
 ```sql
 SELECT
@@ -863,7 +863,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the DB systems in the specified compartment. You can specify a `backupId` to list only the DB systems that support creating a database using this backup in this compartment.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;
+Lists the DB systems in the specified compartment. You can specify a `backupId` to list only the DB systems that support creating a database using this backup in this compartment.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br />
 
 ```sql
 SELECT
@@ -949,7 +949,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="launch">
 
-Creates a new DB system in the specified compartment and availability domain. The Oracle&lt;br /&gt;Database edition that you specify applies to all the databases on that DB system. The selected edition cannot be changed.&lt;br /&gt;&lt;br /&gt;An initial database is created on the DB system based on the request parameters you provide and some default&lt;br /&gt;options. For detailed information about default options, see &#91;Bare metal and virtual machine DB system default options.&#93;(/Content/Database/Tasks/creatingDBsystem.htm#Default)&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;Use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure/) and &#91;CreateCloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster/) APIs to provision a new Exadata Cloud Service instance.&lt;br /&gt;
+Creates a new DB system in the specified compartment and availability domain. The Oracle<br />Database edition that you specify applies to all the databases on that DB system. The selected edition cannot be changed.<br /><br />An initial database is created on the DB system based on the request parameters you provide and some default<br />options. For detailed information about default options, see &#91;Bare metal and virtual machine DB system default options.&#93;(/Content/Database/Tasks/creatingDBsystem.htm#Default)<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br /><br />Use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure/) and &#91;CreateCloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster/) APIs to provision a new Exadata Cloud Service instance.<br />
 
 ```sql
 INSERT INTO oci.database.db_systems (
@@ -1292,20 +1292,20 @@ zoneId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the properties of the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;
+Updates the properties of the specified DB system.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br />
 
 ```sql
-UPDATE oci.database.db_systems
+REPLACE oci.database.db_systems
 SET 
 backupNetworkNsgIds = '{{ backupNetworkNsgIds }}',
 computeCount = {{ computeCount }},
@@ -1397,7 +1397,7 @@ zoneId;
 >
 <TabItem value="terminate">
 
-Terminates a DB system and permanently deletes it and any databases running on it, and any storage volumes attached to it. The database data is local to the DB system and will be lost when the system is terminated. Oracle recommends that you back up any data in the DB system prior to terminating it.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;
+Terminates a DB system and permanently deletes it and any databases running on it, and any storage volumes attached to it. The database data is local to the DB system and will be lost when the system is terminated. Oracle recommends that you back up any data in the DB system prior to terminating it.<br /><br />**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.<br /><br />For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.<br />
 
 ```sql
 DELETE FROM oci.database.db_systems
@@ -1423,7 +1423,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves the DB system and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving DB systems, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;
+Moves the DB system and its dependent resources to the specified compartment.<br />For more information about moving DB systems, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br />
 
 ```sql
 EXEC oci.database.db_systems.change_compartment 
@@ -1441,7 +1441,7 @@ EXEC oci.database.db_systems.change_compartment
 </TabItem>
 <TabItem value="migrate_exadata_db_system_resource_model">
 
-Migrates the Exadata DB system to the new &#91;Exadata resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).&lt;br /&gt;All related resources will be migrated.&lt;br /&gt;
+Migrates the Exadata DB system to the new &#91;Exadata resource model&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model).<br />All related resources will be migrated.<br />
 
 ```sql
 EXEC oci.database.db_systems.migrate_exadata_db_system_resource_model 
@@ -1455,7 +1455,7 @@ EXEC oci.database.db_systems.migrate_exadata_db_system_resource_model
 </TabItem>
 <TabItem value="execute_db_system_os_patch">
 
-Execute an operating system (OS) patch action on a DB system. Returns 202 and a work request. Some updates may require a reboot.&lt;br /&gt;
+Execute an operating system (OS) patch action on a DB system. Returns 202 and a work request. Some updates may require a reboot.<br />
 
 ```sql
 EXEC oci.database.db_systems.execute_db_system_os_patch 
@@ -1474,7 +1474,7 @@ EXEC oci.database.db_systems.execute_db_system_os_patch
 </TabItem>
 <TabItem value="upgrade_db_system">
 
-Upgrades the operating system and grid infrastructure of the DB system.&lt;br /&gt;
+Upgrades the operating system and grid infrastructure of the DB system.<br />
 
 ```sql
 EXEC oci.database.db_systems.upgrade_db_system 

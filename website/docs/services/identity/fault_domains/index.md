@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A Fault Domain is a logical grouping of hardware and infrastructure within an Availability Domain that can become&lt;br /&gt;unavailable in its entirety either due to hardware failure such as Top-of-rack (TOR) switch failure or due to&lt;br /&gt;planned software maintenance such as security updates that reboot your instances.&lt;br /&gt;
+A Fault Domain is a logical grouping of hardware and infrastructure within an Availability Domain that can become<br />unavailable in its entirety either due to hardware failure such as Top-of-rack (TOR) switch failure or due to<br />planned software maintenance such as security updates that reboot your instances.<br />
 
 <table>
 <thead>
@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the Fault Domains in your tenancy. Specify the OCID of either the tenancy or another&lt;br /&gt;of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;</td>
+    <td>Lists the Fault Domains in your tenancy. Specify the OCID of either the tenancy or another<br />of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the Fault Domains in your tenancy. Specify the OCID of either the tenancy or another&lt;br /&gt;of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;
+Lists the Fault Domains in your tenancy. Specify the OCID of either the tenancy or another<br />of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />
 
 ```sql
 SELECT

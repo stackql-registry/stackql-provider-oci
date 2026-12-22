@@ -109,7 +109,8 @@ Operation mapping rules (applied deterministically in `map_operations.mjs`, neve
 | GET collection (`compartmentId`, `limit`/`page`) | `SELECT` | `<resource>.list` |
 | GET single | `SELECT` | `<resource>.get` |
 | POST create | `INSERT` | `<resource>.create` |
-| PUT update | `UPDATE` | `<resource>.update` |
+| PUT update | `REPLACE` | `<resource>.replace` |
+| POST update (`UpdateBucket`) | `UPDATE` | `<resource>.update` |
 | DELETE | `DELETE` | `<resource>.delete` |
 | POST actions (instance action, ADB start/stop) | `EXEC` | `<resource>.<action>` |
 | object data plane (get/put object bodies) | skipped | reason-coded |
@@ -135,7 +136,7 @@ Four layers, in order (a `Makefile` wraps every step; `make all` runs specs -> b
 
 1. Offline validation - `make test-offline`: local file registry, `SHOW SERVICES/RESOURCES/METHODS`, `DESCRIBE EXTENDED`
 2. Meta-route tests - `make test-meta` (`bin/start-server.sh` / `bin/test-meta-routes.cjs`)
-3. Integration tests - `make test-integration`: `tests/integration/run_integration_tests.mjs` drives the real binary against `mock_oci_server.mjs`, which enforces the signing contract (three-header GET/DELETE, six-header POST/PUT with `x-content-sha256` digest verification) and serves real wire shapes. The 13-case matrix runs natively on Linux, macOS and Windows and covers both auth variants, a bare-string response transform, fail-fast partial credentials, snake_case WHERE resolution, LIMIT pushdown on the wire, header- and body-token pagination, a VCN INSERT/UPDATE/DELETE lifecycle and an instance-action EXEC. Known engine gaps surface as WARNs, not failures (NOTES.md #2, #11).
+3. Integration tests - `make test-integration`: `tests/integration/run_integration_tests.mjs` drives the real binary against `mock_oci_server.mjs`, which enforces the signing contract (three-header GET/DELETE, six-header POST/PUT with `x-content-sha256` digest verification) and serves real wire shapes. The 13-case matrix runs natively on Linux, macOS and Windows and covers both auth variants, a bare-string response transform, fail-fast partial credentials, snake_case WHERE resolution, LIMIT pushdown on the wire, header- and body-token pagination, a VCN INSERT/REPLACE/DELETE lifecycle and an instance-action EXEC. Known engine gaps surface as WARNs, not failures (NOTES.md #2, #11).
 4. Smoke tests - `make smoke` (`tests/smoke_test.py`, stdlib-only Python over the stackql binary - deviation from the pystackql sibling pattern to keep the binary itself the system under test with zero pip dependencies) against an Always Free tenancy: estate reads plus a disposable write lifecycle (VCN, subnet, bucket, and a `VM.Standard.E2.1.Micro` instance with skip-with-notice capacity degradation), everything tagged `stackql-smoke-<stamp>` with breadcrumbs swept first. `make smoke-live` (`--live`) targets the latest published provider for post-publish verification. Budget: $0 on Always Free; under $1 regardless.
 
 ## 6. Publish the Provider

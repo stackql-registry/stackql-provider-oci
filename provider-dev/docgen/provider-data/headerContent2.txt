@@ -110,7 +110,7 @@ WHERE compartment_id = 'ocid1.tenancy.oc1..your_tenancy_ocid';
 
 ## Provisioning
 
-Mutations are SQL verbs - `INSERT` creates, `UPDATE` mutates, `DELETE` removes. Request body attributes use the same snake_case names:
+Mutations are SQL verbs - `INSERT` creates, `REPLACE` modifies through the service's PUT (OCI PUTs accept partial details, so only the `SET` columns are sent), `UPDATE` modifies where the service updates by POST, `DELETE` removes. Request body attributes use the same snake_case names:
 
 ```sql
 INSERT INTO oci.network.vcns (
@@ -122,6 +122,12 @@ SELECT
   'ocid1.compartment.oc1..example',
   '10.0.0.0/16',
   'my-vcn';
+```
+
+```sql
+REPLACE oci.network.vcns
+SET display_name = 'my-vcn-renamed'
+WHERE vcn_id = 'ocid1.vcn.oc1..example';
 ```
 
 Actions map to `EXEC`; exec variables use the wire (camelCase) parameter names:

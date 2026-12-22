@@ -117,7 +117,7 @@ The VNIC attachment was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Represents an attachment between a VNIC and an instance. For more information, see&lt;br /&gt;&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+Represents an attachment between a VNIC and an instance. For more information, see<br />&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -213,28 +213,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vnicAttachmentId"><code>vnicAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the information for the specified VNIC attachment.&lt;br /&gt;</td>
+    <td>Gets the information for the specified VNIC attachment.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-vnicId"><code>vnicId</code></a></td>
-    <td>Lists the VNIC attachments in the specified compartment. A VNIC attachment&lt;br /&gt;resides in the same compartment as the attached instance. The list can be&lt;br /&gt;filtered by instance, VNIC, or availability domain.&lt;br /&gt;</td>
+    <td>Lists the VNIC attachments in the specified compartment. A VNIC attachment<br />resides in the same compartment as the attached instance. The list can be<br />filtered by instance, VNIC, or availability domain.<br /></td>
 </tr>
 <tr>
     <td><a href="#attach"><CopyableCode code="attach" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-createVnicDetails"><code>createVnicDetails</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a secondary VNIC and attaches it to the specified instance.&lt;br /&gt;For more information about secondary VNICs, see&lt;br /&gt;&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).&lt;br /&gt;</td>
+    <td>Creates a secondary VNIC and attaches it to the specified instance.<br />For more information about secondary VNICs, see<br />&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#detach"><CopyableCode code="detach" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-vnicAttachmentId"><code>vnicAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Detaches and deletes the specified secondary VNIC.&lt;br /&gt;This operation cannot be used on the instance's primary VNIC.&lt;br /&gt;When you terminate an instance, all attached VNICs (primary&lt;br /&gt;and secondary) are automatically detached and deleted.&lt;br /&gt;&lt;br /&gt;**Important:** If the VNIC has a&lt;br /&gt;&#91;private IP&#93;(#/en/iaas/latest/PrivateIp/) that is the&lt;br /&gt;&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),&lt;br /&gt;deleting the VNIC causes that route rule to blackhole and the traffic&lt;br /&gt;will be dropped.&lt;br /&gt;</td>
+    <td>Detaches and deletes the specified secondary VNIC.<br />This operation cannot be used on the instance's primary VNIC.<br />When you terminate an instance, all attached VNICs (primary<br />and secondary) are automatically detached and deleted.<br /><br />**Important:** If the VNIC has a<br />&#91;private IP&#93;(#/en/iaas/latest/PrivateIp/) that is the<br />&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),<br />deleting the VNIC causes that route rule to blackhole and the traffic<br />will be dropped.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -316,7 +316,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the information for the specified VNIC attachment.&lt;br /&gt;
+Gets the information for the specified VNIC attachment.<br />
 
 ```sql
 SELECT
@@ -340,7 +340,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the VNIC attachments in the specified compartment. A VNIC attachment&lt;br /&gt;resides in the same compartment as the attached instance. The list can be&lt;br /&gt;filtered by instance, VNIC, or availability domain.&lt;br /&gt;
+Lists the VNIC attachments in the specified compartment. A VNIC attachment<br />resides in the same compartment as the attached instance. The list can be<br />filtered by instance, VNIC, or availability domain.<br />
 
 ```sql
 SELECT
@@ -381,7 +381,7 @@ AND vnicId = '{{ vnicId }}'
 >
 <TabItem value="attach">
 
-Creates a secondary VNIC and attaches it to the specified instance.&lt;br /&gt;For more information about secondary VNICs, see&lt;br /&gt;&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).&lt;br /&gt;
+Creates a secondary VNIC and attaches it to the specified instance.<br />For more information about secondary VNICs, see<br />&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).<br />
 
 ```sql
 INSERT INTO oci.compute.vnic_attachments (
@@ -487,7 +487,7 @@ vnicId
 >
 <TabItem value="detach">
 
-Detaches and deletes the specified secondary VNIC.&lt;br /&gt;This operation cannot be used on the instance's primary VNIC.&lt;br /&gt;When you terminate an instance, all attached VNICs (primary&lt;br /&gt;and secondary) are automatically detached and deleted.&lt;br /&gt;&lt;br /&gt;**Important:** If the VNIC has a&lt;br /&gt;&#91;private IP&#93;(#/en/iaas/latest/PrivateIp/) that is the&lt;br /&gt;&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),&lt;br /&gt;deleting the VNIC causes that route rule to blackhole and the traffic&lt;br /&gt;will be dropped.&lt;br /&gt;
+Detaches and deletes the specified secondary VNIC.<br />This operation cannot be used on the instance's primary VNIC.<br />When you terminate an instance, all attached VNICs (primary<br />and secondary) are automatically detached and deleted.<br /><br />**Important:** If the VNIC has a<br />&#91;private IP&#93;(#/en/iaas/latest/PrivateIp/) that is the<br />&#91;target of a route rule&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm#privateip),<br />deleting the VNIC causes that route rule to blackhole and the traffic<br />will be dropped.<br />
 
 ```sql
 DELETE FROM oci.compute.vnic_attachments

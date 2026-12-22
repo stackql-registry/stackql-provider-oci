@@ -55,35 +55,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disable Database Management service for the external container database.&lt;br /&gt;</td>
+    <td>Disable Database Management service for the external container database.<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_external_container_database_stack_monitoring"><CopyableCode code="disable_external_container_database_stack_monitoring" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disable Stack Monitoring for the external container database.&lt;br /&gt;</td>
+    <td>Disable Stack Monitoring for the external container database.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_external_container_database_database_management"><CopyableCode code="enable_external_container_database_database_management" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a>, <a href="#parameter-licenseModel"><code>licenseModel</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Enables Database Management Service for the external container database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;</td>
+    <td>Enables Database Management Service for the external container database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_external_container_database_stack_monitoring"><CopyableCode code="enable_external_container_database_stack_monitoring" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Enable Stack Monitoring for the external container database.&lt;br /&gt;</td>
+    <td>Enable Stack Monitoring for the external container database.<br /></td>
 </tr>
 <tr>
     <td><a href="#scan_external_container_database_pluggable_databases"><CopyableCode code="scan_external_container_database_pluggable_databases" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Scans for pluggable databases in the specified external container database.&lt;br /&gt;This operation will return un-registered pluggable databases in the &#91;GetWorkRequest&#93;(#/en/workrequests/20160918/WorkRequest/GetWorkRequest) operation.&lt;br /&gt;</td>
+    <td>Scans for pluggable databases in the specified external container database.<br />This operation will return un-registered pluggable databases in the &#91;GetWorkRequest&#93;(#/en/workrequests/20160918/WorkRequest/GetWorkRequest) operation.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -148,7 +148,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="disable_external_container_database_database_management">
 
-Disable Database Management service for the external container database.&lt;br /&gt;
+Disable Database Management service for the external container database.<br />
 
 ```sql
 EXEC oci.database.externalcontainerdatabases.disable_external_container_database_database_management 
@@ -162,7 +162,7 @@ EXEC oci.database.externalcontainerdatabases.disable_external_container_database
 </TabItem>
 <TabItem value="disable_external_container_database_stack_monitoring">
 
-Disable Stack Monitoring for the external container database.&lt;br /&gt;
+Disable Stack Monitoring for the external container database.<br />
 
 ```sql
 EXEC oci.database.externalcontainerdatabases.disable_external_container_database_stack_monitoring 
@@ -176,7 +176,7 @@ EXEC oci.database.externalcontainerdatabases.disable_external_container_database
 </TabItem>
 <TabItem value="enable_external_container_database_database_management">
 
-Enables Database Management Service for the external container database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;
+Enables Database Management Service for the external container database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br />
 
 ```sql
 EXEC oci.database.externalcontainerdatabases.enable_external_container_database_database_management 
@@ -195,7 +195,7 @@ EXEC oci.database.externalcontainerdatabases.enable_external_container_database_
 </TabItem>
 <TabItem value="enable_external_container_database_stack_monitoring">
 
-Enable Stack Monitoring for the external container database.&lt;br /&gt;
+Enable Stack Monitoring for the external container database.<br />
 
 ```sql
 EXEC oci.database.externalcontainerdatabases.enable_external_container_database_stack_monitoring 
@@ -213,7 +213,7 @@ EXEC oci.database.externalcontainerdatabases.enable_external_container_database_
 </TabItem>
 <TabItem value="scan_external_container_database_pluggable_databases">
 
-Scans for pluggable databases in the specified external container database.&lt;br /&gt;This operation will return un-registered pluggable databases in the &#91;GetWorkRequest&#93;(#/en/workrequests/20160918/WorkRequest/GetWorkRequest) operation.&lt;br /&gt;
+Scans for pluggable databases in the specified external container database.<br />This operation will return un-registered pluggable databases in the &#91;GetWorkRequest&#93;(#/en/workrequests/20160918/WorkRequest/GetWorkRequest) operation.<br />
 
 ```sql
 EXEC oci.database.externalcontainerdatabases.scan_external_container_database_pluggable_databases 

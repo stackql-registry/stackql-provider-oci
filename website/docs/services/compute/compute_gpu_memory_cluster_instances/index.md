@@ -126,7 +126,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeGpuMemoryClusterId"><code>computeGpuMemoryClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>List all of the GPU memory cluster instances.&lt;br /&gt;</td>
+    <td>List all of the GPU memory cluster instances.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-List all of the GPU memory cluster instances.&lt;br /&gt;
+List all of the GPU memory cluster instances.<br />
 
 ```sql
 SELECT

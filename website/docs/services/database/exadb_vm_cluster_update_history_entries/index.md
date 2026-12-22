@@ -102,7 +102,7 @@ The maintenance update history details for the specified update history entry.
 </TabItem>
 <TabItem value="list">
 
-The record of an maintenance update action on a specified Exadata VM cluster on Exascale Infrastructure.&lt;br /&gt;
+The record of an maintenance update action on a specified Exadata VM cluster on Exascale Infrastructure.<br />
 
 <table>
 <thead>
@@ -183,14 +183,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-updateHistoryEntryId"><code>updateHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the maintenance update history details for the specified update history entry.&lt;br /&gt;</td>
+    <td>Gets the maintenance update history details for the specified update history entry.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-updateType"><code>updateType</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the history of the maintenance update actions performed on the specified Exadata VM cluster on Exascale Infrastructure.&lt;br /&gt;</td>
+    <td>Gets the history of the maintenance update actions performed on the specified Exadata VM cluster on Exascale Infrastructure.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -257,7 +257,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the maintenance update history details for the specified update history entry.&lt;br /&gt;
+Gets the maintenance update history details for the specified update history entry.<br />
 
 ```sql
 SELECT
@@ -280,7 +280,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets the history of the maintenance update actions performed on the specified Exadata VM cluster on Exascale Infrastructure.&lt;br /&gt;
+Gets the history of the maintenance update actions performed on the specified Exadata VM cluster on Exascale Infrastructure.<br />
 
 ```sql
 SELECT

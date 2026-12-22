@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the raw log file for the specified job in text format.&lt;br /&gt;The file includes a maximum of 100,000 log entries.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Logs Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs-content.htm).&lt;br /&gt;</td>
+    <td>Returns the raw log file for the specified job in text format.<br />The file includes a maximum of 100,000 log entries.<br />For more information, see<br />&#91;Getting Logs Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs-content.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -122,7 +122,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the raw log file for the specified job in text format.&lt;br /&gt;The file includes a maximum of 100,000 log entries.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Logs Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs-content.htm).&lt;br /&gt;
+Returns the raw log file for the specified job in text format.<br />The file includes a maximum of 100,000 log entries.<br />For more information, see<br />&#91;Getting Logs Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs-content.htm).<br />
 
 ```sql
 SELECT

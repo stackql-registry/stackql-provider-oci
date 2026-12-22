@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets details of the available and consumed OCPUs for the specified Autonomous Exadata Infrastructure resource.&lt;br /&gt;</td>
+    <td>Gets details of the available and consumed OCPUs for the specified Autonomous Exadata Infrastructure resource.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets details of the available and consumed OCPUs for the specified Autonomous Exadata Infrastructure resource.&lt;br /&gt;
+Gets details of the available and consumed OCPUs for the specified Autonomous Exadata Infrastructure resource.<br />
 
 ```sql
 SELECT

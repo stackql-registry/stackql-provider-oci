@@ -102,7 +102,7 @@ The VTAP capture filter was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A capture filter contains a set of *&#91;rules&#93;(#/en/iaas/latest/datatypes/CaptureFilterRuleDetails)* governing what traffic is &lt;br /&gt;mirrored for a *&#91;VTAP&#93;(#/en/iaas/latest/Vtap)* or captured for a *&#91;VCN Flow Log&#93;(/iaas/Content/Network/Concepts/vcn-flow-logs.htm)*.&lt;br /&gt;The capture filter is created with no rules defined, and it must have at least one rule to mirror traffic for the VTAP or collect VCN flow logs.&lt;br /&gt;
+A capture filter contains a set of *&#91;rules&#93;(#/en/iaas/latest/datatypes/CaptureFilterRuleDetails)* governing what traffic is <br />mirrored for a *&#91;VTAP&#93;(#/en/iaas/latest/Vtap)* or captured for a *&#91;VCN Flow Log&#93;(/iaas/Content/Network/Concepts/vcn-flow-logs.htm)*.<br />The capture filter is created with no rules defined, and it must have at least one rule to mirror traffic for the VTAP or collect VCN flow logs.<br />
 
 <table>
 <thead>
@@ -190,35 +190,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the capture filters in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the capture filters in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-filterType"><code>filterType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a virtual test access point (VTAP) capture filter in the specified compartment.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment that contains&lt;br /&gt;the VTAP. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VTAP, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it.&lt;br /&gt;</td>
+    <td>Creates a virtual test access point (VTAP) capture filter in the specified compartment.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment that contains<br />the VTAP. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the VTAP, otherwise a default is provided.<br />It does not have to be unique, and you can change it.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-captureFilterId"><code>captureFilterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified VTAP capture filter's display name or tags.&lt;br /&gt;</td>
+    <td>Updates the specified VTAP capture filter's display name or tags.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-captureFilterId"><code>captureFilterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified VTAP capture filter. This is an asynchronous operation. The VTAP capture filter's `lifecycleState` will&lt;br /&gt;change to TERMINATING temporarily until the VTAP capture filter is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified VTAP capture filter. This is an asynchronous operation. The VTAP capture filter's `lifecycleState` will<br />change to TERMINATING temporarily until the VTAP capture filter is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-captureFilterId"><code>captureFilterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a capture filter to a new compartment in the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a capture filter to a new compartment in the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -332,7 +332,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the capture filters in the specified compartment.&lt;br /&gt;
+Lists the capture filters in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -372,7 +372,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a virtual test access point (VTAP) capture filter in the specified compartment.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment that contains&lt;br /&gt;the VTAP. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VTAP, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it.&lt;br /&gt;
+Creates a virtual test access point (VTAP) capture filter in the specified compartment.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment that contains<br />the VTAP. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the VTAP, otherwise a default is provided.<br />It does not have to be unique, and you can change it.<br />
 
 ```sql
 INSERT INTO oci.network.capture_filters (
@@ -483,20 +483,20 @@ vtapCaptureFilterRules
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified VTAP capture filter's display name or tags.&lt;br /&gt;
+Updates the specified VTAP capture filter's display name or tags.<br />
 
 ```sql
-UPDATE oci.network.capture_filters
+REPLACE oci.network.capture_filters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -532,7 +532,7 @@ vtapCaptureFilterRules;
 >
 <TabItem value="delete">
 
-Deletes the specified VTAP capture filter. This is an asynchronous operation. The VTAP capture filter's `lifecycleState` will&lt;br /&gt;change to TERMINATING temporarily until the VTAP capture filter is completely removed.&lt;br /&gt;
+Deletes the specified VTAP capture filter. This is an asynchronous operation. The VTAP capture filter's `lifecycleState` will<br />change to TERMINATING temporarily until the VTAP capture filter is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.capture_filters
@@ -556,7 +556,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a capture filter to a new compartment in the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a capture filter to a new compartment in the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.capture_filters.change_compartment 

@@ -148,35 +148,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-emailRecipientsGroupId"><code>emailRecipientsGroupId</code></a>, <a href="#parameter-subscriptionId"><code>subscriptionId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the saved usage statement email recipients group.&lt;br /&gt;</td>
+    <td>Returns the saved usage statement email recipients group.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-subscriptionId"><code>subscriptionId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Returns the saved usage statement email recipients group.&lt;br /&gt;</td>
+    <td>Returns the saved usage statement email recipients group.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-subscriptionId"><code>subscriptionId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-recipientsList"><code>recipientsList</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a list of email recipients that can receive usage statements for the subscription.&lt;br /&gt;</td>
+    <td>Creates a list of email recipients that can receive usage statements for the subscription.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-emailRecipientsGroupId"><code>emailRecipientsGroupId</code></a>, <a href="#parameter-subscriptionId"><code>subscriptionId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-recipientsList"><code>recipientsList</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates a saved email recipients group.&lt;br /&gt;</td>
+    <td>Updates a saved email recipients group.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-emailRecipientsGroupId"><code>emailRecipientsGroupId</code></a>, <a href="#parameter-subscriptionId"><code>subscriptionId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the email recipients group for the usage statement subscription.&lt;br /&gt;</td>
+    <td>Deletes the email recipients group for the usage statement subscription.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -263,7 +263,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the saved usage statement email recipients group.&lt;br /&gt;
+Returns the saved usage statement email recipients group.<br />
 
 ```sql
 SELECT
@@ -282,7 +282,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the saved usage statement email recipients group.&lt;br /&gt;
+Returns the saved usage statement email recipients group.<br />
 
 ```sql
 SELECT
@@ -320,7 +320,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a list of email recipients that can receive usage statements for the subscription.&lt;br /&gt;
+Creates a list of email recipients that can receive usage statements for the subscription.<br />
 
 ```sql
 INSERT INTO oci.usage.email_recipients_groups (
@@ -383,20 +383,20 @@ recipientsList
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a saved email recipients group.&lt;br /&gt;
+Updates a saved email recipients group.<br />
 
 ```sql
-UPDATE oci.usage.email_recipients_groups
+REPLACE oci.usage.email_recipients_groups
 SET 
 recipientsList = '{{ recipientsList }}'
 WHERE 
@@ -427,7 +427,7 @@ recipientsList;
 >
 <TabItem value="delete">
 
-Deletes the email recipients group for the usage statement subscription.&lt;br /&gt;
+Deletes the email recipients group for the usage statement subscription.<br />
 
 ```sql
 DELETE FROM oci.usage.email_recipients_groups

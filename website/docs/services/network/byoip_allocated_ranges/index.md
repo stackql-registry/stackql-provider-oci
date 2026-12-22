@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the subranges of a BYOIP CIDR block currently allocated to an IP pool.&lt;br /&gt;Each `ByoipAllocatedRange` object also lists the IP pool where it is allocated.&lt;br /&gt;</td>
+    <td>Lists the subranges of a BYOIP CIDR block currently allocated to an IP pool.<br />Each `ByoipAllocatedRange` object also lists the IP pool where it is allocated.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the subranges of a BYOIP CIDR block currently allocated to an IP pool.&lt;br /&gt;Each `ByoipAllocatedRange` object also lists the IP pool where it is allocated.&lt;br /&gt;
+Lists the subranges of a BYOIP CIDR block currently allocated to an IP pool.<br />Each `ByoipAllocatedRange` object also lists the IP pool where it is allocated.<br />
 
 ```sql
 SELECT

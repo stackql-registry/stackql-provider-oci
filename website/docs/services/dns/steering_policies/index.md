@@ -122,7 +122,7 @@ A response containing a single steering policy object.
 </TabItem>
 <TabItem value="list">
 
-A DNS steering policy.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A DNS steering policy.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -213,42 +213,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about the specified steering policy.&lt;br /&gt;</td>
+    <td>Gets information about the specified steering policy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-displayNameContains"><code>displayNameContains</code></a>, <a href="#parameter-healthCheckMonitorId"><code>healthCheckMonitorId</code></a>, <a href="#parameter-timeCreatedGreaterThanOrEqualTo"><code>timeCreatedGreaterThanOrEqualTo</code></a>, <a href="#parameter-timeCreatedLessThan"><code>timeCreatedLessThan</code></a>, <a href="#parameter-template"><code>template</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets a list of all steering policies in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of all steering policies in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-template"><code>template</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Creates a new steering policy in the specified compartment. For more information on&lt;br /&gt;creating policies with templates, see &#91;Traffic Management API Guide&#93;(/iaas/Content/TrafficManagement/Concepts/trafficmanagementapi.htm).&lt;br /&gt;</td>
+    <td>Creates a new steering policy in the specified compartment. For more information on<br />creating policies with templates, see &#91;Traffic Management API Guide&#93;(/iaas/Content/TrafficManagement/Concepts/trafficmanagementapi.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the configuration of the specified steering policy.&lt;br /&gt;</td>
+    <td>Updates the configuration of the specified steering policy.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Deletes the specified steering policy.&lt;br /&gt;&lt;br /&gt;A `204` response indicates that the delete has been successful.&lt;br /&gt;Deletion will fail if the policy is attached to any zones. To detach a&lt;br /&gt;policy from a zone, see `DeleteSteeringPolicyAttachment`.&lt;br /&gt;</td>
+    <td>Deletes the specified steering policy.<br /><br />A `204` response indicates that the delete has been successful.<br />Deletion will fail if the policy is attached to any zones. To detach a<br />policy from a zone, see `DeleteSteeringPolicyAttachment`.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Moves a steering policy into a different compartment.&lt;br /&gt;</td>
+    <td>Moves a steering policy into a different compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -390,7 +390,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified steering policy.&lt;br /&gt;
+Gets information about the specified steering policy.<br />
 
 ```sql
 SELECT
@@ -419,7 +419,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all steering policies in the specified compartment.&lt;br /&gt;
+Gets a list of all steering policies in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -468,7 +468,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="create">
 
-Creates a new steering policy in the specified compartment. For more information on&lt;br /&gt;creating policies with templates, see &#91;Traffic Management API Guide&#93;(/iaas/Content/TrafficManagement/Concepts/trafficmanagementapi.htm).&lt;br /&gt;
+Creates a new steering policy in the specified compartment. For more information on<br />creating policies with templates, see &#91;Traffic Management API Guide&#93;(/iaas/Content/TrafficManagement/Concepts/trafficmanagementapi.htm).<br />
 
 ```sql
 INSERT INTO oci.dns.steering_policies (
@@ -626,20 +626,20 @@ ttl
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the configuration of the specified steering policy.&lt;br /&gt;
+Updates the configuration of the specified steering policy.<br />
 
 ```sql
-UPDATE oci.dns.steering_policies
+REPLACE oci.dns.steering_policies
 SET 
 answers = '{{ answers }}',
 definedTags = '{{ definedTags }}',
@@ -685,7 +685,7 @@ ttl;
 >
 <TabItem value="delete">
 
-Deletes the specified steering policy.&lt;br /&gt;&lt;br /&gt;A `204` response indicates that the delete has been successful.&lt;br /&gt;Deletion will fail if the policy is attached to any zones. To detach a&lt;br /&gt;policy from a zone, see `DeleteSteeringPolicyAttachment`.&lt;br /&gt;
+Deletes the specified steering policy.<br /><br />A `204` response indicates that the delete has been successful.<br />Deletion will fail if the policy is attached to any zones. To detach a<br />policy from a zone, see `DeleteSteeringPolicyAttachment`.<br />
 
 ```sql
 DELETE FROM oci.dns.steering_policies
@@ -711,7 +711,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="change_compartment">
 
-Moves a steering policy into a different compartment.&lt;br /&gt;
+Moves a steering policy into a different compartment.<br />
 
 ```sql
 EXEC oci.dns.steering_policies.change_compartment 

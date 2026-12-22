@@ -122,7 +122,7 @@ The information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A connection between a DRG and CPE. This connection consists of multiple IPSec&lt;br /&gt;tunnels. Creating this connection is one of the steps required when setting up&lt;br /&gt;a Site-to-Site VPN.&lt;br /&gt;&lt;br /&gt;**Important:**  Each tunnel in an IPSec connection can use either static routing or BGP dynamic&lt;br /&gt;routing (see the &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/) object's&lt;br /&gt;`routing` attribute). Originally only static routing was supported and&lt;br /&gt;every IPSec connection was required to have at least one static route configured.&lt;br /&gt;To maintain backward compatibility in the API when support for BPG dynamic routing was introduced,&lt;br /&gt;the API accepts an empty list of static routes if you configure both of the IPSec tunnels to use&lt;br /&gt;BGP dynamic routing. If you switch a tunnel's routing from `BGP` to `STATIC`, you must first&lt;br /&gt;ensure that the IPSec connection is configured with at least one valid CIDR block static route.&lt;br /&gt;Oracle uses the IPSec connection's static routes when routing a tunnel's traffic *only*&lt;br /&gt;if that tunnel's `routing` attribute = `STATIC`. Otherwise the static routes are ignored.&lt;br /&gt;&lt;br /&gt;For more information about the workflow for setting up an IPSec connection, see&lt;br /&gt;&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A connection between a DRG and CPE. This connection consists of multiple IPSec<br />tunnels. Creating this connection is one of the steps required when setting up<br />a Site-to-Site VPN.<br /><br />**Important:**  Each tunnel in an IPSec connection can use either static routing or BGP dynamic<br />routing (see the &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/) object's<br />`routing` attribute). Originally only static routing was supported and<br />every IPSec connection was required to have at least one static route configured.<br />To maintain backward compatibility in the API when support for BPG dynamic routing was introduced,<br />the API accepts an empty list of static routes if you configure both of the IPSec tunnels to use<br />BGP dynamic routing. If you switch a tunnel's routing from `BGP` to `STATIC`, you must first<br />ensure that the IPSec connection is configured with at least one valid CIDR block static route.<br />Oracle uses the IPSec connection's static routes when routing a tunnel's traffic *only*<br />if that tunnel's `routing` attribute = `STATIC`. Otherwise the static routes are ignored.<br /><br />For more information about the workflow for setting up an IPSec connection, see<br />&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -223,42 +223,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified IPSec connection's basic information, including the static routes for the&lt;br /&gt;on-premises router. If you want the status of the connection (whether it's up or down), use&lt;br /&gt;&#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).&lt;br /&gt;</td>
+    <td>Gets the specified IPSec connection's basic information, including the static routes for the<br />on-premises router. If you want the status of the connection (whether it's up or down), use<br />&#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-cpeId"><code>cpeId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the IPSec connections for the specified compartment. You can filter the&lt;br /&gt;results by DRG or CPE.&lt;br /&gt;</td>
+    <td>Lists the IPSec connections for the specified compartment. You can filter the<br />results by DRG or CPE.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-cpeId"><code>cpeId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new IPSec connection between the specified DRG and CPE. For more information, see&lt;br /&gt;&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;If you configure at least one tunnel to use static routing, then in the request you must provide&lt;br /&gt;at least one valid static route (you're allowed a maximum of 10). For example: 10.0.0.0/16.&lt;br /&gt;If you configure both tunnels to use BGP dynamic routing, you can provide an empty list for&lt;br /&gt;the static routes. For more information, see the important note in&lt;br /&gt;&#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the&lt;br /&gt;IPSec connection to reside. Notice that the IPSec connection doesn't have to be in the same compartment&lt;br /&gt;as the DRG, CPE, or other Networking Service components. If you're not sure which compartment to&lt;br /&gt;use, put the IPSec connection in the same compartment as the DRG. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the IPSec connection, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;After creating the IPSec connection, you need to configure your on-premises router&lt;br /&gt;with tunnel-specific information. For tunnel status and the required configuration information, see:&lt;br /&gt;&lt;br /&gt;  * &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/)&lt;br /&gt;  * &#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/)&lt;br /&gt;&lt;br /&gt;For each tunnel, you need the IP address of Oracle's VPN headend and the shared secret&lt;br /&gt;(that is, the pre-shared key). For more information, see&lt;br /&gt;&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).&lt;br /&gt;</td>
+    <td>Creates a new IPSec connection between the specified DRG and CPE. For more information, see<br />&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).<br /><br />If you configure at least one tunnel to use static routing, then in the request you must provide<br />at least one valid static route (you're allowed a maximum of 10). For example: 10.0.0.0/16.<br />If you configure both tunnels to use BGP dynamic routing, you can provide an empty list for<br />the static routes. For more information, see the important note in<br />&#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the<br />IPSec connection to reside. Notice that the IPSec connection doesn't have to be in the same compartment<br />as the DRG, CPE, or other Networking Service components. If you're not sure which compartment to<br />use, put the IPSec connection in the same compartment as the DRG. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br /><br />You may optionally specify a *display name* for the IPSec connection, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />After creating the IPSec connection, you need to configure your on-premises router<br />with tunnel-specific information. For tunnel status and the required configuration information, see:<br /><br />  * &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/)<br />  * &#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/)<br /><br />For each tunnel, you need the IP address of Oracle's VPN headend and the shared secret<br />(that is, the pre-shared key). For more information, see<br />&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified IPSec connection.&lt;br /&gt;&lt;br /&gt;To update an individual IPSec tunnel's attributes, use&lt;br /&gt;&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).&lt;br /&gt;</td>
+    <td>Updates the specified IPSec connection.<br /><br />To update an individual IPSec tunnel's attributes, use<br />&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified IPSec connection. If your goal is to disable the Site-to-Site VPN between your VCN and&lt;br /&gt;on-premises network, it's easiest to simply detach the DRG but keep all the Site-to-Site VPN components intact.&lt;br /&gt;If you were to delete all the components and then later need to create an Site-to-Site VPN again, you would&lt;br /&gt;need to configure your on-premises router again with the new information returned from&lt;br /&gt;&#91;CreateIPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/CreateIPSecConnection).&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The connection's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the connection is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified IPSec connection. If your goal is to disable the Site-to-Site VPN between your VCN and<br />on-premises network, it's easiest to simply detach the DRG but keep all the Site-to-Site VPN components intact.<br />If you were to delete all the components and then later need to create an Site-to-Site VPN again, you would<br />need to configure your on-premises router again with the new information returned from<br />&#91;CreateIPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/CreateIPSecConnection).<br /><br />This is an asynchronous operation. The connection's `lifecycleState` will change to TERMINATING temporarily<br />until the connection is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an IPSec connection into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves an IPSec connection into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -340,7 +340,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified IPSec connection's basic information, including the static routes for the&lt;br /&gt;on-premises router. If you want the status of the connection (whether it's up or down), use&lt;br /&gt;&#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).&lt;br /&gt;
+Gets the specified IPSec connection's basic information, including the static routes for the<br />on-premises router. If you want the status of the connection (whether it's up or down), use<br />&#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).<br />
 
 ```sql
 SELECT
@@ -365,7 +365,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the IPSec connections for the specified compartment. You can filter the&lt;br /&gt;results by DRG or CPE.&lt;br /&gt;
+Lists the IPSec connections for the specified compartment. You can filter the<br />results by DRG or CPE.<br />
 
 ```sql
 SELECT
@@ -406,7 +406,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new IPSec connection between the specified DRG and CPE. For more information, see&lt;br /&gt;&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;If you configure at least one tunnel to use static routing, then in the request you must provide&lt;br /&gt;at least one valid static route (you're allowed a maximum of 10). For example: 10.0.0.0/16.&lt;br /&gt;If you configure both tunnels to use BGP dynamic routing, you can provide an empty list for&lt;br /&gt;the static routes. For more information, see the important note in&lt;br /&gt;&#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the&lt;br /&gt;IPSec connection to reside. Notice that the IPSec connection doesn't have to be in the same compartment&lt;br /&gt;as the DRG, CPE, or other Networking Service components. If you're not sure which compartment to&lt;br /&gt;use, put the IPSec connection in the same compartment as the DRG. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the IPSec connection, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;After creating the IPSec connection, you need to configure your on-premises router&lt;br /&gt;with tunnel-specific information. For tunnel status and the required configuration information, see:&lt;br /&gt;&lt;br /&gt;  * &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/)&lt;br /&gt;  * &#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/)&lt;br /&gt;&lt;br /&gt;For each tunnel, you need the IP address of Oracle's VPN headend and the shared secret&lt;br /&gt;(that is, the pre-shared key). For more information, see&lt;br /&gt;&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).&lt;br /&gt;
+Creates a new IPSec connection between the specified DRG and CPE. For more information, see<br />&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).<br /><br />If you configure at least one tunnel to use static routing, then in the request you must provide<br />at least one valid static route (you're allowed a maximum of 10). For example: 10.0.0.0/16.<br />If you configure both tunnels to use BGP dynamic routing, you can provide an empty list for<br />the static routes. For more information, see the important note in<br />&#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the<br />IPSec connection to reside. Notice that the IPSec connection doesn't have to be in the same compartment<br />as the DRG, CPE, or other Networking Service components. If you're not sure which compartment to<br />use, put the IPSec connection in the same compartment as the DRG. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br /><br />You may optionally specify a *display name* for the IPSec connection, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />After creating the IPSec connection, you need to configure your on-premises router<br />with tunnel-specific information. For tunnel status and the required configuration information, see:<br /><br />  * &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/)<br />  * &#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/)<br /><br />For each tunnel, you need the IP address of Oracle's VPN headend and the shared secret<br />(that is, the pre-shared key). For more information, see<br />&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).<br />
 
 ```sql
 INSERT INTO oci.network.ip_sec_connections (
@@ -574,20 +574,20 @@ transportType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified IPSec connection.&lt;br /&gt;&lt;br /&gt;To update an individual IPSec tunnel's attributes, use&lt;br /&gt;&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).&lt;br /&gt;
+Updates the specified IPSec connection.<br /><br />To update an individual IPSec tunnel's attributes, use<br />&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).<br />
 
 ```sql
-UPDATE oci.network.ip_sec_connections
+REPLACE oci.network.ip_sec_connections
 SET 
 cpeLocalIdentifier = '{{ cpeLocalIdentifier }}',
 cpeLocalIdentifierType = '{{ cpeLocalIdentifierType }}',
@@ -628,7 +628,7 @@ transportType;
 >
 <TabItem value="delete">
 
-Deletes the specified IPSec connection. If your goal is to disable the Site-to-Site VPN between your VCN and&lt;br /&gt;on-premises network, it's easiest to simply detach the DRG but keep all the Site-to-Site VPN components intact.&lt;br /&gt;If you were to delete all the components and then later need to create an Site-to-Site VPN again, you would&lt;br /&gt;need to configure your on-premises router again with the new information returned from&lt;br /&gt;&#91;CreateIPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/CreateIPSecConnection).&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The connection's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the connection is completely removed.&lt;br /&gt;
+Deletes the specified IPSec connection. If your goal is to disable the Site-to-Site VPN between your VCN and<br />on-premises network, it's easiest to simply detach the DRG but keep all the Site-to-Site VPN components intact.<br />If you were to delete all the components and then later need to create an Site-to-Site VPN again, you would<br />need to configure your on-premises router again with the new information returned from<br />&#91;CreateIPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/CreateIPSecConnection).<br /><br />This is an asynchronous operation. The connection's `lifecycleState` will change to TERMINATING temporarily<br />until the connection is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.ip_sec_connections
@@ -651,7 +651,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves an IPSec connection into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves an IPSec connection into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.ip_sec_connections.change_compartment 

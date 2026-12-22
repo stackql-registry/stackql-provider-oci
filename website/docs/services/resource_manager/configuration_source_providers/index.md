@@ -105,7 +105,7 @@ The request was accepted for processing.
 <tr>
     <td><CopyableCode code="privateServerConfigDetails" /></td>
     <td><code>object</code></td>
-    <td>Details about a private endpoint associated with the configuration source provider.  (x-example: &#123;&lt;br /&gt;  "privateEndpointId": "ocid1.ormprivateendpoint.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "sslCertificateId": "ocid1.certificate.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Details about a private endpoint associated with the configuration source provider.  (x-example: &#123;<br />  "privateEndpointId": "ocid1.ormprivateendpoint.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "sslCertificateId": "ocid1.certificate.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="secretId" /></td>
@@ -191,7 +191,7 @@ The request was accepted for processing.
 <tr>
     <td><CopyableCode code="privateServerConfigDetails" /></td>
     <td><code>object</code></td>
-    <td>Details about a private endpoint associated with the configuration source provider.  (x-example: &#123;&lt;br /&gt;  "privateEndpointId": "ocid1.ormprivateendpoint.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "sslCertificateId": "ocid1.certificate.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Details about a private endpoint associated with the configuration source provider.  (x-example: &#123;<br />  "privateEndpointId": "ocid1.ormprivateendpoint.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "sslCertificateId": "ocid1.certificate.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="systemTags" /></td>
@@ -228,42 +228,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-configurationSourceProviderId"><code>configurationSourceProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the properties of the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Configuration Source Provider's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-csp.htm).&lt;br /&gt;</td>
+    <td>Gets the properties of the specified configuration source provider.<br />For more information, see<br />&#91;Getting a Configuration Source Provider's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-csp.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-configurationSourceProviderId"><code>configurationSourceProviderId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-configSourceProviderType"><code>configSourceProviderType</code></a></td>
-    <td>Lists configuration source providers according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Configuration Source Providers&#93;(/iaas/Content/ResourceManager/Tasks/list-csp.htm).&lt;br /&gt;- For `compartmentId`, lists all configuration source providers in the matching compartment.&lt;br /&gt;- For `configurationSourceProviderId`, lists the matching configuration source provider.&lt;br /&gt;</td>
+    <td>Lists configuration source providers according to the specified filter.<br />For more information, see<br />&#91;Listing Configuration Source Providers&#93;(/iaas/Content/ResourceManager/Tasks/list-csp.htm).<br />- For `compartmentId`, lists all configuration source providers in the matching compartment.<br />- For `configurationSourceProviderId`, lists the matching configuration source provider.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-configSourceProviderType"><code>configSourceProviderType</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a configuration source provider in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/create-csp.htm).&lt;br /&gt;</td>
+    <td>Creates a configuration source provider in the specified compartment.<br />For more information, see<br />&#91;Creating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/create-csp.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-configurationSourceProviderId"><code>configurationSourceProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the properties of the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/update-csp.htm).&lt;br /&gt;</td>
+    <td>Updates the properties of the specified configuration source provider.<br />For more information, see<br />&#91;Updating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/update-csp.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-configurationSourceProviderId"><code>configurationSourceProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/delete-csp.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified configuration source provider.<br />For more information, see<br />&#91;Deleting a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/delete-csp.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-configurationSourceProviderId"><code>configurationSourceProviderId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a configuration source provider into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-csp.htm).&lt;br /&gt;</td>
+    <td>Moves a configuration source provider into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-csp.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -360,7 +360,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the properties of the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Configuration Source Provider's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-csp.htm).&lt;br /&gt;
+Gets the properties of the specified configuration source provider.<br />For more information, see<br />&#91;Getting a Configuration Source Provider's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-csp.htm).<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists configuration source providers according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Configuration Source Providers&#93;(/iaas/Content/ResourceManager/Tasks/list-csp.htm).&lt;br /&gt;- For `compartmentId`, lists all configuration source providers in the matching compartment.&lt;br /&gt;- For `configurationSourceProviderId`, lists the matching configuration source provider.&lt;br /&gt;
+Lists configuration source providers according to the specified filter.<br />For more information, see<br />&#91;Listing Configuration Source Providers&#93;(/iaas/Content/ResourceManager/Tasks/list-csp.htm).<br />- For `compartmentId`, lists all configuration source providers in the matching compartment.<br />- For `configurationSourceProviderId`, lists the matching configuration source provider.<br />
 
 ```sql
 SELECT
@@ -432,7 +432,7 @@ AND configSourceProviderType = '{{ configSourceProviderType }}'
 >
 <TabItem value="create">
 
-Creates a configuration source provider in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/create-csp.htm).&lt;br /&gt;
+Creates a configuration source provider in the specified compartment.<br />For more information, see<br />&#91;Creating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/create-csp.htm).<br />
 
 ```sql
 INSERT INTO oci.resource_manager.configuration_source_providers (
@@ -539,20 +539,20 @@ username
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the properties of the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/update-csp.htm).&lt;br /&gt;
+Updates the properties of the specified configuration source provider.<br />For more information, see<br />&#91;Updating a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/update-csp.htm).<br />
 
 ```sql
-UPDATE oci.resource_manager.configuration_source_providers
+REPLACE oci.resource_manager.configuration_source_providers
 SET 
 configSourceProviderType = '{{ configSourceProviderType }}',
 definedTags = '{{ definedTags }}',
@@ -596,7 +596,7 @@ username;
 >
 <TabItem value="delete">
 
-Deletes the specified configuration source provider.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/delete-csp.htm).&lt;br /&gt;
+Deletes the specified configuration source provider.<br />For more information, see<br />&#91;Deleting a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/delete-csp.htm).<br />
 
 ```sql
 DELETE FROM oci.resource_manager.configuration_source_providers
@@ -620,7 +620,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a configuration source provider into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-csp.htm).&lt;br /&gt;
+Moves a configuration source provider into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Configuration Source Provider&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-csp.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.configuration_source_providers.change_compartment 

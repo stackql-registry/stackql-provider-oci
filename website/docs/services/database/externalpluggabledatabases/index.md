@@ -55,42 +55,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disable Database Management Service for the external pluggable database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;</td>
+    <td>Disable Database Management Service for the external pluggable database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_external_pluggable_database_operations_insights"><CopyableCode code="disable_external_pluggable_database_operations_insights" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disable Operations Insights for the external pluggable database.&lt;br /&gt;</td>
+    <td>Disable Operations Insights for the external pluggable database.<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_external_pluggable_database_stack_monitoring"><CopyableCode code="disable_external_pluggable_database_stack_monitoring" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disable Stack Monitoring for the external pluggable database.&lt;br /&gt;</td>
+    <td>Disable Stack Monitoring for the external pluggable database.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_external_pluggable_database_database_management"><CopyableCode code="enable_external_pluggable_database_database_management" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Enable Database Management Service for the external pluggable database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;</td>
+    <td>Enable Database Management Service for the external pluggable database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_external_pluggable_database_operations_insights"><CopyableCode code="enable_external_pluggable_database_operations_insights" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Enable Operations Insights for the external pluggable database.&lt;br /&gt;</td>
+    <td>Enable Operations Insights for the external pluggable database.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_external_pluggable_database_stack_monitoring"><CopyableCode code="enable_external_pluggable_database_stack_monitoring" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalPluggableDatabaseId"><code>externalPluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Enable Stack Monitoring for the external pluggable database.&lt;br /&gt;</td>
+    <td>Enable Stack Monitoring for the external pluggable database.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -151,7 +151,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="disable_external_pluggable_database_database_management">
 
-Disable Database Management Service for the external pluggable database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;
+Disable Database Management Service for the external pluggable database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database_database_management 
@@ -165,7 +165,7 @@ EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database
 </TabItem>
 <TabItem value="disable_external_pluggable_database_operations_insights">
 
-Disable Operations Insights for the external pluggable database.&lt;br /&gt;
+Disable Operations Insights for the external pluggable database.<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database_operations_insights 
@@ -179,7 +179,7 @@ EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database
 </TabItem>
 <TabItem value="disable_external_pluggable_database_stack_monitoring">
 
-Disable Stack Monitoring for the external pluggable database.&lt;br /&gt;
+Disable Stack Monitoring for the external pluggable database.<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database_stack_monitoring 
@@ -193,7 +193,7 @@ EXEC oci.database.externalpluggabledatabases.disable_external_pluggable_database
 </TabItem>
 <TabItem value="enable_external_pluggable_database_database_management">
 
-Enable Database Management Service for the external pluggable database.&lt;br /&gt;For more information about the Database Management Service, see&lt;br /&gt;&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).&lt;br /&gt;
+Enable Database Management Service for the external pluggable database.<br />For more information about the Database Management Service, see<br />&#91;Database Management Service&#93;(/Content/ExternalDatabase/Concepts/databasemanagementservice.htm).<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.enable_external_pluggable_database_database_management 
@@ -211,7 +211,7 @@ EXEC oci.database.externalpluggabledatabases.enable_external_pluggable_database_
 </TabItem>
 <TabItem value="enable_external_pluggable_database_operations_insights">
 
-Enable Operations Insights for the external pluggable database.&lt;br /&gt;
+Enable Operations Insights for the external pluggable database.<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.enable_external_pluggable_database_operations_insights 
@@ -229,7 +229,7 @@ EXEC oci.database.externalpluggabledatabases.enable_external_pluggable_database_
 </TabItem>
 <TabItem value="enable_external_pluggable_database_stack_monitoring">
 
-Enable Stack Monitoring for the external pluggable database.&lt;br /&gt;
+Enable Stack Monitoring for the external pluggable database.<br />
 
 ```sql
 EXEC oci.database.externalpluggabledatabases.enable_external_pluggable_database_stack_monitoring 

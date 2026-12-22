@@ -160,7 +160,7 @@ The configuration information is being retrieved.
 <tr>
     <td><CopyableCode code="shapeDetails" /></td>
     <td><code>object</code></td>
-    <td>The configuration details to update load balancer to a different shape.  (x-example: &#123;&lt;br /&gt;  "minimumBandwidthInMbps": 150,&lt;br /&gt;  "maximumBandwidthInMbps": 1500&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The configuration details to update load balancer to a different shape.  (x-example: &#123;<br />  "minimumBandwidthInMbps": 150,<br />  "maximumBandwidthInMbps": 1500<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="shapeName" /></td>
@@ -192,7 +192,7 @@ The configuration information is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-The properties that define a load balancer. For more information, see&lt;br /&gt;&#91;Managing a Load Balancer&#93;(/Content/Balance/Tasks/managingloadbalancer.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about endpoints and signing API requests, see&lt;br /&gt;&#91;About the API&#93;(/Content/API/Concepts/usingapi.htm). For information about available SDKs and tools, see&lt;br /&gt;&#91;SDKS and Other Tools&#93;(/Content/API/Concepts/sdks.htm).&lt;br /&gt;
+The properties that define a load balancer. For more information, see<br />&#91;Managing a Load Balancer&#93;(/Content/Balance/Tasks/managingloadbalancer.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about endpoints and signing API requests, see<br />&#91;About the API&#93;(/Content/API/Concepts/usingapi.htm). For information about available SDKs and tools, see<br />&#91;SDKS and Other Tools&#93;(/Content/API/Concepts/sdks.htm).<br />
 
 <table>
 <thead>
@@ -311,7 +311,7 @@ The properties that define a load balancer. For more information, see&lt;br /&gt
 <tr>
     <td><CopyableCode code="shapeDetails" /></td>
     <td><code>object</code></td>
-    <td>The configuration details to update load balancer to a different shape.  (x-example: &#123;&lt;br /&gt;  "minimumBandwidthInMbps": 150,&lt;br /&gt;  "maximumBandwidthInMbps": 1500&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The configuration details to update load balancer to a different shape.  (x-example: &#123;<br />  "minimumBandwidthInMbps": 150,<br />  "maximumBandwidthInMbps": 1500<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="shapeName" /></td>
@@ -377,11 +377,11 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-shapeName"><code>shapeName</code></a>, <a href="#parameter-subnetIds"><code>subnetIds</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new load balancer in the specified compartment. For general information about load balancers,&lt;br /&gt;see &#91;Overview of the Load Balancing Service&#93;(/Content/Balance/Concepts/balanceoverview.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the OCID of the compartment where you want&lt;br /&gt;the load balancer to reside. Notice that the load balancer doesn't have to be in the same compartment as the VCN&lt;br /&gt;or backend set. If you're not sure which compartment to use, put the load balancer in the same compartment as the VCN.&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You must specify a display name for the load balancer. It does not have to be unique, and you can change it.&lt;br /&gt;&lt;br /&gt;For information about Availability Domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;To get a list of Availability Domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity and Access Management Service API.&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including load balancers, get an Oracle-assigned,&lt;br /&gt;unique ID called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID&lt;br /&gt;in the response. You can also retrieve a resource's OCID by using a List API operation on that resource type,&lt;br /&gt;or by viewing the resource in the Console. Fore more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's state will temporarily be PROVISIONING. Before using the&lt;br /&gt;object, first make sure its state has changed to RUNNING.&lt;br /&gt;&lt;br /&gt;When you create a load balancer, the system assigns an IP address.&lt;br /&gt;To get the IP address, use the &#91;GetLoadBalancer&#93;(#/en/loadbalancer/20170115/LoadBalancer/GetLoadBalancer) operation.&lt;br /&gt;</td>
+    <td>Creates a new load balancer in the specified compartment. For general information about load balancers,<br />see &#91;Overview of the Load Balancing Service&#93;(/Content/Balance/Concepts/balanceoverview.htm).<br /><br />For the purposes of access control, you must provide the OCID of the compartment where you want<br />the load balancer to reside. Notice that the load balancer doesn't have to be in the same compartment as the VCN<br />or backend set. If you're not sure which compartment to use, put the load balancer in the same compartment as the VCN.<br />For information about access control and compartments, see<br />&#91;Overview of the IAM Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />You must specify a display name for the load balancer. It does not have to be unique, and you can change it.<br /><br />For information about Availability Domains, see<br />&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br />To get a list of Availability Domains, use the `ListAvailabilityDomains` operation<br />in the Identity and Access Management Service API.<br /><br />All Oracle Cloud Infrastructure resources, including load balancers, get an Oracle-assigned,<br />unique ID called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID<br />in the response. You can also retrieve a resource's OCID by using a List API operation on that resource type,<br />or by viewing the resource in the Console. Fore more information, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />After you send your request, the new object's state will temporarily be PROVISIONING. Before using the<br />object, first make sure its state has changed to RUNNING.<br /><br />When you create a load balancer, the system assigns an IP address.<br />To get the IP address, use the &#91;GetLoadBalancer&#93;(#/en/loadbalancer/20170115/LoadBalancer/GetLoadBalancer) operation.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates a load balancer's configuration.</td>
@@ -398,7 +398,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a load balancer into a different compartment within the same tenancy. For information about moving resources&lt;br /&gt;between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a load balancer into a different compartment within the same tenancy. For information about moving resources<br />between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -589,7 +589,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new load balancer in the specified compartment. For general information about load balancers,&lt;br /&gt;see &#91;Overview of the Load Balancing Service&#93;(/Content/Balance/Concepts/balanceoverview.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the OCID of the compartment where you want&lt;br /&gt;the load balancer to reside. Notice that the load balancer doesn't have to be in the same compartment as the VCN&lt;br /&gt;or backend set. If you're not sure which compartment to use, put the load balancer in the same compartment as the VCN.&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You must specify a display name for the load balancer. It does not have to be unique, and you can change it.&lt;br /&gt;&lt;br /&gt;For information about Availability Domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;To get a list of Availability Domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity and Access Management Service API.&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including load balancers, get an Oracle-assigned,&lt;br /&gt;unique ID called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID&lt;br /&gt;in the response. You can also retrieve a resource's OCID by using a List API operation on that resource type,&lt;br /&gt;or by viewing the resource in the Console. Fore more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's state will temporarily be PROVISIONING. Before using the&lt;br /&gt;object, first make sure its state has changed to RUNNING.&lt;br /&gt;&lt;br /&gt;When you create a load balancer, the system assigns an IP address.&lt;br /&gt;To get the IP address, use the &#91;GetLoadBalancer&#93;(#/en/loadbalancer/20170115/LoadBalancer/GetLoadBalancer) operation.&lt;br /&gt;
+Creates a new load balancer in the specified compartment. For general information about load balancers,<br />see &#91;Overview of the Load Balancing Service&#93;(/Content/Balance/Concepts/balanceoverview.htm).<br /><br />For the purposes of access control, you must provide the OCID of the compartment where you want<br />the load balancer to reside. Notice that the load balancer doesn't have to be in the same compartment as the VCN<br />or backend set. If you're not sure which compartment to use, put the load balancer in the same compartment as the VCN.<br />For information about access control and compartments, see<br />&#91;Overview of the IAM Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />You must specify a display name for the load balancer. It does not have to be unique, and you can change it.<br /><br />For information about Availability Domains, see<br />&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br />To get a list of Availability Domains, use the `ListAvailabilityDomains` operation<br />in the Identity and Access Management Service API.<br /><br />All Oracle Cloud Infrastructure resources, including load balancers, get an Oracle-assigned,<br />unique ID called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID<br />in the response. You can also retrieve a resource's OCID by using a List API operation on that resource type,<br />or by viewing the resource in the Console. Fore more information, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />After you send your request, the new object's state will temporarily be PROVISIONING. Before using the<br />object, first make sure its state has changed to RUNNING.<br /><br />When you create a load balancer, the system assigns an IP address.<br />To get the IP address, use the &#91;GetLoadBalancer&#93;(#/en/loadbalancer/20170115/LoadBalancer/GetLoadBalancer) operation.<br />
 
 ```sql
 INSERT INTO oci.load_balancer.load_balancers (
@@ -813,20 +813,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a load balancer's configuration.
 
 ```sql
-UPDATE oci.load_balancer.load_balancers
+REPLACE oci.load_balancer.load_balancers
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -879,7 +879,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a load balancer into a different compartment within the same tenancy. For information about moving resources&lt;br /&gt;between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a load balancer into a different compartment within the same tenancy. For information about moving resources<br />between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.load_balancer.load_balancers.change_compartment 

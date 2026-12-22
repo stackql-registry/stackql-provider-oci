@@ -124,8 +124,8 @@ The following methods are available for this resource:
     <td>Gets the health check policy information for a given load balancer and backend set.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-protocol"><code>protocol</code></a>, <a href="#parameter-port"><code>port</code></a>, <a href="#parameter-returnCode"><code>returnCode</code></a>, <a href="#parameter-retries"><code>retries</code></a>, <a href="#parameter-timeoutInMillis"><code>timeoutInMillis</code></a>, <a href="#parameter-intervalInMillis"><code>intervalInMillis</code></a>, <a href="#parameter-responseBodyRegex"><code>responseBodyRegex</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates the health check policy for a given load balancer and backend set.</td>
@@ -208,20 +208,20 @@ AND opc-request-id = '{{ opc-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the health check policy for a given load balancer and backend set.
 
 ```sql
-UPDATE oci.load_balancer.health_checkers
+REPLACE oci.load_balancer.health_checkers
 SET 
 intervalInMillis = {{ intervalInMillis }},
 isForcePlainText = {{ isForcePlainText }},

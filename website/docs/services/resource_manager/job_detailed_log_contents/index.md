@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the Terraform detailed log content for the specified job in plain text.&lt;br /&gt;&#91;Learn about Terraform detailed log.&#93;(https:​//www.terraform.io/docs/internals/debugging.html)&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Detailed Log Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-detailed-log-content.htm).&lt;br /&gt;</td>
+    <td>Returns the Terraform detailed log content for the specified job in plain text.<br />&#91;Learn about Terraform detailed log.&#93;(https:​//www.terraform.io/docs/internals/debugging.html)<br />For more information, see<br />&#91;Getting Detailed Log Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-detailed-log-content.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -122,7 +122,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the Terraform detailed log content for the specified job in plain text.&lt;br /&gt;&#91;Learn about Terraform detailed log.&#93;(https:​//www.terraform.io/docs/internals/debugging.html)&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Detailed Log Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-detailed-log-content.htm).&lt;br /&gt;
+Returns the Terraform detailed log content for the specified job in plain text.<br />&#91;Learn about Terraform detailed log.&#93;(https:​//www.terraform.io/docs/internals/debugging.html)<br />For more information, see<br />&#91;Getting Detailed Log Content for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-detailed-log-content.htm).<br />
 
 ```sql
 SELECT

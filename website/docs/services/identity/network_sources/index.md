@@ -117,7 +117,7 @@ The network source was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A network source specifies a list of source IP addresses that are allowed to make authorization requests.&lt;br /&gt;Use the network source in policy statements to restrict access to only requests that come from the specified IPs.&lt;br /&gt;For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).&lt;br /&gt;
+A network source specifies a list of source IP addresses that are allowed to make authorization requests.<br />Use the network source in policy statements to restrict access to only requests that come from the specified IPs.<br />For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).<br />
 
 <table>
 <thead>
@@ -208,35 +208,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-networkSourceId"><code>networkSourceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified network source's information.&lt;br /&gt;</td>
+    <td>Gets the specified network source's information.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the network sources in your tenancy. You must specify your tenancy's OCID as the value for&lt;br /&gt;the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;</td>
+    <td>Lists the network sources in your tenancy. You must specify your tenancy's OCID as the value for<br />the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new network source in your tenancy.&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy&lt;br /&gt;is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)&lt;br /&gt;reside within the tenancy itself, unlike cloud resources such as compute instances, which typically&lt;br /&gt;reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the network source, which must be unique across all network sources in your&lt;br /&gt;tenancy, and cannot be changed.&lt;br /&gt;You can use this name or the OCID when writing policies that apply to the network source. For more information&lt;br /&gt;about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the network source (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdateNetworkSource&#93;(#/en/identity/20160918/NetworkSource/UpdateNetworkSource).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;After your network resource is created, you can use it in policy to restrict access to only requests made from an allowed&lt;br /&gt;IP address specified in your network source. For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).&lt;br /&gt;</td>
+    <td>Creates a new network source in your tenancy.<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy<br />is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)<br />reside within the tenancy itself, unlike cloud resources such as compute instances, which typically<br />reside within compartments inside the tenancy. For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the network source, which must be unique across all network sources in your<br />tenancy, and cannot be changed.<br />You can use this name or the OCID when writing policies that apply to the network source. For more information<br />about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).<br /><br />You must also specify a *description* for the network source (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdateNetworkSource&#93;(#/en/identity/20160918/NetworkSource/UpdateNetworkSource).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />After your network resource is created, you can use it in policy to restrict access to only requests made from an allowed<br />IP address specified in your network source. For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-networkSourceId"><code>networkSourceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified network source.&lt;br /&gt;</td>
+    <td>Updates the specified network source.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-networkSourceId"><code>networkSourceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified network source.&lt;br /&gt;</td>
+    <td>Deletes the specified network source.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -323,7 +323,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified network source's information.&lt;br /&gt;
+Gets the specified network source's information.<br />
 
 ```sql
 SELECT
@@ -347,7 +347,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the network sources in your tenancy. You must specify your tenancy's OCID as the value for&lt;br /&gt;the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;
+Lists the network sources in your tenancy. You must specify your tenancy's OCID as the value for<br />the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new network source in your tenancy.&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy&lt;br /&gt;is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)&lt;br /&gt;reside within the tenancy itself, unlike cloud resources such as compute instances, which typically&lt;br /&gt;reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the network source, which must be unique across all network sources in your&lt;br /&gt;tenancy, and cannot be changed.&lt;br /&gt;You can use this name or the OCID when writing policies that apply to the network source. For more information&lt;br /&gt;about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the network source (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdateNetworkSource&#93;(#/en/identity/20160918/NetworkSource/UpdateNetworkSource).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;After your network resource is created, you can use it in policy to restrict access to only requests made from an allowed&lt;br /&gt;IP address specified in your network source. For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).&lt;br /&gt;
+Creates a new network source in your tenancy.<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy<br />is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)<br />reside within the tenancy itself, unlike cloud resources such as compute instances, which typically<br />reside within compartments inside the tenancy. For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the network source, which must be unique across all network sources in your<br />tenancy, and cannot be changed.<br />You can use this name or the OCID when writing policies that apply to the network source. For more information<br />about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).<br /><br />You must also specify a *description* for the network source (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdateNetworkSource&#93;(#/en/identity/20160918/NetworkSource/UpdateNetworkSource).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />After your network resource is created, you can use it in policy to restrict access to only requests made from an allowed<br />IP address specified in your network source. For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).<br />
 
 ```sql
 INSERT INTO oci.identity.network_sources (
@@ -490,20 +490,20 @@ virtualSourceList
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified network source.&lt;br /&gt;
+Updates the specified network source.<br />
 
 ```sql
-UPDATE oci.identity.network_sources
+REPLACE oci.identity.network_sources
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',
@@ -543,7 +543,7 @@ virtualSourceList;
 >
 <TabItem value="delete">
 
-Deletes the specified network source.&lt;br /&gt;
+Deletes the specified network source.<br />
 
 ```sql
 DELETE FROM oci.identity.network_sources

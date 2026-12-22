@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-As the name suggests, an `DbCredentialSummary` object contains information about an `DbCredential`.&lt;br /&gt;The DB credential is used for DB authentication with&lt;br /&gt;the &#91;DB Service&#93;.&lt;br /&gt;
+As the name suggests, an `DbCredentialSummary` object contains information about an `DbCredential`.<br />The DB credential is used for DB authentication with<br />the &#91;DB Service&#93;.<br />
 
 <table>
 <thead>
@@ -106,21 +106,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the DB credentials for the specified user. The returned object contains the credential's OCID&lt;br /&gt;</td>
+    <td>Lists the DB credentials for the specified user. The returned object contains the credential's OCID<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-password"><code>password</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new DB credential for the specified user.&lt;br /&gt;</td>
+    <td>Creates a new DB credential for the specified user.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-dbCredentialId"><code>dbCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified DB credential for the specified user.&lt;br /&gt;</td>
+    <td>Deletes the specified DB credential for the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -211,7 +211,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the DB credentials for the specified user. The returned object contains the credential's OCID&lt;br /&gt;
+Lists the DB credentials for the specified user. The returned object contains the credential's OCID<br />
 
 ```sql
 SELECT
@@ -248,7 +248,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new DB credential for the specified user.&lt;br /&gt;
+Creates a new DB credential for the specified user.<br />
 
 ```sql
 INSERT INTO oci.identity.db_credentials (
@@ -320,7 +320,7 @@ userId
 >
 <TabItem value="delete">
 
-Deletes the specified DB credential for the specified user.&lt;br /&gt;
+Deletes the specified DB credential for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.db_credentials

@@ -168,8 +168,8 @@ The following methods are available for this resource:
     <td>List addon for a provisioned cluster.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-clusterId"><code>clusterId</code></a>, <a href="#parameter-addonName"><code>addonName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update addon details for a cluster.</td>
@@ -318,20 +318,20 @@ AND sortBy = '{{ sortBy }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update addon details for a cluster.
 
 ```sql
-UPDATE oci.container_engine.addons
+REPLACE oci.container_engine.addons
 SET 
 configurations = '{{ configurations }}',
 version = '{{ version }}'

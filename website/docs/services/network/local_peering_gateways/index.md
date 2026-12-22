@@ -137,7 +137,7 @@ The local peering gateway was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A local peering gateway (LPG) is an object on a VCN that lets that VCN peer&lt;br /&gt;with another VCN in the same region. *Peering* means that the two VCNs can&lt;br /&gt;communicate using private IP addresses, but without the traffic traversing the&lt;br /&gt;internet or routing through your on-premises network. For more information,&lt;br /&gt;see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A local peering gateway (LPG) is an object on a VCN that lets that VCN peer<br />with another VCN in the same region. *Peering* means that the two VCNs can<br />communicate using private IP addresses, but without the traffic traversing the<br />internet or routing through your on-premises network. For more information,<br />see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -260,42 +260,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
-    <td>Lists the local peering gateways (LPGs) for the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the LPGs from all VCNs in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the local peering gateways (LPGs) for the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the LPGs from all VCNs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new local peering gateway (LPG) for the specified VCN.&lt;br /&gt;</td>
+    <td>Creates a new local peering gateway (LPG) for the specified VCN.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-localPeeringGatewayId"><code>localPeeringGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified local peering gateway (LPG).&lt;br /&gt;</td>
+    <td>Updates the specified local peering gateway (LPG).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-localPeeringGatewayId"><code>localPeeringGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified local peering gateway (LPG).&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation; the local peering gateway's `lifecycleState` changes to TERMINATING temporarily&lt;br /&gt;until the local peering gateway is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified local peering gateway (LPG).<br /><br />This is an asynchronous operation; the local peering gateway's `lifecycleState` changes to TERMINATING temporarily<br />until the local peering gateway is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-localPeeringGatewayId"><code>localPeeringGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a local peering gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a local peering gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#connect_local_peering_gateways"><CopyableCode code="connect_local_peering_gateways" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-localPeeringGatewayId"><code>localPeeringGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-peerId"><code>peerId</code></a></td>
     <td></td>
-    <td>Connects this local peering gateway (LPG) to another one in the same region.&lt;br /&gt;&lt;br /&gt;This operation must be called by the VCN administrator who is designated as&lt;br /&gt;the *requestor* in the peering relationship. The *acceptor* must implement&lt;br /&gt;an Identity and Access Management (IAM) policy that gives the requestor permission&lt;br /&gt;to connect to LPGs in the acceptor's compartment. Without that permission, this&lt;br /&gt;operation will fail. For more information, see&lt;br /&gt;&#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;</td>
+    <td>Connects this local peering gateway (LPG) to another one in the same region.<br /><br />This operation must be called by the VCN administrator who is designated as<br />the *requestor* in the peering relationship. The *acceptor* must implement<br />an Identity and Access Management (IAM) policy that gives the requestor permission<br />to connect to LPGs in the acceptor's compartment. Without that permission, this<br />operation will fail. For more information, see<br />&#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -400,7 +400,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the local peering gateways (LPGs) for the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the LPGs from all VCNs in the specified compartment.&lt;br /&gt;
+Lists the local peering gateways (LPGs) for the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the LPGs from all VCNs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -443,7 +443,7 @@ AND vcnId = '{{ vcnId }}'
 >
 <TabItem value="create">
 
-Creates a new local peering gateway (LPG) for the specified VCN.&lt;br /&gt;
+Creates a new local peering gateway (LPG) for the specified VCN.<br />
 
 ```sql
 INSERT INTO oci.network.local_peering_gateways (
@@ -546,20 +546,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified local peering gateway (LPG).&lt;br /&gt;
+Updates the specified local peering gateway (LPG).<br />
 
 ```sql
-UPDATE oci.network.local_peering_gateways
+REPLACE oci.network.local_peering_gateways
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -602,7 +602,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified local peering gateway (LPG).&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation; the local peering gateway's `lifecycleState` changes to TERMINATING temporarily&lt;br /&gt;until the local peering gateway is completely removed.&lt;br /&gt;
+Deletes the specified local peering gateway (LPG).<br /><br />This is an asynchronous operation; the local peering gateway's `lifecycleState` changes to TERMINATING temporarily<br />until the local peering gateway is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.local_peering_gateways
@@ -626,7 +626,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a local peering gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a local peering gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.local_peering_gateways.change_compartment 
@@ -643,7 +643,7 @@ EXEC oci.network.local_peering_gateways.change_compartment
 </TabItem>
 <TabItem value="connect_local_peering_gateways">
 
-Connects this local peering gateway (LPG) to another one in the same region.&lt;br /&gt;&lt;br /&gt;This operation must be called by the VCN administrator who is designated as&lt;br /&gt;the *requestor* in the peering relationship. The *acceptor* must implement&lt;br /&gt;an Identity and Access Management (IAM) policy that gives the requestor permission&lt;br /&gt;to connect to LPGs in the acceptor's compartment. Without that permission, this&lt;br /&gt;operation will fail. For more information, see&lt;br /&gt;&#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;
+Connects this local peering gateway (LPG) to another one in the same region.<br /><br />This operation must be called by the VCN administrator who is designated as<br />the *requestor* in the peering relationship. The *acceptor* must implement<br />an Identity and Access Management (IAM) policy that gives the requestor permission<br />to connect to LPGs in the acceptor's compartment. Without that permission, this<br />operation will fail. For more information, see<br />&#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br />
 
 ```sql
 EXEC oci.network.local_peering_gateways.connect_local_peering_gateways 

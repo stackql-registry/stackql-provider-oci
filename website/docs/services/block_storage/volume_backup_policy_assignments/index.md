@@ -103,7 +103,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-assetId"><code>assetId</code></a></td>
     <td></td>
-    <td>Assigns a volume backup policy to the specified volume. Note that a given volume can&lt;br /&gt;only have one backup policy assigned to it. If this operation is used for a volume that already&lt;br /&gt;has a different backup policy assigned, the prior backup policy will be silently unassigned.&lt;br /&gt;</td>
+    <td>Assigns a volume backup policy to the specified volume. Note that a given volume can<br />only have one backup policy assigned to it. If this operation is used for a volume that already<br />has a different backup policy assigned, the prior backup policy will be silently unassigned.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -184,7 +184,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Assigns a volume backup policy to the specified volume. Note that a given volume can&lt;br /&gt;only have one backup policy assigned to it. If this operation is used for a volume that already&lt;br /&gt;has a different backup policy assigned, the prior backup policy will be silently unassigned.&lt;br /&gt;
+Assigns a volume backup policy to the specified volume. Note that a given volume can<br />only have one backup policy assigned to it. If this operation is used for a volume that already<br />has a different backup policy assigned, the prior backup policy will be silently unassigned.<br />
 
 ```sql
 INSERT INTO oci.block_storage.volume_backup_policy_assignments (

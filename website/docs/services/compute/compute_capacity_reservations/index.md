@@ -122,7 +122,7 @@ The compute capacity reservation's information was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Summary information for a compute capacity reservation.&lt;br /&gt;
+Summary information for a compute capacity reservation.<br />
 
 <table>
 <thead>
@@ -220,21 +220,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the compute capacity reservations that match the specified criteria and compartment.&lt;br /&gt;&lt;br /&gt;You can limit the list by specifying a compute capacity reservation display name&lt;br /&gt;(the list will include all the identically-named compute capacity reservations in the compartment).&lt;br /&gt;</td>
+    <td>Lists the compute capacity reservations that match the specified criteria and compartment.<br /><br />You can limit the list by specifying a compute capacity reservation display name<br />(the list will include all the identically-named compute capacity reservations in the compartment).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new compute capacity reservation in the specified compartment and availability domain.&lt;br /&gt;Compute capacity reservations let you reserve instances in a compartment.&lt;br /&gt;When you launch an instance using this reservation, you are assured that you have enough space for your instance,&lt;br /&gt;and you won't get out of capacity errors.&lt;br /&gt;For more information, see &#91;Reserved Capacity&#93;(/iaas/Content/Compute/Tasks/reserve-capacity.htm).&lt;br /&gt;</td>
+    <td>Creates a new compute capacity reservation in the specified compartment and availability domain.<br />Compute capacity reservations let you reserve instances in a compartment.<br />When you launch an instance using this reservation, you are assured that you have enough space for your instance,<br />and you won't get out of capacity errors.<br />For more information, see &#91;Reserved Capacity&#93;(/iaas/Content/Compute/Tasks/reserve-capacity.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-capacityReservationId"><code>capacityReservationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified capacity reservation and its associated capacity configurations.&lt;br /&gt;Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the specified capacity reservation and its associated capacity configurations.<br />Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -248,7 +248,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-capacityReservationId"><code>capacityReservationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute capacity reservation into a different compartment. For information about&lt;br /&gt;moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute capacity reservation into a different compartment. For information about<br />moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -371,7 +371,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the compute capacity reservations that match the specified criteria and compartment.&lt;br /&gt;&lt;br /&gt;You can limit the list by specifying a compute capacity reservation display name&lt;br /&gt;(the list will include all the identically-named compute capacity reservations in the compartment).&lt;br /&gt;
+Lists the compute capacity reservations that match the specified criteria and compartment.<br /><br />You can limit the list by specifying a compute capacity reservation display name<br />(the list will include all the identically-named compute capacity reservations in the compartment).<br />
 
 ```sql
 SELECT
@@ -414,7 +414,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new compute capacity reservation in the specified compartment and availability domain.&lt;br /&gt;Compute capacity reservations let you reserve instances in a compartment.&lt;br /&gt;When you launch an instance using this reservation, you are assured that you have enough space for your instance,&lt;br /&gt;and you won't get out of capacity errors.&lt;br /&gt;For more information, see &#91;Reserved Capacity&#93;(/iaas/Content/Compute/Tasks/reserve-capacity.htm).&lt;br /&gt;
+Creates a new compute capacity reservation in the specified compartment and availability domain.<br />Compute capacity reservations let you reserve instances in a compartment.<br />When you launch an instance using this reservation, you are assured that you have enough space for your instance,<br />and you won't get out of capacity errors.<br />For more information, see &#91;Reserved Capacity&#93;(/iaas/Content/Compute/Tasks/reserve-capacity.htm).<br />
 
 ```sql
 INSERT INTO oci.compute.compute_capacity_reservations (
@@ -528,20 +528,20 @@ usedInstanceCount
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified capacity reservation and its associated capacity configurations.&lt;br /&gt;Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Updates the specified capacity reservation and its associated capacity configurations.<br />Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.<br />Avoid entering confidential information.<br />
 
 ```sql
-UPDATE oci.compute.compute_capacity_reservations
+REPLACE oci.compute.compute_capacity_reservations
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -592,7 +592,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a compute capacity reservation into a different compartment. For information about&lt;br /&gt;moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute capacity reservation into a different compartment. For information about<br />moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_capacity_reservations.change_compartment 

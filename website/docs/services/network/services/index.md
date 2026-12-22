@@ -77,7 +77,7 @@ The `Service` is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-An object that represents one or multiple Oracle services that you can enable for a&lt;br /&gt;&#91;ServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/). In the User Guide topic&lt;br /&gt;&#91;Access to Oracle Services: Service Gateway&#93;(/iaas/Content/Network/Tasks/servicegateway.htm), the&lt;br /&gt;term *service CIDR label* is used to refer to the string that represents the regional public&lt;br /&gt;IP address ranges of the Oracle service or services covered by a given `Service` object. That&lt;br /&gt;unique string is the value of the `Service` object's `cidrBlock` attribute.&lt;br /&gt;
+An object that represents one or multiple Oracle services that you can enable for a<br />&#91;ServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/). In the User Guide topic<br />&#91;Access to Oracle Services: Service Gateway&#93;(/iaas/Content/Network/Tasks/servicegateway.htm), the<br />term *service CIDR label* is used to refer to the string that represents the regional public<br />IP address ranges of the Oracle service or services covered by a given `Service` object. That<br />unique string is the value of the `Service` object's `cidrBlock` attribute.<br />
 
 <table>
 <thead>
@@ -133,14 +133,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-serviceId"><code>serviceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified &#91;Service&#93;(#/en/iaas/latest/Service/) object.&lt;br /&gt;</td>
+    <td>Gets the specified &#91;Service&#93;(#/en/iaas/latest/Service/) object.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the available &#91;Service&#93;(#/en/iaas/latest/Service/) objects that you can enable for a&lt;br /&gt;service gateway in this region.&lt;br /&gt;</td>
+    <td>Lists the available &#91;Service&#93;(#/en/iaas/latest/Service/) objects that you can enable for a<br />service gateway in this region.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified &#91;Service&#93;(#/en/iaas/latest/Service/) object.&lt;br /&gt;
+Gets the specified &#91;Service&#93;(#/en/iaas/latest/Service/) object.<br />
 
 ```sql
 SELECT
@@ -208,7 +208,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the available &#91;Service&#93;(#/en/iaas/latest/Service/) objects that you can enable for a&lt;br /&gt;service gateway in this region.&lt;br /&gt;
+Lists the available &#91;Service&#93;(#/en/iaas/latest/Service/) objects that you can enable for a<br />service gateway in this region.<br />
 
 ```sql
 SELECT

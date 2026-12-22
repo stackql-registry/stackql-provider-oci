@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Information about a VNIC that belongs to a network security group.&lt;br /&gt;
+Information about a VNIC that belongs to a network security group.<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the VNICs in the specified network security group.&lt;br /&gt;</td>
+    <td>Lists the VNICs in the specified network security group.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -152,7 +152,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the VNICs in the specified network security group.&lt;br /&gt;
+Lists the VNICs in the specified network security group.<br />
 
 ```sql
 SELECT

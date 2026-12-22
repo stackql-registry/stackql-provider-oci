@@ -117,7 +117,7 @@ The NAT gateway was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A NAT (Network Address Translation) gateway, which represents a router that lets instances&lt;br /&gt;without public IPs contact the public internet without exposing the instance to inbound&lt;br /&gt;internet traffic. For more information, see&lt;br /&gt;&#91;NAT Gateway&#93;(/iaas/Content/Network/Tasks/NATgateway.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an&lt;br /&gt;IAM policy. If you are not authorized, talk to an&lt;br /&gt;administrator. If you are an administrator who needs to write&lt;br /&gt;policies to give users access, see &#91;Getting Started with&lt;br /&gt;Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A NAT (Network Address Translation) gateway, which represents a router that lets instances<br />without public IPs contact the public internet without exposing the instance to inbound<br />internet traffic. For more information, see<br />&#91;NAT Gateway&#93;(/iaas/Content/Network/Tasks/NATgateway.htm).<br /><br />To use any of the API operations, you must be authorized in an<br />IAM policy. If you are not authorized, talk to an<br />administrator. If you are an administrator who needs to write<br />policies to give users access, see &#91;Getting Started with<br />Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -220,35 +220,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the NAT gateways in the specified compartment. You may optionally specify a VCN OCID&lt;br /&gt;to filter the results by VCN.&lt;br /&gt;</td>
+    <td>Lists the NAT gateways in the specified compartment. You may optionally specify a VCN OCID<br />to filter the results by VCN.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new NAT gateway for the specified VCN. You must also set up a route rule with the&lt;br /&gt;NAT gateway as the rule's target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).&lt;br /&gt;</td>
+    <td>Creates a new NAT gateway for the specified VCN. You must also set up a route rule with the<br />NAT gateway as the rule's target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-natGatewayId"><code>natGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified NAT gateway.&lt;br /&gt;</td>
+    <td>Updates the specified NAT gateway.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-natGatewayId"><code>natGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified NAT gateway. The NAT gateway does not have to be disabled, but there&lt;br /&gt;must not be a route rule that lists the NAT gateway as a target.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The NAT gateway's `lifecycleState` will change to&lt;br /&gt;TERMINATING temporarily until the NAT gateway is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified NAT gateway. The NAT gateway does not have to be disabled, but there<br />must not be a route rule that lists the NAT gateway as a target.<br /><br />This is an asynchronous operation. The NAT gateway's `lifecycleState` will change to<br />TERMINATING temporarily until the NAT gateway is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-natGatewayId"><code>natGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a NAT gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a NAT gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -369,7 +369,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the NAT gateways in the specified compartment. You may optionally specify a VCN OCID&lt;br /&gt;to filter the results by VCN.&lt;br /&gt;
+Lists the NAT gateways in the specified compartment. You may optionally specify a VCN OCID<br />to filter the results by VCN.<br />
 
 ```sql
 SELECT
@@ -412,7 +412,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new NAT gateway for the specified VCN. You must also set up a route rule with the&lt;br /&gt;NAT gateway as the rule's target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).&lt;br /&gt;
+Creates a new NAT gateway for the specified VCN. You must also set up a route rule with the<br />NAT gateway as the rule's target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).<br />
 
 ```sql
 INSERT INTO oci.network.nat_gateways (
@@ -515,20 +515,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified NAT gateway.&lt;br /&gt;
+Updates the specified NAT gateway.<br />
 
 ```sql
-UPDATE oci.network.nat_gateways
+REPLACE oci.network.nat_gateways
 SET 
 blockTraffic = {{ blockTraffic }},
 definedTags = '{{ definedTags }}',
@@ -567,7 +567,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified NAT gateway. The NAT gateway does not have to be disabled, but there&lt;br /&gt;must not be a route rule that lists the NAT gateway as a target.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The NAT gateway's `lifecycleState` will change to&lt;br /&gt;TERMINATING temporarily until the NAT gateway is completely removed.&lt;br /&gt;
+Deletes the specified NAT gateway. The NAT gateway does not have to be disabled, but there<br />must not be a route rule that lists the NAT gateway as a target.<br /><br />This is an asynchronous operation. The NAT gateway's `lifecycleState` will change to<br />TERMINATING temporarily until the NAT gateway is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.nat_gateways
@@ -590,7 +590,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a NAT gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a NAT gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.nat_gateways.change_compartment 

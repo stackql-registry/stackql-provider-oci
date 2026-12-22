@@ -162,7 +162,7 @@ The external non-container database.
 </TabItem>
 <TabItem value="list">
 
-An Oracle Cloud Infrastructure external non-container database resource. This resource is used to manage a non-container&lt;br /&gt;database located outside of Oracle Cloud.&lt;br /&gt;
+An Oracle Cloud Infrastructure external non-container database resource. This resource is used to manage a non-container<br />database located outside of Oracle Cloud.<br />
 
 <table>
 <thead>
@@ -310,18 +310,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Gets a list of the ExternalNonContainerDatabases in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the ExternalNonContainerDatabases in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new ExternalNonContainerDatabase resource&lt;br /&gt;</td>
+    <td>Creates a new ExternalNonContainerDatabase resource<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-externalNonContainerDatabaseId"><code>externalNonContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the properties of an external non-container database, such as the display name.</td>
@@ -331,14 +331,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-externalNonContainerDatabaseId"><code>externalNonContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the Oracle Cloud Infrastructure resource representing an external non-container database.&lt;br /&gt;</td>
+    <td>Deletes the Oracle Cloud Infrastructure resource representing an external non-container database.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalNonContainerDatabaseId"><code>externalNonContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the external non-container database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving external non-container databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;</td>
+    <td>Move the external non-container database and its dependent resources to the specified compartment.<br />For more information about moving external non-container databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -464,7 +464,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the ExternalNonContainerDatabases in the specified compartment.&lt;br /&gt;
+Gets a list of the ExternalNonContainerDatabases in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -516,7 +516,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="create">
 
-Creates a new ExternalNonContainerDatabase resource&lt;br /&gt;
+Creates a new ExternalNonContainerDatabase resource<br />
 
 ```sql
 INSERT INTO oci.database.external_non_container_databases (
@@ -602,20 +602,20 @@ timeZone
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of an external non-container database, such as the display name.
 
 ```sql
-UPDATE oci.database.external_non_container_databases
+REPLACE oci.database.external_non_container_databases
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -663,7 +663,7 @@ timeZone;
 >
 <TabItem value="delete">
 
-Deletes the Oracle Cloud Infrastructure resource representing an external non-container database.&lt;br /&gt;
+Deletes the Oracle Cloud Infrastructure resource representing an external non-container database.<br />
 
 ```sql
 DELETE FROM oci.database.external_non_container_databases
@@ -687,7 +687,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Move the external non-container database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving external non-container databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;
+Move the external non-container database and its dependent resources to the specified compartment.<br />For more information about moving external non-container databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br />
 
 ```sql
 EXEC oci.database.external_non_container_databases.change_compartment 

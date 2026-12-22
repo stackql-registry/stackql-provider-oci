@@ -121,21 +121,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Starts the provisioning of a new connect harness.&lt;br /&gt;To track the progress of the provisioning, you can periodically call &#91;GetConnectHarness&#93;.&lt;br /&gt;In the response, the `lifecycleState` parameter of the &#91;ConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/) object tells you its current state.&lt;br /&gt;</td>
+    <td>Starts the provisioning of a new connect harness.<br />To track the progress of the provisioning, you can periodically call &#91;GetConnectHarness&#93;.<br />In the response, the `lifecycleState` parameter of the &#91;ConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/) object tells you its current state.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-connectHarnessId"><code>connectHarnessId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the tags applied to the connect harness.&lt;br /&gt;</td>
+    <td>Updates the tags applied to the connect harness.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-connectHarnessId"><code>connectHarnessId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a connect harness and its content. Connect harness contents are deleted immediately. The service retains records of the connect harness itself for 90 days after deletion.&lt;br /&gt;The `lifecycleState` parameter of the `ConnectHarness` object changes to `DELETING` and the connect harness becomes inaccessible for read or write operations.&lt;br /&gt;To verify that a connect harness has been deleted, make a &#91;GetConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/GetConnectHarness) request. If the call returns the connect harness's&lt;br /&gt;lifecycle state as `DELETED`, then the connect harness has been deleted. If the call returns a "404 Not Found" error, that means all records of the&lt;br /&gt;connect harness have been deleted.&lt;br /&gt;</td>
+    <td>Deletes a connect harness and its content. Connect harness contents are deleted immediately. The service retains records of the connect harness itself for 90 days after deletion.<br />The `lifecycleState` parameter of the `ConnectHarness` object changes to `DELETING` and the connect harness becomes inaccessible for read or write operations.<br />To verify that a connect harness has been deleted, make a &#91;GetConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/GetConnectHarness) request. If the call returns the connect harness's<br />lifecycle state as `DELETED`, then the connect harness has been deleted. If the call returns a "404 Not Found" error, that means all records of the<br />connect harness have been deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
@@ -231,7 +231,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Starts the provisioning of a new connect harness.&lt;br /&gt;To track the progress of the provisioning, you can periodically call &#91;GetConnectHarness&#93;.&lt;br /&gt;In the response, the `lifecycleState` parameter of the &#91;ConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/) object tells you its current state.&lt;br /&gt;
+Starts the provisioning of a new connect harness.<br />To track the progress of the provisioning, you can periodically call &#91;GetConnectHarness&#93;.<br />In the response, the `lifecycleState` parameter of the &#91;ConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/) object tells you its current state.<br />
 
 ```sql
 INSERT INTO oci.streaming.connect_harness (
@@ -305,20 +305,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the tags applied to the connect harness.&lt;br /&gt;
+Updates the tags applied to the connect harness.<br />
 
 ```sql
-UPDATE oci.streaming.connect_harness
+REPLACE oci.streaming.connect_harness
 SET 
 definedTags = '{{ definedTags }}',
 freeformTags = '{{ freeformTags }}'
@@ -351,7 +351,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes a connect harness and its content. Connect harness contents are deleted immediately. The service retains records of the connect harness itself for 90 days after deletion.&lt;br /&gt;The `lifecycleState` parameter of the `ConnectHarness` object changes to `DELETING` and the connect harness becomes inaccessible for read or write operations.&lt;br /&gt;To verify that a connect harness has been deleted, make a &#91;GetConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/GetConnectHarness) request. If the call returns the connect harness's&lt;br /&gt;lifecycle state as `DELETED`, then the connect harness has been deleted. If the call returns a "404 Not Found" error, that means all records of the&lt;br /&gt;connect harness have been deleted.&lt;br /&gt;
+Deletes a connect harness and its content. Connect harness contents are deleted immediately. The service retains records of the connect harness itself for 90 days after deletion.<br />The `lifecycleState` parameter of the `ConnectHarness` object changes to `DELETING` and the connect harness becomes inaccessible for read or write operations.<br />To verify that a connect harness has been deleted, make a &#91;GetConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/GetConnectHarness) request. If the call returns the connect harness's<br />lifecycle state as `DELETED`, then the connect harness has been deleted. If the call returns a "404 Not Found" error, that means all records of the<br />connect harness have been deleted.<br />
 
 ```sql
 DELETE FROM oci.streaming.connect_harness

@@ -137,7 +137,7 @@ The Autonomous Data Guard-enabled database associated with the specified Autonom
 </TabItem>
 <TabItem value="list">
 
-The properties that define dataguard association between two different Autonomous AI Databases.&lt;br /&gt;Note that Autonomous AI Databases inherit DataGuard association from parent Autonomous Container Database.&lt;br /&gt;No actions can be taken on AutonomousDatabaseDataguardAssociation, usage is strictly informational.&lt;br /&gt;
+The properties that define dataguard association between two different Autonomous AI Databases.<br />Note that Autonomous AI Databases inherit DataGuard association from parent Autonomous Container Database.<br />No actions can be taken on AutonomousDatabaseDataguardAssociation, usage is strictly informational.<br />
 
 <table>
 <thead>
@@ -253,14 +253,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-autonomousDatabaseDataguardAssociationId"><code>autonomousDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to gets an Autonomous Data Guard-enabled database associated with the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to gets an Autonomous Data Guard-enabled database associated with the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get a list of the Autonomous Data Guard-enabled databases associated with the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get a list of the Autonomous Data Guard-enabled databases associated with the specified Autonomous AI Database.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -322,7 +322,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to gets an Autonomous Data Guard-enabled database associated with the specified Autonomous AI Database.&lt;br /&gt;
+*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to gets an Autonomous Data Guard-enabled database associated with the specified Autonomous AI Database.<br />
 
 ```sql
 SELECT
@@ -352,7 +352,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get a list of the Autonomous Data Guard-enabled databases associated with the specified Autonomous AI Database.&lt;br /&gt;
+*Deprecated.* Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get a list of the Autonomous Data Guard-enabled databases associated with the specified Autonomous AI Database.<br />
 
 ```sql
 SELECT

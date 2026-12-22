@@ -85,7 +85,7 @@ A Response containing a single resolver object.
 <tr>
     <td><CopyableCode code="displayName" /></td>
     <td><code>string</code></td>
-    <td>The display name of the resolver.  (x-default-description: This field will be set to a value in the format "dnsresolver&lt;currentTimestampUTC&gt;" where currentTimestampUTC&lt;br /&gt;is in ISO 8601 basic format "yyyyMMddHHmmss".&lt;br /&gt;)</td>
+    <td>The display name of the resolver.  (x-default-description: This field will be set to a value in the format "dnsresolver&lt;currentTimestampUTC&gt;" where currentTimestampUTC<br />is in ISO 8601 basic format "yyyyMMddHHmmss".<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="endpoints" /></td>
@@ -132,7 +132,7 @@ A Response containing a single resolver object.
 </TabItem>
 <TabItem value="list">
 
-An OCI DNS resolver. If the resolver has an attached VCN, the VCN will attempt to answer queries based on the&lt;br /&gt;attached views in priority order. If the query does not match any of the attached views, the query will be&lt;br /&gt;evaluated against the default view. If the default view does not match, the rules will be evaluated in&lt;br /&gt;priority order. If no rules match the query, answers come from Internet DNS. A resolver may have a maximum of 10&lt;br /&gt;resolver endpoints.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An OCI DNS resolver. If the resolver has an attached VCN, the VCN will attempt to answer queries based on the<br />attached views in priority order. If the query does not match any of the attached views, the query will be<br />evaluated against the default view. If the default view does not match, the rules will be evaluated in<br />priority order. If no rules match the query, answers come from Internet DNS. A resolver may have a maximum of 10<br />resolver endpoints.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -171,7 +171,7 @@ An OCI DNS resolver. If the resolver has an attached VCN, the VCN will attempt t
 <tr>
     <td><CopyableCode code="displayName" /></td>
     <td><code>string</code></td>
-    <td>The display name of the resolver.  (x-default-description: This field will be set to a value in the format "dnsresolver&lt;currentTimestampUTC&gt;" where currentTimestampUTC&lt;br /&gt;is in ISO 8601 basic format "yyyyMMddHHmmss".&lt;br /&gt;)</td>
+    <td>The display name of the resolver.  (x-default-description: This field will be set to a value in the format "dnsresolver&lt;currentTimestampUTC&gt;" where currentTimestampUTC<br />is in ISO 8601 basic format "yyyyMMddHHmmss".<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="freeformTags" /></td>
@@ -228,28 +228,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about a specific resolver.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a resolver in the DELETED lifecycleState will result in a `404`&lt;br /&gt;response to be consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets information about a specific resolver.<br /><br />Note that attempting to get a resolver in the DELETED lifecycleState will result in a `404`<br />response to be consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets a list of all resolvers within a compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by display name, id, or lifecycle state. It can be sorted&lt;br /&gt;on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include resolvers in the DELETED&lt;br /&gt;lifecycleState to be consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets a list of all resolvers within a compartment.<br /><br />The collection can be filtered by display name, id, or lifecycle state. It can be sorted<br />on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include resolvers in the DELETED<br />lifecycleState to be consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the specified resolver with your new information.&lt;br /&gt;</td>
+    <td>Updates the specified resolver with your new information.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Moves a resolver into a different compartment along with its protected default view and any endpoints.&lt;br /&gt;&lt;br /&gt;Zones in the default view are not moved. VCN-dedicated resolvers are initially created in the same compartment&lt;br /&gt;as their corresponding VCN, but can then be moved to a different compartment.&lt;br /&gt;</td>
+    <td>Moves a resolver into a different compartment along with its protected default view and any endpoints.<br /><br />Zones in the default view are not moved. VCN-dedicated resolvers are initially created in the same compartment<br />as their corresponding VCN, but can then be moved to a different compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -366,7 +366,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a specific resolver.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a resolver in the DELETED lifecycleState will result in a `404`&lt;br /&gt;response to be consistent with other operations of the API.&lt;br /&gt;
+Gets information about a specific resolver.<br /><br />Note that attempting to get a resolver in the DELETED lifecycleState will result in a `404`<br />response to be consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -397,7 +397,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all resolvers within a compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by display name, id, or lifecycle state. It can be sorted&lt;br /&gt;on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include resolvers in the DELETED&lt;br /&gt;lifecycleState to be consistent with other operations of the API.&lt;br /&gt;
+Gets a list of all resolvers within a compartment.<br /><br />The collection can be filtered by display name, id, or lifecycle state. It can be sorted<br />on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include resolvers in the DELETED<br />lifecycleState to be consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -431,20 +431,20 @@ AND scope = '{{ scope }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified resolver with your new information.&lt;br /&gt;
+Updates the specified resolver with your new information.<br />
 
 ```sql
-UPDATE oci.dns.resolvers
+REPLACE oci.dns.resolvers
 SET 
 attachedViews = '{{ attachedViews }}',
 definedTags = '{{ definedTags }}',
@@ -489,7 +489,7 @@ timeUpdated;
 >
 <TabItem value="change_compartment">
 
-Moves a resolver into a different compartment along with its protected default view and any endpoints.&lt;br /&gt;&lt;br /&gt;Zones in the default view are not moved. VCN-dedicated resolvers are initially created in the same compartment&lt;br /&gt;as their corresponding VCN, but can then be moved to a different compartment.&lt;br /&gt;
+Moves a resolver into a different compartment along with its protected default view and any endpoints.<br /><br />Zones in the default view are not moved. VCN-dedicated resolvers are initially created in the same compartment<br />as their corresponding VCN, but can then be moved to a different compartment.<br />
 
 ```sql
 EXEC oci.dns.resolvers.change_compartment 

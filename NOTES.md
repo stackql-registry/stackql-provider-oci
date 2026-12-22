@@ -92,9 +92,11 @@ Related facts recorded in the catalog, to carry into generate:
 
 The split specs preserve pathing exactly as cleaned, so no path rewriting exists anywhere in the pipeline.
 
-## 6. PUT update semantics (UPDATE labelling)
+## 6. PUT update semantics (REPLACE labelling)
 
 **Answered for the pilots; per-service confirmation continues as services onboard.** OCI PUT operations take `Update<Resource>Details` request bodies whose fields are all optional; omitted fields keep their current values (partial-update semantics, e.g. UpdateVcnDetails: displayName/dnsLabel/tags only). The `UPDATE` SQL verb labelling is therefore correct - these are not replace operations. One convention deviation found: object storage updates via POST (`UpdateBucket` is `POST /n/{ns}/b/{bucket}/`) - the classifier is operationId-led so it maps as `update` regardless of HTTP verb.
+
+**Superseded 2026-12-22 (fleet mapping rule).** Across all providers, a PUT that modifies a resource's properties maps to `REPLACE` (method `replace`) and a PATCH to `UPDATE`; `EXEC` is reserved for lifecycle and action operations. The 182 `Update<Noun>` PUTs moved from `update` [UPDATE] to `replace` [REPLACE] (`classify.mjs`). This is breaking for `UPDATE oci.<service>.<resource>` statements on those resources; the equivalent is `REPLACE oci.network.vcns SET display_name = '...' WHERE vcn_id = '...'`. The wire behaviour above is unchanged: REPLACE sends only the SET columns, so the partial details body is the same (integration scenario 8 asserts it). POST updates (`UpdateBucket`) stay UPDATE, and the 3 PUT and 3 PATCH methods on EXEC are actions and stay EXEC.
 
 ## 7. Response shapes and bare-array wrapping
 

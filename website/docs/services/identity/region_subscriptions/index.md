@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An object that represents your tenancy's access to a particular region (i.e., a subscription), the status of that&lt;br /&gt;access, and whether that region is the home region. For more information, see &#91;Managing Regions&#93;(/Content/Identity/regions/managingregions.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;
+An object that represents your tenancy's access to a particular region (i.e., a subscription), the status of that<br />access, and whether that region is the home region. For more information, see &#91;Managing Regions&#93;(/Content/Identity/regions/managingregions.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br />
 
 <table>
 <thead>
@@ -103,7 +103,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-tenancyId"><code>tenancyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-regionKey"><code>regionKey</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a subscription to a region for a tenancy.&lt;br /&gt;</td>
+    <td>Creates a subscription to a region for a tenancy.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -177,7 +177,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a subscription to a region for a tenancy.&lt;br /&gt;
+Creates a subscription to a region for a tenancy.<br />
 
 ```sql
 INSERT INTO oci.identity.region_subscriptions (

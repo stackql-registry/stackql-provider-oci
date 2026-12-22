@@ -187,7 +187,7 @@ The database node information is retrieved.
 </TabItem>
 <TabItem value="list">
 
-A server where Oracle Database software is running.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A server where Oracle Database software is running.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -360,14 +360,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-dbServerId"><code>dbServerId</code></a></td>
-    <td>Lists the database nodes in the specified DB system and compartment. In addition to the other required parameters, either '--db-system-id' or '--vm-cluster-id' also must be provided, depending on the service being accessed.&lt;br /&gt;</td>
+    <td>Lists the database nodes in the specified DB system and compartment. In addition to the other required parameters, either '--db-system-id' or '--vm-cluster-id' also must be provided, depending on the service being accessed.<br /></td>
 </tr>
 <tr>
     <td><a href="#db_node_action"><CopyableCode code="db_node_action" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-action"><code>action</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs one of the following power actions on the specified DB node:&lt;br /&gt;- start - power on&lt;br /&gt;- stop - power off gracefully&lt;br /&gt;- forcestop - power off forcefully&lt;br /&gt;- forcereset - ACPI shutdown and power on forcefully&lt;br /&gt;- softreset - ACPI shutdown and power on&lt;br /&gt;- reset - power off and power on&lt;br /&gt;&lt;br /&gt;**Note:** Stopping a node affects billing differently, depending on the type of DB system:&lt;br /&gt;*Bare metal and Exadata systems* - The _stop_ state has no effect on the resources you consume.&lt;br /&gt;Billing continues for DB nodes that you stop, and related resources continue&lt;br /&gt;to apply against any relevant quotas. You must terminate the DB system&lt;br /&gt;(&#91;TerminateDbSystem&#93;(#/en/database/latest/DbSystem/TerminateDbSystem))&lt;br /&gt;to remove its resources from billing and quotas.&lt;br /&gt;*Virtual machine DB systems* - Stopping a node stops billing for all OCPUs associated with that node, and billing resumes when you restart the node.&lt;br /&gt;</td>
+    <td>Performs one of the following power actions on the specified DB node:<br />- start - power on<br />- stop - power off gracefully<br />- forcestop - power off forcefully<br />- forcereset - ACPI shutdown and power on forcefully<br />- softreset - ACPI shutdown and power on<br />- reset - power off and power on<br /><br />**Note:** Stopping a node affects billing differently, depending on the type of DB system:<br />*Bare metal and Exadata systems* - The _stop_ state has no effect on the resources you consume.<br />Billing continues for DB nodes that you stop, and related resources continue<br />to apply against any relevant quotas. You must terminate the DB system<br />(&#91;TerminateDbSystem&#93;(#/en/database/latest/DbSystem/TerminateDbSystem))<br />to remove its resources from billing and quotas.<br />*Virtual machine DB systems* - Stopping a node stops billing for all OCPUs associated with that node, and billing resumes when you restart the node.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -507,7 +507,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the database nodes in the specified DB system and compartment. In addition to the other required parameters, either '--db-system-id' or '--vm-cluster-id' also must be provided, depending on the service being accessed.&lt;br /&gt;
+Lists the database nodes in the specified DB system and compartment. In addition to the other required parameters, either '--db-system-id' or '--vm-cluster-id' also must be provided, depending on the service being accessed.<br />
 
 ```sql
 SELECT
@@ -564,7 +564,7 @@ AND dbServerId = '{{ dbServerId }}'
 >
 <TabItem value="db_node_action">
 
-Performs one of the following power actions on the specified DB node:&lt;br /&gt;- start - power on&lt;br /&gt;- stop - power off gracefully&lt;br /&gt;- forcestop - power off forcefully&lt;br /&gt;- forcereset - ACPI shutdown and power on forcefully&lt;br /&gt;- softreset - ACPI shutdown and power on&lt;br /&gt;- reset - power off and power on&lt;br /&gt;&lt;br /&gt;**Note:** Stopping a node affects billing differently, depending on the type of DB system:&lt;br /&gt;*Bare metal and Exadata systems* - The _stop_ state has no effect on the resources you consume.&lt;br /&gt;Billing continues for DB nodes that you stop, and related resources continue&lt;br /&gt;to apply against any relevant quotas. You must terminate the DB system&lt;br /&gt;(&#91;TerminateDbSystem&#93;(#/en/database/latest/DbSystem/TerminateDbSystem))&lt;br /&gt;to remove its resources from billing and quotas.&lt;br /&gt;*Virtual machine DB systems* - Stopping a node stops billing for all OCPUs associated with that node, and billing resumes when you restart the node.&lt;br /&gt;
+Performs one of the following power actions on the specified DB node:<br />- start - power on<br />- stop - power off gracefully<br />- forcestop - power off forcefully<br />- forcereset - ACPI shutdown and power on forcefully<br />- softreset - ACPI shutdown and power on<br />- reset - power off and power on<br /><br />**Note:** Stopping a node affects billing differently, depending on the type of DB system:<br />*Bare metal and Exadata systems* - The _stop_ state has no effect on the resources you consume.<br />Billing continues for DB nodes that you stop, and related resources continue<br />to apply against any relevant quotas. You must terminate the DB system<br />(&#91;TerminateDbSystem&#93;(#/en/database/latest/DbSystem/TerminateDbSystem))<br />to remove its resources from billing and quotas.<br />*Virtual machine DB systems* - Stopping a node stops billing for all OCPUs associated with that node, and billing resumes when you restart the node.<br />
 
 ```sql
 EXEC oci.database.db_nodes.db_node_action 

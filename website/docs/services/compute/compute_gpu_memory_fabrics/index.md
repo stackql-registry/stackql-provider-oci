@@ -318,7 +318,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeGpuMemoryFabricId"><code>computeGpuMemoryFabricId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified compute GPU memory fabric&lt;br /&gt;</td>
+    <td>Gets information about the specified compute GPU memory fabric<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
@@ -328,18 +328,18 @@ The following methods are available for this resource:
     <td>Lists the compute GPU memory fabrics that match the specified criteria and compartmentId.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeGpuMemoryFabricId"><code>computeGpuMemoryFabricId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Customer can update displayName, tags and  desired firmware bundle, recycle level for &lt;br /&gt;compute GPU memory fabric record&lt;br /&gt;</td>
+    <td>Customer can update displayName, tags and  desired firmware bundle, recycle level for <br />compute GPU memory fabric record<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeGpuMemoryFabricId"><code>computeGpuMemoryFabricId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute GPU memory fabric into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute GPU memory fabric into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -456,7 +456,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified compute GPU memory fabric&lt;br /&gt;
+Gets information about the specified compute GPU memory fabric<br />
 
 ```sql
 SELECT
@@ -539,20 +539,20 @@ AND sortOrder = '{{ sortOrder }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Customer can update displayName, tags and  desired firmware bundle, recycle level for &lt;br /&gt;compute GPU memory fabric record&lt;br /&gt;
+Customer can update displayName, tags and  desired firmware bundle, recycle level for <br />compute GPU memory fabric record<br />
 
 ```sql
-UPDATE oci.compute.compute_gpu_memory_fabrics
+REPLACE oci.compute.compute_gpu_memory_fabrics
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -604,7 +604,7 @@ totalHostCount;
 >
 <TabItem value="change_compartment">
 
-Moves a compute GPU memory fabric into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute GPU memory fabric into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_gpu_memory_fabrics.change_compartment 

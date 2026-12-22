@@ -102,7 +102,7 @@ The set of DHCP options was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A set of DHCP options. Used by the VCN to automatically provide configuration&lt;br /&gt;information to the instances when they boot up. There are two options you can set:&lt;br /&gt;&lt;br /&gt;- &#91;DhcpDnsOption&#93;(#/en/iaas/latest/DhcpDnsOption/): Lets you specify how DNS (hostname resolution) is&lt;br /&gt;handled in the subnets in your VCN.&lt;br /&gt;&lt;br /&gt;- &#91;DhcpSearchDomainOption&#93;(#/en/iaas/latest/DhcpSearchDomainOption/): Lets you specify&lt;br /&gt;a search domain name to use for DNS queries.&lt;br /&gt;&lt;br /&gt;For more information, see  &#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm)&lt;br /&gt;and &#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A set of DHCP options. Used by the VCN to automatically provide configuration<br />information to the instances when they boot up. There are two options you can set:<br /><br />- &#91;DhcpDnsOption&#93;(#/en/iaas/latest/DhcpDnsOption/): Lets you specify how DNS (hostname resolution) is<br />handled in the subnets in your VCN.<br /><br />- &#91;DhcpSearchDomainOption&#93;(#/en/iaas/latest/DhcpSearchDomainOption/): Lets you specify<br />a search domain name to use for DNS queries.<br /><br />For more information, see  &#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm)<br />and &#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -190,35 +190,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the sets of DHCP options in the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the sets of DHCP options from all VCNs in the specified compartment.&lt;br /&gt;The response includes the default set of options that automatically comes with each VCN,&lt;br /&gt;plus any other sets you've created.&lt;br /&gt;</td>
+    <td>Lists the sets of DHCP options in the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the sets of DHCP options from all VCNs in the specified compartment.<br />The response includes the default set of options that automatically comes with each VCN,<br />plus any other sets you've created.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-options"><code>options</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new set of DHCP options for the specified VCN. For more information, see&lt;br /&gt;&#91;DhcpOptions&#93;(#/en/iaas/latest/DhcpOptions/).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the set of&lt;br /&gt;DHCP options to reside. Notice that the set of options doesn't have to be in the same compartment as the VCN,&lt;br /&gt;subnets, or other Networking Service components. If you're not sure which compartment to use, put the set&lt;br /&gt;of DHCP options in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the set of DHCP options, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new set of DHCP options for the specified VCN. For more information, see<br />&#91;DhcpOptions&#93;(#/en/iaas/latest/DhcpOptions/).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the set of<br />DHCP options to reside. Notice that the set of options doesn't have to be in the same compartment as the VCN,<br />subnets, or other Networking Service components. If you're not sure which compartment to use, put the set<br />of DHCP options in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the set of DHCP options, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dhcpId"><code>dhcpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified set of DHCP options. You can update the display name or the options&lt;br /&gt;themselves. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `options` object you provide replaces the entire existing set of options.&lt;br /&gt;</td>
+    <td>Updates the specified set of DHCP options. You can update the display name or the options<br />themselves. Avoid entering confidential information.<br /><br />Note that the `options` object you provide replaces the entire existing set of options.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dhcpId"><code>dhcpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified set of DHCP options, but only if it's not associated with a subnet. You can't delete a&lt;br /&gt;VCN's default set of DHCP options.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The state of the set of options will switch to TERMINATING temporarily&lt;br /&gt;until the set is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified set of DHCP options, but only if it's not associated with a subnet. You can't delete a<br />VCN's default set of DHCP options.<br /><br />This is an asynchronous operation. The state of the set of options will switch to TERMINATING temporarily<br />until the set is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dhcpId"><code>dhcpId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a set of DHCP options into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a set of DHCP options into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -336,7 +336,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the sets of DHCP options in the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the sets of DHCP options from all VCNs in the specified compartment.&lt;br /&gt;The response includes the default set of options that automatically comes with each VCN,&lt;br /&gt;plus any other sets you've created.&lt;br /&gt;
+Lists the sets of DHCP options in the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the sets of DHCP options from all VCNs in the specified compartment.<br />The response includes the default set of options that automatically comes with each VCN,<br />plus any other sets you've created.<br />
 
 ```sql
 SELECT
@@ -376,7 +376,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new set of DHCP options for the specified VCN. For more information, see&lt;br /&gt;&#91;DhcpOptions&#93;(#/en/iaas/latest/DhcpOptions/).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the set of&lt;br /&gt;DHCP options to reside. Notice that the set of options doesn't have to be in the same compartment as the VCN,&lt;br /&gt;subnets, or other Networking Service components. If you're not sure which compartment to use, put the set&lt;br /&gt;of DHCP options in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the set of DHCP options, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new set of DHCP options for the specified VCN. For more information, see<br />&#91;DhcpOptions&#93;(#/en/iaas/latest/DhcpOptions/).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the set of<br />DHCP options to reside. Notice that the set of options doesn't have to be in the same compartment as the VCN,<br />subnets, or other Networking Service components. If you're not sure which compartment to use, put the set<br />of DHCP options in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the set of DHCP options, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.dhcp_options (
@@ -459,20 +459,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified set of DHCP options. You can update the display name or the options&lt;br /&gt;themselves. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `options` object you provide replaces the entire existing set of options.&lt;br /&gt;
+Updates the specified set of DHCP options. You can update the display name or the options<br />themselves. Avoid entering confidential information.<br /><br />Note that the `options` object you provide replaces the entire existing set of options.<br />
 
 ```sql
-UPDATE oci.network.dhcp_options
+REPLACE oci.network.dhcp_options
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -507,7 +507,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified set of DHCP options, but only if it's not associated with a subnet. You can't delete a&lt;br /&gt;VCN's default set of DHCP options.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The state of the set of options will switch to TERMINATING temporarily&lt;br /&gt;until the set is completely removed.&lt;br /&gt;
+Deletes the specified set of DHCP options, but only if it's not associated with a subnet. You can't delete a<br />VCN's default set of DHCP options.<br /><br />This is an asynchronous operation. The state of the set of options will switch to TERMINATING temporarily<br />until the set is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.dhcp_options
@@ -530,7 +530,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a set of DHCP options into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a set of DHCP options into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.dhcp_options.change_compartment 

@@ -137,7 +137,7 @@ The volume attachment was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A base object for all types of attachments between a storage volume and an instance.&lt;br /&gt;For specific details about iSCSI attachments, see&lt;br /&gt;&#91;IScsiVolumeAttachment Reference&#93;(#/en/iaas/latest/IScsiVolumeAttachment/).&lt;br /&gt;&lt;br /&gt;For general information about volume attachments, see&lt;br /&gt;&#91;Overview of Block Volume Storage&#93;(/iaas/Content/Block/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A base object for all types of attachments between a storage volume and an instance.<br />For specific details about iSCSI attachments, see<br />&#91;IScsiVolumeAttachment Reference&#93;(#/en/iaas/latest/IScsiVolumeAttachment/).<br /><br />For general information about volume attachments, see<br />&#91;Overview of Block Volume Storage&#93;(/iaas/Content/Block/Concepts/overview.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -260,18 +260,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-volumeId"><code>volumeId</code></a></td>
-    <td>Lists the volume attachments in the specified compartment. You can filter the&lt;br /&gt;list by specifying an instance OCID, volume OCID, or both.&lt;br /&gt;&lt;br /&gt;Currently, the only supported volume attachment type are &#91;IScsiVolumeAttachment&#93;(#/en/iaas/latest/IScsiVolumeAttachment/) and&lt;br /&gt;&#91;ParavirtualizedVolumeAttachment&#93;(#/en/iaas/latest/ParavirtualizedVolumeAttachment/).&lt;br /&gt;</td>
+    <td>Lists the volume attachments in the specified compartment. You can filter the<br />list by specifying an instance OCID, volume OCID, or both.<br /><br />Currently, the only supported volume attachment type are &#91;IScsiVolumeAttachment&#93;(#/en/iaas/latest/IScsiVolumeAttachment/) and<br />&#91;ParavirtualizedVolumeAttachment&#93;(#/en/iaas/latest/ParavirtualizedVolumeAttachment/).<br /></td>
 </tr>
 <tr>
     <td><a href="#attach"><CopyableCode code="attach" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-volumeId"><code>volumeId</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Attaches the specified storage volume to the specified instance.&lt;br /&gt;</td>
+    <td>Attaches the specified storage volume to the specified instance.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-volumeAttachmentId"><code>volumeAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates information about the specified volume attachment.</td>
@@ -281,7 +281,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-volumeAttachmentId"><code>volumeAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Detaches a storage volume from an instance. You must specify the OCID of the volume attachment.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily&lt;br /&gt;until the attachment is completely removed.&lt;br /&gt;</td>
+    <td>Detaches a storage volume from an instance. You must specify the OCID of the volume attachment.<br /><br />This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily<br />until the attachment is completely removed.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -396,7 +396,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the volume attachments in the specified compartment. You can filter the&lt;br /&gt;list by specifying an instance OCID, volume OCID, or both.&lt;br /&gt;&lt;br /&gt;Currently, the only supported volume attachment type are &#91;IScsiVolumeAttachment&#93;(#/en/iaas/latest/IScsiVolumeAttachment/) and&lt;br /&gt;&#91;ParavirtualizedVolumeAttachment&#93;(#/en/iaas/latest/ParavirtualizedVolumeAttachment/).&lt;br /&gt;
+Lists the volume attachments in the specified compartment. You can filter the<br />list by specifying an instance OCID, volume OCID, or both.<br /><br />Currently, the only supported volume attachment type are &#91;IScsiVolumeAttachment&#93;(#/en/iaas/latest/IScsiVolumeAttachment/) and<br />&#91;ParavirtualizedVolumeAttachment&#93;(#/en/iaas/latest/ParavirtualizedVolumeAttachment/).<br />
 
 ```sql
 SELECT
@@ -441,7 +441,7 @@ AND volumeId = '{{ volumeId }}'
 >
 <TabItem value="attach">
 
-Attaches the specified storage volume to the specified instance.&lt;br /&gt;
+Attaches the specified storage volume to the specified instance.<br />
 
 ```sql
 INSERT INTO oci.compute.volume_attachments (
@@ -536,20 +536,20 @@ volumeId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates information about the specified volume attachment.
 
 ```sql
-UPDATE oci.compute.volume_attachments
+REPLACE oci.compute.volume_attachments
 SET 
 iscsiLoginState = '{{ iscsiLoginState }}'
 WHERE 
@@ -589,7 +589,7 @@ volumeId;
 >
 <TabItem value="detach">
 
-Detaches a storage volume from an instance. You must specify the OCID of the volume attachment.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily&lt;br /&gt;until the attachment is completely removed.&lt;br /&gt;
+Detaches a storage volume from an instance. You must specify the OCID of the volume attachment.<br /><br />This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily<br />until the attachment is completely removed.<br />
 
 ```sql
 DELETE FROM oci.compute.volume_attachments

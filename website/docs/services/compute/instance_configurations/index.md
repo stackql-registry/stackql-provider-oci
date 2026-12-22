@@ -97,7 +97,7 @@ The instance configuration was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Summary information for an instance configuration.&lt;br /&gt;
+Summary information for an instance configuration.<br />
 
 <table>
 <thead>
@@ -170,25 +170,25 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the instance configurations in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the instance configurations in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#launch"><CopyableCode code="launch" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-instanceConfigurationId"><code>instanceConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceType"><code>instanceType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-compute-cluster-id"><code>opc-compute-cluster-id</code></a></td>
-    <td>Creates an instance from an instance configuration.&lt;br /&gt;&lt;br /&gt;If the instance configuration does not include all of the parameters that are&lt;br /&gt;required to create an instance, such as the availability domain and subnet ID, you must&lt;br /&gt;provide these parameters when you create an instance from the instance configuration.&lt;br /&gt;For more information, see the &#91;InstanceConfiguration&#93;(#/en/iaas/latest/InstanceConfiguration/)&lt;br /&gt;resource.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
+    <td>Creates an instance from an instance configuration.<br /><br />If the instance configuration does not include all of the parameters that are<br />required to create an instance, such as the availability domain and subnet ID, you must<br />provide these parameters when you create an instance from the instance configuration.<br />For more information, see the &#91;InstanceConfiguration&#93;(#/en/iaas/latest/InstanceConfiguration/)<br />resource.<br /><br />To determine whether capacity is available for a specific shape before you create an instance,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates an instance configuration. An instance configuration is a template that defines the&lt;br /&gt;settings to use when creating Compute instances.&lt;br /&gt;</td>
+    <td>Creates an instance configuration. An instance configuration is a template that defines the<br />settings to use when creating Compute instances.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instanceConfigurationId"><code>instanceConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the free-form tags, defined tags, and display name of an instance configuration.</td>
@@ -205,7 +205,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instanceConfigurationId"><code>instanceConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an instance configuration into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move an instance configuration to a different compartment, associated resources such as&lt;br /&gt;instance pools are not moved.&lt;br /&gt;&lt;br /&gt;**Important:** Most of the properties for an existing instance configuration, including the compartment,&lt;br /&gt;cannot be modified after you create the instance configuration. Although you can move an instance configuration&lt;br /&gt;to a different compartment, you will not be able to use the instance configuration to manage instance pools&lt;br /&gt;in the new compartment. If you want to update an instance configuration to point to a different compartment,&lt;br /&gt;you should instead create a new instance configuration in the target compartment using&lt;br /&gt;&#91;CreateInstanceConfiguration&#93;(/iaas/api/#/en/iaas/20160918/InstanceConfiguration/CreateInstanceConfiguration).&lt;br /&gt;</td>
+    <td>Moves an instance configuration into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move an instance configuration to a different compartment, associated resources such as<br />instance pools are not moved.<br /><br />**Important:** Most of the properties for an existing instance configuration, including the compartment,<br />cannot be modified after you create the instance configuration. Although you can move an instance configuration<br />to a different compartment, you will not be able to use the instance configuration to manage instance pools<br />in the new compartment. If you want to update an instance configuration to point to a different compartment,<br />you should instead create a new instance configuration in the target compartment using<br />&#91;CreateInstanceConfiguration&#93;(/iaas/api/#/en/iaas/20160918/InstanceConfiguration/CreateInstanceConfiguration).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -312,7 +312,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the instance configurations in the specified compartment.&lt;br /&gt;
+Lists the instance configurations in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -347,7 +347,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="launch">
 
-Creates an instance from an instance configuration.&lt;br /&gt;&lt;br /&gt;If the instance configuration does not include all of the parameters that are&lt;br /&gt;required to create an instance, such as the availability domain and subnet ID, you must&lt;br /&gt;provide these parameters when you create an instance from the instance configuration.&lt;br /&gt;For more information, see the &#91;InstanceConfiguration&#93;(#/en/iaas/latest/InstanceConfiguration/)&lt;br /&gt;resource.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;
+Creates an instance from an instance configuration.<br /><br />If the instance configuration does not include all of the parameters that are<br />required to create an instance, such as the availability domain and subnet ID, you must<br />provide these parameters when you create an instance from the instance configuration.<br />For more information, see the &#91;InstanceConfiguration&#93;(#/en/iaas/latest/InstanceConfiguration/)<br />resource.<br /><br />To determine whether capacity is available for a specific shape before you create an instance,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br />
 
 ```sql
 INSERT INTO oci.compute.instance_configurations (
@@ -403,7 +403,7 @@ timeMaintenanceRebootDue
 </TabItem>
 <TabItem value="create">
 
-Creates an instance configuration. An instance configuration is a template that defines the&lt;br /&gt;settings to use when creating Compute instances.&lt;br /&gt;
+Creates an instance configuration. An instance configuration is a template that defines the<br />settings to use when creating Compute instances.<br />
 
 ```sql
 INSERT INTO oci.compute.instance_configurations (
@@ -513,20 +513,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the free-form tags, defined tags, and display name of an instance configuration.
 
 ```sql
-UPDATE oci.compute.instance_configurations
+REPLACE oci.compute.instance_configurations
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -583,7 +583,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves an instance configuration into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move an instance configuration to a different compartment, associated resources such as&lt;br /&gt;instance pools are not moved.&lt;br /&gt;&lt;br /&gt;**Important:** Most of the properties for an existing instance configuration, including the compartment,&lt;br /&gt;cannot be modified after you create the instance configuration. Although you can move an instance configuration&lt;br /&gt;to a different compartment, you will not be able to use the instance configuration to manage instance pools&lt;br /&gt;in the new compartment. If you want to update an instance configuration to point to a different compartment,&lt;br /&gt;you should instead create a new instance configuration in the target compartment using&lt;br /&gt;&#91;CreateInstanceConfiguration&#93;(/iaas/api/#/en/iaas/20160918/InstanceConfiguration/CreateInstanceConfiguration).&lt;br /&gt;
+Moves an instance configuration into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move an instance configuration to a different compartment, associated resources such as<br />instance pools are not moved.<br /><br />**Important:** Most of the properties for an existing instance configuration, including the compartment,<br />cannot be modified after you create the instance configuration. Although you can move an instance configuration<br />to a different compartment, you will not be able to use the instance configuration to manage instance pools<br />in the new compartment. If you want to update an instance configuration to point to a different compartment,<br />you should instead create a new instance configuration in the target compartment using<br />&#91;CreateInstanceConfiguration&#93;(/iaas/api/#/en/iaas/20160918/InstanceConfiguration/CreateInstanceConfiguration).<br />
 
 ```sql
 EXEC oci.compute.instance_configurations.change_compartment 

@@ -91,14 +91,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Gets the metadata for the Object Storage namespace, which contains defaultS3CompartmentId and&lt;br /&gt;defaultSwiftCompartmentId.&lt;br /&gt;&lt;br /&gt;Any user with the OBJECTSTORAGE_NAMESPACE_READ permission will be able to see the current metadata. If you are&lt;br /&gt;not authorized, talk to an administrator. If you are an administrator who needs to write policies&lt;br /&gt;to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;</td>
+    <td>Gets the metadata for the Object Storage namespace, which contains defaultS3CompartmentId and<br />defaultSwiftCompartmentId.<br /><br />Any user with the OBJECTSTORAGE_NAMESPACE_READ permission will be able to see the current metadata. If you are<br />not authorized, talk to an administrator. If you are an administrator who needs to write policies<br />to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>By default, buckets created using the Amazon S3 Compatibility API or the Swift API are created in the root&lt;br /&gt;compartment of the Oracle Cloud Infrastructure tenancy.&lt;br /&gt;&lt;br /&gt;You can change the default Swift/Amazon S3 compartmentId designation to a different compartmentId. All&lt;br /&gt;subsequent bucket creations will use the new default compartment, but no previously created&lt;br /&gt;buckets will be modified. A user must have OBJECTSTORAGE_NAMESPACE_UPDATE permission to make changes to the default&lt;br /&gt;compartments for Amazon S3 and Swift.&lt;br /&gt;</td>
+    <td>By default, buckets created using the Amazon S3 Compatibility API or the Swift API are created in the root<br />compartment of the Oracle Cloud Infrastructure tenancy.<br /><br />You can change the default Swift/Amazon S3 compartmentId designation to a different compartmentId. All<br />subsequent bucket creations will use the new default compartment, but no previously created<br />buckets will be modified. A user must have OBJECTSTORAGE_NAMESPACE_UPDATE permission to make changes to the default<br />compartments for Amazon S3 and Swift.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -144,7 +144,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the metadata for the Object Storage namespace, which contains defaultS3CompartmentId and&lt;br /&gt;defaultSwiftCompartmentId.&lt;br /&gt;&lt;br /&gt;Any user with the OBJECTSTORAGE_NAMESPACE_READ permission will be able to see the current metadata. If you are&lt;br /&gt;not authorized, talk to an administrator. If you are an administrator who needs to write policies&lt;br /&gt;to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Gets the metadata for the Object Storage namespace, which contains defaultS3CompartmentId and<br />defaultSwiftCompartmentId.<br /><br />Any user with the OBJECTSTORAGE_NAMESPACE_READ permission will be able to see the current metadata. If you are<br />not authorized, talk to an administrator. If you are an administrator who needs to write policies<br />to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 ```sql
 SELECT
@@ -161,20 +161,20 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-By default, buckets created using the Amazon S3 Compatibility API or the Swift API are created in the root&lt;br /&gt;compartment of the Oracle Cloud Infrastructure tenancy.&lt;br /&gt;&lt;br /&gt;You can change the default Swift/Amazon S3 compartmentId designation to a different compartmentId. All&lt;br /&gt;subsequent bucket creations will use the new default compartment, but no previously created&lt;br /&gt;buckets will be modified. A user must have OBJECTSTORAGE_NAMESPACE_UPDATE permission to make changes to the default&lt;br /&gt;compartments for Amazon S3 and Swift.&lt;br /&gt;
+By default, buckets created using the Amazon S3 Compatibility API or the Swift API are created in the root<br />compartment of the Oracle Cloud Infrastructure tenancy.<br /><br />You can change the default Swift/Amazon S3 compartmentId designation to a different compartmentId. All<br />subsequent bucket creations will use the new default compartment, but no previously created<br />buckets will be modified. A user must have OBJECTSTORAGE_NAMESPACE_UPDATE permission to make changes to the default<br />compartments for Amazon S3 and Swift.<br />
 
 ```sql
-UPDATE oci.object_storage.namespace_metadatas
+REPLACE oci.object_storage.namespace_metadatas
 SET 
 defaultS3CompartmentId = '{{ defaultS3CompartmentId }}',
 defaultSwiftCompartmentId = '{{ defaultSwiftCompartmentId }}'

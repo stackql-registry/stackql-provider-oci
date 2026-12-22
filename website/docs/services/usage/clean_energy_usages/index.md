@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-ad"><code>ad</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the clean energy usage summary by region.&lt;br /&gt;</td>
+    <td>Returns the clean energy usage summary by region.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="request_clean_energy_usage">
 
-Returns the clean energy usage summary by region.&lt;br /&gt;
+Returns the clean energy usage summary by region.<br />
 
 ```sql
 EXEC oci.usage.clean_energy_usages.request_clean_energy_usage 

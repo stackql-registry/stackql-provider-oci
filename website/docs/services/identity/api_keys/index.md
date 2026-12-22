@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A PEM-format RSA credential for securing requests to the Oracle Cloud Infrastructure REST API. Also known&lt;br /&gt;as an *API signing key*. Specifically, this is the public key from the key pair. The private key remains with&lt;br /&gt;the user calling the API. For information about generating a key pair&lt;br /&gt;in the required PEM format, see &#91;Required Keys and OCIDs&#93;(/Content/API/Concepts/apisigningkey.htm).&lt;br /&gt;&lt;br /&gt;**Important:** This is **not** the SSH key for accessing compute instances.&lt;br /&gt;&lt;br /&gt;Each user can have a maximum of three API signing keys.&lt;br /&gt;&lt;br /&gt;For more information about user credentials, see &#91;User Credentials&#93;(/Content/Identity/Concepts/usercredentials.htm).&lt;br /&gt;
+A PEM-format RSA credential for securing requests to the Oracle Cloud Infrastructure REST API. Also known<br />as an *API signing key*. Specifically, this is the public key from the key pair. The private key remains with<br />the user calling the API. For information about generating a key pair<br />in the required PEM format, see &#91;Required Keys and OCIDs&#93;(/Content/API/Concepts/apisigningkey.htm).<br /><br />**Important:** This is **not** the SSH key for accessing compute instances.<br /><br />Each user can have a maximum of three API signing keys.<br /><br />For more information about user credentials, see &#91;User Credentials&#93;(/Content/Identity/Concepts/usercredentials.htm).<br />
 
 <table>
 <thead>
@@ -111,21 +111,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the API signing keys for the specified user. A user can have a maximum of three keys.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this API call for *their own user ID*.  An administrator in your&lt;br /&gt;organization does not need to write a policy to give users this ability.&lt;br /&gt;</td>
+    <td>Lists the API signing keys for the specified user. A user can have a maximum of three keys.<br /><br />Every user has permission to use this API call for *their own user ID*.  An administrator in your<br />organization does not need to write a policy to give users this ability.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-fingerprint"><code>fingerprint</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified API signing key for the specified user.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this operation to delete a key for *their own user ID*. An&lt;br /&gt;administrator in your organization does not need to write a policy to give users this ability.&lt;br /&gt;To compare, administrators who have permission to the tenancy can use this operation to delete&lt;br /&gt;a key for any user, including themselves.&lt;br /&gt;</td>
+    <td>Deletes the specified API signing key for the specified user.<br /><br />Every user has permission to use this operation to delete a key for *their own user ID*. An<br />administrator in your organization does not need to write a policy to give users this ability.<br />To compare, administrators who have permission to the tenancy can use this operation to delete<br />a key for any user, including themselves.<br /></td>
 </tr>
 <tr>
     <td><a href="#upload_api_key"><CopyableCode code="upload_api_key" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-key"><code>key</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Uploads an API signing key for the specified user.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this operation to upload a key for *their own user ID*. An&lt;br /&gt;administrator in your organization does not need to write a policy to give users this ability.&lt;br /&gt;To compare, administrators who have permission to the tenancy can use this operation to upload a&lt;br /&gt;key for any user, including themselves.&lt;br /&gt;&lt;br /&gt;**Important:** Even though you have permission to upload an API key, you might not yet&lt;br /&gt;have permission to do much else. If you try calling an operation unrelated to your own credential&lt;br /&gt;management (e.g., `ListUsers`, `LaunchInstance`) and receive an "unauthorized" error,&lt;br /&gt;check with an administrator to confirm which IAM Service group(s) you're in and what access&lt;br /&gt;you have. Also confirm you're working in the correct compartment.&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using&lt;br /&gt;the object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;</td>
+    <td>Uploads an API signing key for the specified user.<br /><br />Every user has permission to use this operation to upload a key for *their own user ID*. An<br />administrator in your organization does not need to write a policy to give users this ability.<br />To compare, administrators who have permission to the tenancy can use this operation to upload a<br />key for any user, including themselves.<br /><br />**Important:** Even though you have permission to upload an API key, you might not yet<br />have permission to do much else. If you try calling an operation unrelated to your own credential<br />management (e.g., `ListUsers`, `LaunchInstance`) and receive an "unauthorized" error,<br />check with an administrator to confirm which IAM Service group(s) you're in and what access<br />you have. Also confirm you're working in the correct compartment.<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using<br />the object, first make sure its `lifecycleState` has changed to ACTIVE.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -181,7 +181,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the API signing keys for the specified user. A user can have a maximum of three keys.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this API call for *their own user ID*.  An administrator in your&lt;br /&gt;organization does not need to write a policy to give users this ability.&lt;br /&gt;
+Lists the API signing keys for the specified user. A user can have a maximum of three keys.<br /><br />Every user has permission to use this API call for *their own user ID*.  An administrator in your<br />organization does not need to write a policy to give users this ability.<br />
 
 ```sql
 SELECT
@@ -211,7 +211,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="delete">
 
-Deletes the specified API signing key for the specified user.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this operation to delete a key for *their own user ID*. An&lt;br /&gt;administrator in your organization does not need to write a policy to give users this ability.&lt;br /&gt;To compare, administrators who have permission to the tenancy can use this operation to delete&lt;br /&gt;a key for any user, including themselves.&lt;br /&gt;
+Deletes the specified API signing key for the specified user.<br /><br />Every user has permission to use this operation to delete a key for *their own user ID*. An<br />administrator in your organization does not need to write a policy to give users this ability.<br />To compare, administrators who have permission to the tenancy can use this operation to delete<br />a key for any user, including themselves.<br />
 
 ```sql
 DELETE FROM oci.identity.api_keys
@@ -235,7 +235,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="upload_api_key">
 
-Uploads an API signing key for the specified user.&lt;br /&gt;&lt;br /&gt;Every user has permission to use this operation to upload a key for *their own user ID*. An&lt;br /&gt;administrator in your organization does not need to write a policy to give users this ability.&lt;br /&gt;To compare, administrators who have permission to the tenancy can use this operation to upload a&lt;br /&gt;key for any user, including themselves.&lt;br /&gt;&lt;br /&gt;**Important:** Even though you have permission to upload an API key, you might not yet&lt;br /&gt;have permission to do much else. If you try calling an operation unrelated to your own credential&lt;br /&gt;management (e.g., `ListUsers`, `LaunchInstance`) and receive an "unauthorized" error,&lt;br /&gt;check with an administrator to confirm which IAM Service group(s) you're in and what access&lt;br /&gt;you have. Also confirm you're working in the correct compartment.&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using&lt;br /&gt;the object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;
+Uploads an API signing key for the specified user.<br /><br />Every user has permission to use this operation to upload a key for *their own user ID*. An<br />administrator in your organization does not need to write a policy to give users this ability.<br />To compare, administrators who have permission to the tenancy can use this operation to upload a<br />key for any user, including themselves.<br /><br />**Important:** Even though you have permission to upload an API key, you might not yet<br />have permission to do much else. If you try calling an operation unrelated to your own credential<br />management (e.g., `ListUsers`, `LaunchInstance`) and receive an "unauthorized" error,<br />check with an administrator to confirm which IAM Service group(s) you're in and what access<br />you have. Also confirm you're working in the correct compartment.<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using<br />the object, first make sure its `lifecycleState` has changed to ACTIVE.<br />
 
 ```sql
 EXEC oci.identity.api_keys.upload_api_key 

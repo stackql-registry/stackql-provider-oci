@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-(For tenancies that support identity domains) The 'AllowedDomainLicenseTypeSummary' object contains information about the license type of the identity domain.&lt;br /&gt;
+(For tenancies that support identity domains) The 'AllowedDomainLicenseTypeSummary' object contains information about the license type of the identity domain.<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-currentLicenseTypeName"><code>currentLicenseTypeName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>(For tenancies that support identity domains) Lists the license types for identity domains supported by Oracle Cloud Infrastructure.&lt;br /&gt;(License types are also referred to as domain types.)&lt;br /&gt;&lt;br /&gt;If `currentLicenseTypeName` is provided, then the request returns license types that the identity domain with the specified license&lt;br /&gt;type name can change to. Otherwise, the request returns all valid license types currently supported.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Lists the license types for identity domains supported by Oracle Cloud Infrastructure.<br />(License types are also referred to as domain types.)<br /><br />If `currentLicenseTypeName` is provided, then the request returns license types that the identity domain with the specified license<br />type name can change to. Otherwise, the request returns all valid license types currently supported.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-(For tenancies that support identity domains) Lists the license types for identity domains supported by Oracle Cloud Infrastructure.&lt;br /&gt;(License types are also referred to as domain types.)&lt;br /&gt;&lt;br /&gt;If `currentLicenseTypeName` is provided, then the request returns license types that the identity domain with the specified license&lt;br /&gt;type name can change to. Otherwise, the request returns all valid license types currently supported.&lt;br /&gt;
+(For tenancies that support identity domains) Lists the license types for identity domains supported by Oracle Cloud Infrastructure.<br />(License types are also referred to as domain types.)<br /><br />If `currentLicenseTypeName` is provided, then the request returns license types that the identity domain with the specified license<br />type name can change to. Otherwise, the request returns all valid license types currently supported.<br />
 
 ```sql
 SELECT

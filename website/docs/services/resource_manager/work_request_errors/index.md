@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns a paginated list of errors for the specified work request.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Errors for a Work Request&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request-errors.htm).&lt;br /&gt;</td>
+    <td>Returns a paginated list of errors for the specified work request.<br />For more information, see<br />&#91;Listing Errors for a Work Request&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request-errors.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -157,7 +157,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a paginated list of errors for the specified work request.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Errors for a Work Request&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request-errors.htm).&lt;br /&gt;
+Returns a paginated list of errors for the specified work request.<br />For more information, see<br />&#91;Listing Errors for a Work Request&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request-errors.htm).<br />
 
 ```sql
 SELECT

@@ -223,28 +223,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeGpuMemoryClusterId"><code>computeGpuMemoryClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified compute GPU memory cluster&lt;br /&gt;</td>
+    <td>Gets information about the specified compute GPU memory cluster<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-computeGpuMemoryClusterId"><code>computeGpuMemoryClusterId</code></a>, <a href="#parameter-computeGpuMemoryFabricId"><code>computeGpuMemoryFabricId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>List all of the compute GPU memory clusters.&lt;br /&gt;</td>
+    <td>List all of the compute GPU memory clusters.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-instanceConfigurationId"><code>instanceConfigurationId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Create a compute GPU memory cluster instance on a specific compute GPU memory fabric&lt;br /&gt;</td>
+    <td>Create a compute GPU memory cluster instance on a specific compute GPU memory fabric<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeGpuMemoryClusterId"><code>computeGpuMemoryClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Updates a compute gpu memory cluster resource.&lt;br /&gt;</td>
+    <td>Updates a compute gpu memory cluster resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -258,7 +258,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeGpuMemoryClusterId"><code>computeGpuMemoryClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute GPU memory cluster into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute GPU memory cluster into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -365,7 +365,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified compute GPU memory cluster&lt;br /&gt;
+Gets information about the specified compute GPU memory cluster<br />
 
 ```sql
 SELECT
@@ -393,7 +393,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-List all of the compute GPU memory clusters.&lt;br /&gt;
+List all of the compute GPU memory clusters.<br />
 
 ```sql
 SELECT
@@ -438,7 +438,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="create">
 
-Create a compute GPU memory cluster instance on a specific compute GPU memory fabric&lt;br /&gt;
+Create a compute GPU memory cluster instance on a specific compute GPU memory fabric<br />
 
 ```sql
 INSERT INTO oci.compute.compute_gpu_memory_clusters (
@@ -567,20 +567,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a compute gpu memory cluster resource.&lt;br /&gt;
+Updates a compute gpu memory cluster resource.<br />
 
 ```sql
-UPDATE oci.compute.compute_gpu_memory_clusters
+REPLACE oci.compute.compute_gpu_memory_clusters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -650,7 +650,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a compute GPU memory cluster into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute GPU memory cluster into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_gpu_memory_clusters.change_compartment 

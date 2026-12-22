@@ -72,7 +72,7 @@ The routing policy requested.
 </TabItem>
 <TabItem value="list">
 
-A named ordered list of routing rules that is applied to a listener.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A named ordered list of routing rules that is applied to a listener.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -137,21 +137,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-conditionLanguageVersion"><code>conditionLanguageVersion</code></a>, <a href="#parameter-rules"><code>rules</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds a routing policy to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;</td>
+    <td>Adds a routing policy to a load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-routingPolicyName"><code>routingPolicyName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-rules"><code>rules</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;routing policy rules in a routing policy.&lt;br /&gt;&lt;br /&gt;To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.&lt;br /&gt;</td>
+    <td>Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter<br />routing policy rules in a routing policy.<br /><br />To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-routingPolicyName"><code>routingPolicyName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes a routing policy from the specified load balancer.&lt;br /&gt;&lt;br /&gt;To delete a routing rule from a routing policy, use the&lt;br /&gt;&#91;UpdateRoutingPolicy&#93;(#/en/loadbalancer/20170115/RoutingPolicies/UpdateRoutingPolicy) operation.&lt;br /&gt;</td>
+    <td>Deletes a routing policy from the specified load balancer.<br /><br />To delete a routing rule from a routing policy, use the<br />&#91;UpdateRoutingPolicy&#93;(#/en/loadbalancer/20170115/RoutingPolicies/UpdateRoutingPolicy) operation.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -265,7 +265,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Adds a routing policy to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;
+Adds a routing policy to a load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br />
 
 ```sql
 INSERT INTO oci.load_balancer.routing_policies (
@@ -331,20 +331,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;routing policy rules in a routing policy.&lt;br /&gt;&lt;br /&gt;To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.&lt;br /&gt;
+Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter<br />routing policy rules in a routing policy.<br /><br />To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.<br />
 
 ```sql
-UPDATE oci.load_balancer.routing_policies
+REPLACE oci.load_balancer.routing_policies
 SET 
 conditionLanguageVersion = '{{ conditionLanguageVersion }}',
 rules = '{{ rules }}'
@@ -370,7 +370,7 @@ AND opc-retry-token = '{{ opc-retry-token}}';
 >
 <TabItem value="delete">
 
-Deletes a routing policy from the specified load balancer.&lt;br /&gt;&lt;br /&gt;To delete a routing rule from a routing policy, use the&lt;br /&gt;&#91;UpdateRoutingPolicy&#93;(#/en/loadbalancer/20170115/RoutingPolicies/UpdateRoutingPolicy) operation.&lt;br /&gt;
+Deletes a routing policy from the specified load balancer.<br /><br />To delete a routing rule from a routing policy, use the<br />&#91;UpdateRoutingPolicy&#93;(#/en/loadbalancer/20170115/RoutingPolicies/UpdateRoutingPolicy) operation.<br />
 
 ```sql
 DELETE FROM oci.load_balancer.routing_policies

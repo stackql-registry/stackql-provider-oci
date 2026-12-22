@@ -122,7 +122,7 @@ The ExternalDatabaseConnector object.
 </TabItem>
 <TabItem value="list">
 
-An Oracle Cloud Infrastructure resource used to connect to an external Oracle Database.&lt;br /&gt;This resource stores the database connection string, user credentials, and related details that allow you to&lt;br /&gt;manage your external database using the Oracle Cloud Infrastructure Console and API interfaces.&lt;br /&gt;
+An Oracle Cloud Infrastructure resource used to connect to an external Oracle Database.<br />This resource stores the database connection string, user credentials, and related details that allow you to<br />manage your external database using the Oracle Cloud Infrastructure Console and API interfaces.<br />
 
 <table>
 <thead>
@@ -230,7 +230,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-externalDatabaseId"><code>externalDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Gets a list of the external database connectors in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the external database connectors in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
@@ -240,8 +240,8 @@ The following methods are available for this resource:
     <td>Creates a new external database connector.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the properties of an external database connector, such as the display name.</td>
@@ -251,7 +251,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes an external database connector.&lt;br /&gt;Any services enabled using the external database connector must be&lt;br /&gt;deleted prior to this operation.&lt;br /&gt;</td>
+    <td>Deletes an external database connector.<br />Any services enabled using the external database connector must be<br />deleted prior to this operation.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -374,7 +374,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the external database connectors in the specified compartment.&lt;br /&gt;
+Gets a list of the external database connectors in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -507,20 +507,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of an external database connector, such as the display name.
 
 ```sql
-UPDATE oci.database.external_database_connectors
+REPLACE oci.database.external_database_connectors
 SET 
 connectorType = '{{ connectorType }}',
 definedTags = '{{ definedTags }}',
@@ -560,7 +560,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes an external database connector.&lt;br /&gt;Any services enabled using the external database connector must be&lt;br /&gt;deleted prior to this operation.&lt;br /&gt;
+Deletes an external database connector.<br />Any services enabled using the external database connector must be<br />deleted prior to this operation.<br />
 
 ```sql
 DELETE FROM oci.database.external_database_connectors

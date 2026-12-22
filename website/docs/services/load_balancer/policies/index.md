@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A policy that determines how traffic is distributed among backend servers.&lt;br /&gt;For more information on load balancing policies, see&lt;br /&gt;&#91;How Load Balancing Policies Work&#93;(/Content/Balance/Reference/lbpolicies.htm).&lt;br /&gt;
+A policy that determines how traffic is distributed among backend servers.<br />For more information on load balancing policies, see<br />&#91;How Load Balancing Policies Work&#93;(/Content/Balance/Reference/lbpolicies.htm).<br />
 
 <table>
 <thead>

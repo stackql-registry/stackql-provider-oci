@@ -24,7 +24,7 @@
 //   7. INSERT (VCN create): six-header signed set + x-content-sha256
 //      digest enforced by the mock; naive body translate (bare camelCase
 //      body attributes from snake_case SQL columns)
-//   8. UPDATE (VCN): PUT with partial UpdateVcnDetails body
+//   8. REPLACE (VCN): PUT with partial UpdateVcnDetails body
 //   9. DELETE (VCN): three-header signed DELETE
 //  10. EXEC (instance action): POST with `action` query param
 //  11. config-file auth variant: keyId from an INI profile
@@ -302,11 +302,11 @@ async function main() {
       check('naive body translate emits bare camelCase attributes', postBody.compartmentId === 'ocid1.compartment.oc1..aaaa' && postBody.cidrBlock === '10.99.0.0/24' && postBody.displayName === 'stackql-integration-vcn', vcnPost[0].body.slice(0, 200));
     }
 
-    // 8: UPDATE - PUT with partial details body
-    console.log('\n[8] network.vcns UPDATE: partial UpdateVcnDetails PUT');
+    // 8: REPLACE - PUT with partial details body (a PUT maps to REPLACE)
+    console.log('\n[8] network.vcns REPLACE: partial UpdateVcnDetails PUT');
     await resetLog();
     r = runStackql(
-      "update oci.network.vcns set display_name = 'renamed-vcn' where vcn_id = 'ocid1.vcn.oc1..mock'",
+      "replace oci.network.vcns set display_name = 'renamed-vcn' where vcn_id = 'ocid1.vcn.oc1..mock'",
       { auth: rawAuth, registryRoot, extraEnv: rawEnv }
     );
     log = await fetchJson('/__log');
@@ -317,7 +317,7 @@ async function main() {
       try {
         putBody = JSON.parse(vcnPut[0].body);
       } catch { /* fall through */ }
-      check('partial update body carries only displayName', putBody.displayName === 'renamed-vcn' && Object.keys(putBody).length === 1, vcnPut[0].body.slice(0, 200));
+      check('partial replace body carries only displayName', putBody.displayName === 'renamed-vcn' && Object.keys(putBody).length === 1, vcnPut[0].body.slice(0, 200));
     }
 
     // 9: DELETE

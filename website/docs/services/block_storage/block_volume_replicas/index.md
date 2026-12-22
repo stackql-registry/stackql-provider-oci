@@ -122,7 +122,7 @@ The block volume replica's information has been retrieved.
 </TabItem>
 <TabItem value="list">
 
-An asynchronous replica of a block volume that can then be used to create&lt;br /&gt;a new block volume or recover a block volume. For more information, see &#91;Overview&lt;br /&gt;of Cross-Region Volume Replication&#93;(/iaas/Content/Block/Concepts/volumereplication.htm)&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy.&lt;br /&gt;If you're not authorized, talk to an administrator. If you're an administrator&lt;br /&gt;who needs to write policies to give users access, see &#91;Getting Started with&lt;br /&gt;Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+An asynchronous replica of a block volume that can then be used to create<br />a new block volume or recover a block volume. For more information, see &#91;Overview<br />of Cross-Region Volume Replication&#93;(/iaas/Content/Block/Concepts/volumereplication.htm)<br />To use any of the API operations, you must be authorized in an IAM policy.<br />If you're not authorized, talk to an administrator. If you're an administrator<br />who needs to write policies to give users access, see &#91;Getting Started with<br />Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -230,7 +230,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the block volume replicas in the specified compartment and availability domain.&lt;br /&gt;</td>
+    <td>Lists the block volume replicas in the specified compartment and availability domain.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -337,7 +337,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the block volume replicas in the specified compartment and availability domain.&lt;br /&gt;
+Lists the block volume replicas in the specified compartment and availability domain.<br />
 
 ```sql
 SELECT

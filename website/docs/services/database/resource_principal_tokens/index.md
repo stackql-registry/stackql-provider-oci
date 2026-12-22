@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a resource principal intermediate token that contains mapping information between the instance prinicpal and resource.&lt;br /&gt;</td>
+    <td>Gets a resource principal intermediate token that contains mapping information between the instance prinicpal and resource.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets a resource principal intermediate token that contains mapping information between the instance prinicpal and resource.&lt;br /&gt;
+Gets a resource principal intermediate token that contains mapping information between the instance prinicpal and resource.<br />
 
 ```sql
 SELECT

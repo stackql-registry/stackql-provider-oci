@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists available standard tag namespaces that users can create.&lt;br /&gt;</td>
+    <td>Lists available standard tag namespaces that users can create.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists available standard tag namespaces that users can create.&lt;br /&gt;
+Lists available standard tag namespaces that users can create.<br />
 
 ```sql
 SELECT

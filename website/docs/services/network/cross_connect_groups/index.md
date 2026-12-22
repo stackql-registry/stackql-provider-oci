@@ -117,7 +117,7 @@ The cross-connect group was retrieved.
 </TabItem>
 <TabItem value="list">
 
-For use with Oracle Cloud Infrastructure FastConnect. A cross-connect group&lt;br /&gt;is a link aggregation group (LAG), which can contain one or more&lt;br /&gt;&#91;CrossConnects&#93;(#/en/iaas/latest/CrossConnect). Customers who are colocated with&lt;br /&gt;Oracle in a FastConnect location create and use cross-connect groups. For more&lt;br /&gt;information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;**Note:** If you're a provider who is setting up a physical connection to Oracle so customers&lt;br /&gt;can use FastConnect over the connection, be aware that your connection is modeled the&lt;br /&gt;same way as a colocated customer's (with `CrossConnect` and `CrossConnectGroup` objects, and so on).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+For use with Oracle Cloud Infrastructure FastConnect. A cross-connect group<br />is a link aggregation group (LAG), which can contain one or more<br />&#91;CrossConnects&#93;(#/en/iaas/latest/CrossConnect). Customers who are colocated with<br />Oracle in a FastConnect location create and use cross-connect groups. For more<br />information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />**Note:** If you're a provider who is setting up a physical connection to Oracle so customers<br />can use FastConnect over the connection, be aware that your connection is modeled the<br />same way as a colocated customer's (with `CrossConnect` and `CrossConnectGroup` objects, and so on).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -220,35 +220,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the cross-connect groups in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the cross-connect groups in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new cross-connect group to use with Oracle Cloud Infrastructure&lt;br /&gt;FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the cross-connect group to reside. If you're&lt;br /&gt;not sure which compartment to use, put the cross-connect group in the&lt;br /&gt;same compartment with your VCN. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the cross-connect group.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new cross-connect group to use with Oracle Cloud Infrastructure<br />FastConnect. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the cross-connect group to reside. If you're<br />not sure which compartment to use, put the cross-connect group in the<br />same compartment with your VCN. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the cross-connect group.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-crossConnectGroupId"><code>crossConnectGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified cross-connect group's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the specified cross-connect group's display name.<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-crossConnectGroupId"><code>crossConnectGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified cross-connect group. It must not contain any&lt;br /&gt;cross-connects, and it cannot be mapped to a&lt;br /&gt;&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).&lt;br /&gt;</td>
+    <td>Deletes the specified cross-connect group. It must not contain any<br />cross-connects, and it cannot be mapped to a<br />&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-crossConnectGroupId"><code>crossConnectGroupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a cross-connect group into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a cross-connect group into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -364,7 +364,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the cross-connect groups in the specified compartment.&lt;br /&gt;
+Lists the cross-connect groups in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -406,7 +406,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new cross-connect group to use with Oracle Cloud Infrastructure&lt;br /&gt;FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the cross-connect group to reside. If you're&lt;br /&gt;not sure which compartment to use, put the cross-connect group in the&lt;br /&gt;same compartment with your VCN. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the cross-connect group.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new cross-connect group to use with Oracle Cloud Infrastructure<br />FastConnect. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the cross-connect group to reside. If you're<br />not sure which compartment to use, put the cross-connect group in the<br />same compartment with your VCN. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the cross-connect group.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.cross_connect_groups (
@@ -498,20 +498,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified cross-connect group's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Updates the specified cross-connect group's display name.<br />Avoid entering confidential information.<br />
 
 ```sql
-UPDATE oci.network.cross_connect_groups
+REPLACE oci.network.cross_connect_groups
 SET 
 customerReferenceName = '{{ customerReferenceName }}',
 definedTags = '{{ definedTags }}',
@@ -550,7 +550,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified cross-connect group. It must not contain any&lt;br /&gt;cross-connects, and it cannot be mapped to a&lt;br /&gt;&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).&lt;br /&gt;
+Deletes the specified cross-connect group. It must not contain any<br />cross-connects, and it cannot be mapped to a<br />&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).<br />
 
 ```sql
 DELETE FROM oci.network.cross_connect_groups
@@ -573,7 +573,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a cross-connect group into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a cross-connect group into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.cross_connect_groups.change_compartment 

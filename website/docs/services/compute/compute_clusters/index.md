@@ -173,42 +173,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm)&lt;br /&gt;is a remote direct memory access (RDMA) network group.&lt;br /&gt;</td>
+    <td>Gets information about a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm)<br />is a remote direct memory access (RDMA) network group.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the compute clusters in the specified compartment.&lt;br /&gt;A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.&lt;br /&gt;</td>
+    <td>Lists the compute clusters in the specified compartment.<br />A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates an empty &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm). A compute cluster&lt;br /&gt;is a remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;After the compute cluster is created, you can use the compute cluster's OCID with the&lt;br /&gt;&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) operation to create instances in the compute cluster.&lt;br /&gt;The instances must be created in the same compartment and availability domain as the cluster.&lt;br /&gt;&lt;br /&gt;Use compute clusters when you want to manage instances in the cluster individually in the RDMA network group.&lt;br /&gt;&lt;br /&gt;If you want predictable capacity for a specific number of identical instances that are managed as a group,&lt;br /&gt;create a cluster network that uses instance pools by using the&lt;br /&gt;&#91;CreateClusterNetwork&#93;(#/en/iaas/latest/ClusterNetwork/CreateClusterNetwork) operation.&lt;br /&gt;</td>
+    <td>Creates an empty &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm). A compute cluster<br />is a remote direct memory access (RDMA) network group.<br /><br />After the compute cluster is created, you can use the compute cluster's OCID with the<br />&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) operation to create instances in the compute cluster.<br />The instances must be created in the same compartment and availability domain as the cluster.<br /><br />Use compute clusters when you want to manage instances in the cluster individually in the RDMA network group.<br /><br />If you want predictable capacity for a specific number of identical instances that are managed as a group,<br />create a cluster network that uses instance pools by using the<br />&#91;CreateClusterNetwork&#93;(#/en/iaas/latest/ClusterNetwork/CreateClusterNetwork) operation.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)&lt;br /&gt;operation.&lt;br /&gt;</td>
+    <td>Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a<br />remote direct memory access (RDMA) network group.<br /><br />To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)<br />operation.<br /><br />To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)<br />operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;Before you delete a compute cluster, first delete all instances in the cluster by using&lt;br /&gt;the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance) operation.&lt;br /&gt;</td>
+    <td>Deletes a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a<br />remote direct memory access (RDMA) network group.<br /><br />Before you delete a compute cluster, first delete all instances in the cluster by using<br />the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute cluster into a different compartment within the same tenancy.&lt;br /&gt;A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute cluster into a different compartment within the same tenancy.<br />A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.<br /><br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -300,7 +300,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm)&lt;br /&gt;is a remote direct memory access (RDMA) network group.&lt;br /&gt;
+Gets information about a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm)<br />is a remote direct memory access (RDMA) network group.<br />
 
 ```sql
 SELECT
@@ -321,7 +321,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the compute clusters in the specified compartment.&lt;br /&gt;A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.&lt;br /&gt;
+Lists the compute clusters in the specified compartment.<br />A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.<br />
 
 ```sql
 SELECT
@@ -360,7 +360,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates an empty &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm). A compute cluster&lt;br /&gt;is a remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;After the compute cluster is created, you can use the compute cluster's OCID with the&lt;br /&gt;&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) operation to create instances in the compute cluster.&lt;br /&gt;The instances must be created in the same compartment and availability domain as the cluster.&lt;br /&gt;&lt;br /&gt;Use compute clusters when you want to manage instances in the cluster individually in the RDMA network group.&lt;br /&gt;&lt;br /&gt;If you want predictable capacity for a specific number of identical instances that are managed as a group,&lt;br /&gt;create a cluster network that uses instance pools by using the&lt;br /&gt;&#91;CreateClusterNetwork&#93;(#/en/iaas/latest/ClusterNetwork/CreateClusterNetwork) operation.&lt;br /&gt;
+Creates an empty &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm). A compute cluster<br />is a remote direct memory access (RDMA) network group.<br /><br />After the compute cluster is created, you can use the compute cluster's OCID with the<br />&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) operation to create instances in the compute cluster.<br />The instances must be created in the same compartment and availability domain as the cluster.<br /><br />Use compute clusters when you want to manage instances in the cluster individually in the RDMA network group.<br /><br />If you want predictable capacity for a specific number of identical instances that are managed as a group,<br />create a cluster network that uses instance pools by using the<br />&#91;CreateClusterNetwork&#93;(#/en/iaas/latest/ClusterNetwork/CreateClusterNetwork) operation.<br />
 
 ```sql
 INSERT INTO oci.compute.compute_clusters (
@@ -442,20 +442,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)&lt;br /&gt;operation.&lt;br /&gt;
+Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a<br />remote direct memory access (RDMA) network group.<br /><br />To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)<br />operation.<br /><br />To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)<br />operation.<br />
 
 ```sql
-UPDATE oci.compute.compute_clusters
+REPLACE oci.compute.compute_clusters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -490,7 +490,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;Before you delete a compute cluster, first delete all instances in the cluster by using&lt;br /&gt;the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance) operation.&lt;br /&gt;
+Deletes a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a<br />remote direct memory access (RDMA) network group.<br /><br />Before you delete a compute cluster, first delete all instances in the cluster by using<br />the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance) operation.<br />
 
 ```sql
 DELETE FROM oci.compute.compute_clusters
@@ -514,7 +514,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a compute cluster into a different compartment within the same tenancy.&lt;br /&gt;A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute cluster into a different compartment within the same tenancy.<br />A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a remote direct memory access (RDMA) network group.<br /><br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_clusters.change_compartment 

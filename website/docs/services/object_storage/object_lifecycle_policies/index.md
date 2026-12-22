@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Gets the object lifecycle policy for the bucket.&lt;br /&gt;</td>
+    <td>Gets the object lifecycle policy for the bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the object lifecycle policy for the bucket.&lt;br /&gt;</td>
+    <td>Deletes the object lifecycle policy for the bucket.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -149,7 +149,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the object lifecycle policy for the bucket.&lt;br /&gt;
+Gets the object lifecycle policy for the bucket.<br />
 
 ```sql
 SELECT
@@ -176,7 +176,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 >
 <TabItem value="delete">
 
-Deletes the object lifecycle policy for the bucket.&lt;br /&gt;
+Deletes the object lifecycle policy for the bucket.<br />
 
 ```sql
 DELETE FROM oci.object_storage.object_lifecycle_policies

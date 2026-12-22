@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The attributes of a rule associated with the specified listener, and the name of the rule set that the rule&lt;br /&gt;belongs to.&lt;br /&gt;
+The attributes of a rule associated with the specified listener, and the name of the rule set that the rule<br />belongs to.<br />
 
 <table>
 <thead>
@@ -54,7 +54,7 @@ The attributes of a rule associated with the specified listener, and the name of
 <tr>
     <td><CopyableCode code="rule" /></td>
     <td><code>object</code></td>
-    <td>An object that represents an action to apply to a listener. (x-example: &#123;&lt;br /&gt;  "action": "ADD_HTTP_REQUEST_HEADER",&lt;br /&gt;  "header": "example_header_name",&lt;br /&gt;  "value": "example_value"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>An object that represents an action to apply to a listener. (x-example: &#123;<br />  "action": "ADD_HTTP_REQUEST_HEADER",<br />  "header": "example_header_name",<br />  "value": "example_value"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="ruleSetName" /></td>
@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-listenerName"><code>listenerName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists all of the rules from all of the rule sets associated with the specified listener. The response organizes&lt;br /&gt;the rules in the following order:&lt;br /&gt;&lt;br /&gt;*  Access control rules&lt;br /&gt;*  Allow method rules&lt;br /&gt;*  Request header rules&lt;br /&gt;*  Response header rules&lt;br /&gt;</td>
+    <td>Lists all of the rules from all of the rule sets associated with the specified listener. The response organizes<br />the rules in the following order:<br /><br />*  Access control rules<br />*  Allow method rules<br />*  Request header rules<br />*  Response header rules<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists all of the rules from all of the rule sets associated with the specified listener. The response organizes&lt;br /&gt;the rules in the following order:&lt;br /&gt;&lt;br /&gt;*  Access control rules&lt;br /&gt;*  Allow method rules&lt;br /&gt;*  Request header rules&lt;br /&gt;*  Response header rules&lt;br /&gt;
+Lists all of the rules from all of the rule sets associated with the specified listener. The response organizes<br />the rules in the following order:<br /><br />*  Access control rules<br />*  Allow method rules<br />*  Request header rules<br />*  Response header rules<br />
 
 ```sql
 SELECT

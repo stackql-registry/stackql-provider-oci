@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="get">
 
-Specifies the volume that the volume backup policy is assigned to.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and custom backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;
+Specifies the volume that the volume backup policy is assigned to.<br /><br />For more information about Oracle defined backup policies and custom backup policies,<br />see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).<br />
 
 <table>
 <thead>
@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-assetId"><code>assetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the volume backup policy assignment for the specified volume. The&lt;br /&gt;`assetId` query parameter is required, and the returned list will contain at most&lt;br /&gt;one item, since volume can only have one volume backup policy assigned at a time.&lt;br /&gt;</td>
+    <td>Gets the volume backup policy assignment for the specified volume. The<br />`assetId` query parameter is required, and the returned list will contain at most<br />one item, since volume can only have one volume backup policy assigned at a time.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +147,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the volume backup policy assignment for the specified volume. The&lt;br /&gt;`assetId` query parameter is required, and the returned list will contain at most&lt;br /&gt;one item, since volume can only have one volume backup policy assigned at a time.&lt;br /&gt;
+Gets the volume backup policy assignment for the specified volume. The<br />`assetId` query parameter is required, and the returned list will contain at most<br />one item, since volume can only have one volume backup policy assigned at a time.<br />
 
 ```sql
 SELECT

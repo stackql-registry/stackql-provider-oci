@@ -70,7 +70,7 @@ A Response containing a single view object.
 <tr>
     <td><CopyableCode code="displayName" /></td>
     <td><code>string</code></td>
-    <td>The display name of the view.  (x-default-description: This field will be set to a value in the format "dnsview&lt;currentTimestampUTC&gt;" where currentTimestampUTC&lt;br /&gt;is in ISO 8601 basic format "yyyyMMddHHmmss".&lt;br /&gt;)</td>
+    <td>The display name of the view.  (x-default-description: This field will be set to a value in the format "dnsview&lt;currentTimestampUTC&gt;" where currentTimestampUTC<br />is in ISO 8601 basic format "yyyyMMddHHmmss".<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="freeformTags" /></td>
@@ -107,7 +107,7 @@ A Response containing a single view object.
 </TabItem>
 <TabItem value="list">
 
-An OCI DNS view.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An OCI DNS view.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -136,7 +136,7 @@ An OCI DNS view.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you 
 <tr>
     <td><CopyableCode code="displayName" /></td>
     <td><code>string</code></td>
-    <td>The display name of the view.  (x-default-description: This field will be set to a value in the format "dnsview&lt;currentTimestampUTC&gt;" where currentTimestampUTC&lt;br /&gt;is in ISO 8601 basic format "yyyyMMddHHmmss".&lt;br /&gt;)</td>
+    <td>The display name of the view.  (x-default-description: This field will be set to a value in the format "dnsview&lt;currentTimestampUTC&gt;" where currentTimestampUTC<br />is in ISO 8601 basic format "yyyyMMddHHmmss".<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="freeformTags" /></td>
@@ -193,42 +193,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about a specific view.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a&lt;br /&gt;view in the DELETED lifecycleState will result in a `404` response to be&lt;br /&gt;consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets information about a specific view.<br /><br />Note that attempting to get a<br />view in the DELETED lifecycleState will result in a `404` response to be<br />consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets a list of all views within a compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by display name, id, or lifecycle state. It can be sorted&lt;br /&gt;on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include views in the DELETED&lt;br /&gt;lifecycleState to be consistent with other operations of the API.&lt;br /&gt;</td>
+    <td>Gets a list of all views within a compartment.<br /><br />The collection can be filtered by display name, id, or lifecycle state. It can be sorted<br />on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include views in the DELETED<br />lifecycleState to be consistent with other operations of the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Creates a new view in the specified compartment.&lt;br /&gt;</td>
+    <td>Creates a new view in the specified compartment.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the specified view with your new information.&lt;br /&gt;</td>
+    <td>Updates the specified view with your new information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Deletes the specified view.&lt;br /&gt;&lt;br /&gt;Note that attempting to delete a view in the DELETED lifecycleState will result in a `404`&lt;br /&gt;response to be consistent with other operations of the API. Views cannot be&lt;br /&gt;deleted if they are referenced by non-deleted zones or resolvers.&lt;br /&gt;Protected views cannot be deleted.&lt;br /&gt;</td>
+    <td>Deletes the specified view.<br /><br />Note that attempting to delete a view in the DELETED lifecycleState will result in a `404`<br />response to be consistent with other operations of the API. Views cannot be<br />deleted if they are referenced by non-deleted zones or resolvers.<br />Protected views cannot be deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Moves a view into a different compartment.&lt;br /&gt;&lt;br /&gt;To change the compartment of a protected view, change the compartment of its corresponding resolver.&lt;br /&gt;</td>
+    <td>Moves a view into a different compartment.<br /><br />To change the compartment of a protected view, change the compartment of its corresponding resolver.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -345,7 +345,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about a specific view.&lt;br /&gt;&lt;br /&gt;Note that attempting to get a&lt;br /&gt;view in the DELETED lifecycleState will result in a `404` response to be&lt;br /&gt;consistent with other operations of the API.&lt;br /&gt;
+Gets information about a specific view.<br /><br />Note that attempting to get a<br />view in the DELETED lifecycleState will result in a `404` response to be<br />consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -371,7 +371,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all views within a compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by display name, id, or lifecycle state. It can be sorted&lt;br /&gt;on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include views in the DELETED&lt;br /&gt;lifecycleState to be consistent with other operations of the API.&lt;br /&gt;
+Gets a list of all views within a compartment.<br /><br />The collection can be filtered by display name, id, or lifecycle state. It can be sorted<br />on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState<br />query parameter is provided, the collection does not include views in the DELETED<br />lifecycleState to be consistent with other operations of the API.<br />
 
 ```sql
 SELECT
@@ -414,7 +414,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="create">
 
-Creates a new view in the specified compartment.&lt;br /&gt;
+Creates a new view in the specified compartment.<br />
 
 ```sql
 INSERT INTO oci.dns.views (
@@ -496,20 +496,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified view with your new information.&lt;br /&gt;
+Updates the specified view with your new information.<br />
 
 ```sql
-UPDATE oci.dns.views
+REPLACE oci.dns.views
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -547,7 +547,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes the specified view.&lt;br /&gt;&lt;br /&gt;Note that attempting to delete a view in the DELETED lifecycleState will result in a `404`&lt;br /&gt;response to be consistent with other operations of the API. Views cannot be&lt;br /&gt;deleted if they are referenced by non-deleted zones or resolvers.&lt;br /&gt;Protected views cannot be deleted.&lt;br /&gt;
+Deletes the specified view.<br /><br />Note that attempting to delete a view in the DELETED lifecycleState will result in a `404`<br />response to be consistent with other operations of the API. Views cannot be<br />deleted if they are referenced by non-deleted zones or resolvers.<br />Protected views cannot be deleted.<br />
 
 ```sql
 DELETE FROM oci.dns.views
@@ -573,7 +573,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="change_compartment">
 
-Moves a view into a different compartment.&lt;br /&gt;&lt;br /&gt;To change the compartment of a protected view, change the compartment of its corresponding resolver.&lt;br /&gt;
+Moves a view into a different compartment.<br /><br />To change the compartment of a protected view, change the compartment of its corresponding resolver.<br />
 
 ```sql
 EXEC oci.dns.views.change_compartment 

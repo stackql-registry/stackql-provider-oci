@@ -117,7 +117,7 @@ The policy was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A document that specifies the type of access a group has to the resources in a compartment. For information about&lt;br /&gt;policies and other IAM Service components, see&lt;br /&gt;&#91;Overview of IAM&#93;(/Content/Identity/getstarted/identity-domains.htm). If you're new to policies, see&lt;br /&gt;&#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;The word "policy" is used by people in different ways:&lt;br /&gt;&lt;br /&gt;  * An individual statement written in the policy language&lt;br /&gt;  * A collection of statements in a single, named "policy" document (which has an Oracle Cloud ID (OCID) assigned to it)&lt;br /&gt;  * The overall body of policies your organization uses to control access to resources&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values&lt;br /&gt;using the API.&lt;br /&gt;
+A document that specifies the type of access a group has to the resources in a compartment. For information about<br />policies and other IAM Service components, see<br />&#91;Overview of IAM&#93;(/Content/Identity/getstarted/identity-domains.htm). If you're new to policies, see<br />&#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br /><br />The word "policy" is used by people in different ways:<br /><br />  * An individual statement written in the policy language<br />  * A collection of statements in a single, named "policy" document (which has an Oracle Cloud ID (OCID) assigned to it)<br />  * The overall body of policies your organization uses to control access to resources<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values<br />using the API.<br />
 
 <table>
 <thead>
@@ -220,21 +220,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the policies in the specified compartment (either the tenancy or another of your compartments).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;&lt;br /&gt;To determine which policies apply to a particular group or compartment, you must view the individual&lt;br /&gt;statements inside all your policies. There isn't a way to automatically obtain that information via the API.&lt;br /&gt;</td>
+    <td>Lists the policies in the specified compartment (either the tenancy or another of your compartments).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /><br />To determine which policies apply to a particular group or compartment, you must view the individual<br />statements inside all your policies. There isn't a way to automatically obtain that information via the API.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-statements"><code>statements</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new policy in the specified compartment (either the tenancy or another of your compartments).&lt;br /&gt;If you're new to policies, see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *name* for the policy, which must be unique across all policies in your tenancy&lt;br /&gt;and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the policy (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdatePolicy&#93;(#/en/identity/20160918/Policy/UpdatePolicy).&lt;br /&gt;&lt;br /&gt;You must specify one or more policy statements in the statements array. For information about writing&lt;br /&gt;policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm) and&lt;br /&gt;&#91;Common Policies&#93;(/Content/Identity/policiescommon/commonpolicies.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;New policies take effect typically within 10 seconds.&lt;br /&gt;</td>
+    <td>Creates a new policy in the specified compartment (either the tenancy or another of your compartments).<br />If you're new to policies, see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br /><br />You must specify a *name* for the policy, which must be unique across all policies in your tenancy<br />and cannot be changed.<br /><br />You must also specify a *description* for the policy (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdatePolicy&#93;(#/en/identity/20160918/Policy/UpdatePolicy).<br /><br />You must specify one or more policy statements in the statements array. For information about writing<br />policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm) and<br />&#91;Common Policies&#93;(/Content/Identity/policiescommon/commonpolicies.htm).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />New policies take effect typically within 10 seconds.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Updates the specified policy. You can update the description or the policy statements themselves.&lt;br /&gt;&lt;br /&gt;Policy changes take effect typically within 10 seconds.&lt;br /&gt;</td>
+    <td>Updates the specified policy. You can update the description or the policy statements themselves.<br /><br />Policy changes take effect typically within 10 seconds.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -248,14 +248,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Add a resource lock to a tag namespace.&lt;br /&gt;</td>
+    <td>Add a resource lock to a tag namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_policy_lock"><CopyableCode code="remove_policy_lock" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Remove a resource lock to a policy&lt;br /&gt;</td>
+    <td>Remove a resource lock to a policy<br /></td>
 </tr>
 </tbody>
 </table>
@@ -376,7 +376,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the policies in the specified compartment (either the tenancy or another of your compartments).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;&lt;br /&gt;To determine which policies apply to a particular group or compartment, you must view the individual&lt;br /&gt;statements inside all your policies. There isn't a way to automatically obtain that information via the API.&lt;br /&gt;
+Lists the policies in the specified compartment (either the tenancy or another of your compartments).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /><br />To determine which policies apply to a particular group or compartment, you must view the individual<br />statements inside all your policies. There isn't a way to automatically obtain that information via the API.<br />
 
 ```sql
 SELECT
@@ -418,7 +418,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new policy in the specified compartment (either the tenancy or another of your compartments).&lt;br /&gt;If you're new to policies, see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *name* for the policy, which must be unique across all policies in your tenancy&lt;br /&gt;and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the policy (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdatePolicy&#93;(#/en/identity/20160918/Policy/UpdatePolicy).&lt;br /&gt;&lt;br /&gt;You must specify one or more policy statements in the statements array. For information about writing&lt;br /&gt;policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm) and&lt;br /&gt;&#91;Common Policies&#93;(/Content/Identity/policiescommon/commonpolicies.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;New policies take effect typically within 10 seconds.&lt;br /&gt;
+Creates a new policy in the specified compartment (either the tenancy or another of your compartments).<br />If you're new to policies, see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br /><br />You must specify a *name* for the policy, which must be unique across all policies in your tenancy<br />and cannot be changed.<br /><br />You must also specify a *description* for the policy (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with &#91;UpdatePolicy&#93;(#/en/identity/20160918/Policy/UpdatePolicy).<br /><br />You must specify one or more policy statements in the statements array. For information about writing<br />policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm) and<br />&#91;Common Policies&#93;(/Content/Identity/policiescommon/commonpolicies.htm).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the<br />object, first make sure its `lifecycleState` has changed to ACTIVE.<br /><br />New policies take effect typically within 10 seconds.<br />
 
 ```sql
 INSERT INTO oci.identity.policies (
@@ -523,20 +523,20 @@ versionDate
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified policy. You can update the description or the policy statements themselves.&lt;br /&gt;&lt;br /&gt;Policy changes take effect typically within 10 seconds.&lt;br /&gt;
+Updates the specified policy. You can update the description or the policy statements themselves.<br /><br />Policy changes take effect typically within 10 seconds.<br />
 
 ```sql
-UPDATE oci.identity.policies
+REPLACE oci.identity.policies
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',
@@ -601,7 +601,7 @@ AND isLockOverride = '{{ isLockOverride }}'
 >
 <TabItem value="add_policy_lock">
 
-Add a resource lock to a tag namespace.&lt;br /&gt;
+Add a resource lock to a tag namespace.<br />
 
 ```sql
 EXEC oci.identity.policies.add_policy_lock 
@@ -621,7 +621,7 @@ EXEC oci.identity.policies.add_policy_lock
 </TabItem>
 <TabItem value="remove_policy_lock">
 
-Remove a resource lock to a policy&lt;br /&gt;
+Remove a resource lock to a policy<br />
 
 ```sql
 EXEC oci.identity.policies.remove_policy_lock 

@@ -112,7 +112,7 @@ The application virtual IP (VIP) address details.
 </TabItem>
 <TabItem value="list">
 
-Details of an application virtual IP (VIP) address.&lt;br /&gt;
+Details of an application virtual IP (VIP) address.<br />
 
 <table>
 <thead>
@@ -210,21 +210,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-cloudVmClusterId"><code>cloudVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Gets a list of application virtual IP (VIP) addresses on a cloud VM cluster.&lt;br /&gt;</td>
+    <td>Gets a list of application virtual IP (VIP) addresses on a cloud VM cluster.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-hostnameLabel"><code>hostnameLabel</code></a>, <a href="#parameter-cloudVmClusterId"><code>cloudVmClusterId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new application virtual IP (VIP) address in the specified cloud VM cluster based on the request parameters you provide.&lt;br /&gt;</td>
+    <td>Creates a new application virtual IP (VIP) address in the specified cloud VM cluster based on the request parameters you provide.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-applicationVipId"><code>applicationVipId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes and deregisters the specified application virtual IP (VIP) address.&lt;br /&gt;</td>
+    <td>Deletes and deregisters the specified application virtual IP (VIP) address.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -340,7 +340,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of application virtual IP (VIP) addresses on a cloud VM cluster.&lt;br /&gt;
+Gets a list of application virtual IP (VIP) addresses on a cloud VM cluster.<br />
 
 ```sql
 SELECT
@@ -382,7 +382,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new application virtual IP (VIP) address in the specified cloud VM cluster based on the request parameters you provide.&lt;br /&gt;
+Creates a new application virtual IP (VIP) address in the specified cloud VM cluster based on the request parameters you provide.<br />
 
 ```sql
 INSERT INTO oci.database.application_vips (
@@ -471,7 +471,7 @@ timeAssigned
 >
 <TabItem value="delete">
 
-Deletes and deregisters the specified application virtual IP (VIP) address.&lt;br /&gt;
+Deletes and deregisters the specified application virtual IP (VIP) address.<br />
 
 ```sql
 DELETE FROM oci.database.application_vips

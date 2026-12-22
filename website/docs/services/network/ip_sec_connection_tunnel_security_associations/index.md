@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A summary of the IPSec tunnel security association details.&lt;br /&gt;
+A summary of the IPSec tunnel security association details.<br />
 
 <table>
 <thead>
@@ -101,7 +101,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the tunnel security associations information for the specified IPSec tunnel ID.&lt;br /&gt;</td>
+    <td>Lists the tunnel security associations information for the specified IPSec tunnel ID.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -157,7 +157,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the tunnel security associations information for the specified IPSec tunnel ID.&lt;br /&gt;
+Lists the tunnel security associations information for the specified IPSec tunnel ID.<br />
 
 ```sql
 SELECT

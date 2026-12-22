@@ -193,35 +193,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-steeringPolicyAttachmentId"><code>steeringPolicyAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about the specified steering policy attachment.&lt;br /&gt;</td>
+    <td>Gets information about the specified steering policy attachment.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-zoneId"><code>zoneId</code></a>, <a href="#parameter-domain"><code>domain</code></a>, <a href="#parameter-domainContains"><code>domainContains</code></a>, <a href="#parameter-timeCreatedGreaterThanOrEqualTo"><code>timeCreatedGreaterThanOrEqualTo</code></a>, <a href="#parameter-timeCreatedLessThan"><code>timeCreatedLessThan</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Lists the steering policy attachments in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the steering policy attachments in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-zoneId"><code>zoneId</code></a>, <a href="#parameter-domainName"><code>domainName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Creates a new attachment between a steering policy and a domain, giving the&lt;br /&gt;policy permission to answer queries for the specified domain. A steering policy must&lt;br /&gt;be attached to a domain for the policy to answer DNS queries for that domain.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, the attachment is automatically placed&lt;br /&gt;into the same compartment as the domain's zone.&lt;br /&gt;&lt;br /&gt;Attachments cannot be created for private zones.&lt;br /&gt;</td>
+    <td>Creates a new attachment between a steering policy and a domain, giving the<br />policy permission to answer queries for the specified domain. A steering policy must<br />be attached to a domain for the policy to answer DNS queries for that domain.<br /><br />For the purposes of access control, the attachment is automatically placed<br />into the same compartment as the domain's zone.<br /><br />Attachments cannot be created for private zones.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-steeringPolicyAttachmentId"><code>steeringPolicyAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the specified steering policy attachment with your new information.&lt;br /&gt;</td>
+    <td>Updates the specified steering policy attachment with your new information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-steeringPolicyAttachmentId"><code>steeringPolicyAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Deletes the specified steering policy attachment.&lt;br /&gt;A `204` response indicates that the delete has been successful.&lt;br /&gt;</td>
+    <td>Deletes the specified steering policy attachment.<br />A `204` response indicates that the delete has been successful.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -368,7 +368,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified steering policy attachment.&lt;br /&gt;
+Gets information about the specified steering policy attachment.<br />
 
 ```sql
 SELECT
@@ -394,7 +394,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the steering policy attachments in the specified compartment.&lt;br /&gt;
+Lists the steering policy attachments in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -443,7 +443,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="create">
 
-Creates a new attachment between a steering policy and a domain, giving the&lt;br /&gt;policy permission to answer queries for the specified domain. A steering policy must&lt;br /&gt;be attached to a domain for the policy to answer DNS queries for that domain.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, the attachment is automatically placed&lt;br /&gt;into the same compartment as the domain's zone.&lt;br /&gt;&lt;br /&gt;Attachments cannot be created for private zones.&lt;br /&gt;
+Creates a new attachment between a steering policy and a domain, giving the<br />policy permission to answer queries for the specified domain. A steering policy must<br />be attached to a domain for the policy to answer DNS queries for that domain.<br /><br />For the purposes of access control, the attachment is automatically placed<br />into the same compartment as the domain's zone.<br /><br />Attachments cannot be created for private zones.<br />
 
 ```sql
 INSERT INTO oci.dns.steering_policy_attachments (
@@ -523,20 +523,20 @@ zoneId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified steering policy attachment with your new information.&lt;br /&gt;
+Updates the specified steering policy attachment with your new information.<br />
 
 ```sql
-UPDATE oci.dns.steering_policy_attachments
+REPLACE oci.dns.steering_policy_attachments
 SET 
 displayName = '{{ displayName }}'
 WHERE 
@@ -572,7 +572,7 @@ zoneId;
 >
 <TabItem value="delete">
 
-Deletes the specified steering policy attachment.&lt;br /&gt;A `204` response indicates that the delete has been successful.&lt;br /&gt;
+Deletes the specified steering policy attachment.<br />A `204` response indicates that the delete has been successful.<br />
 
 ```sql
 DELETE FROM oci.dns.steering_policy_attachments

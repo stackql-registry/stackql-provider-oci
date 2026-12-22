@@ -117,7 +117,7 @@ The database upgrade history.
 </TabItem>
 <TabItem value="list">
 
-The Database service supports the upgrade history of databases.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+The Database service supports the upgrade history of databases.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about access control and compartments, see<br />&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -213,14 +213,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-upgradeHistoryEntryId"><code>upgradeHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>gets the upgrade history for a specified database.&lt;br /&gt;</td>
+    <td>gets the upgrade history for a specified database.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-upgradeAction"><code>upgradeAction</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the upgrade history for a specified database in a bare metal or virtual machine DB system.&lt;br /&gt;</td>
+    <td>Gets the upgrade history for a specified database in a bare metal or virtual machine DB system.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -302,7 +302,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-gets the upgrade history for a specified database.&lt;br /&gt;
+gets the upgrade history for a specified database.<br />
 
 ```sql
 SELECT
@@ -328,7 +328,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets the upgrade history for a specified database in a bare metal or virtual machine DB system.&lt;br /&gt;
+Gets the upgrade history for a specified database in a bare metal or virtual machine DB system.<br />
 
 ```sql
 SELECT

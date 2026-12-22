@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-if-none-match"><code>if-none-match</code></a></td>
-    <td>Creates or replaces the object lifecycle policy for the bucket.&lt;br /&gt;</td>
+    <td>Creates or replaces the object lifecycle policy for the bucket.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -116,7 +116,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="put_object_lifecycle_policy">
 
-Creates or replaces the object lifecycle policy for the bucket.&lt;br /&gt;
+Creates or replaces the object lifecycle policy for the bucket.<br />
 
 ```sql
 EXEC oci.object_storage.ls.put_object_lifecycle_policy 

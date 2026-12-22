@@ -310,8 +310,8 @@ The following methods are available for this resource:
     <td>Create a new virtual node pool.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-virtualNodePoolId"><code>virtualNodePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update the details of a virtual node pool.</td>
@@ -650,20 +650,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update the details of a virtual node pool.
 
 ```sql
-UPDATE oci.container_engine.virtual_node_pools
+REPLACE oci.container_engine.virtual_node_pools
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

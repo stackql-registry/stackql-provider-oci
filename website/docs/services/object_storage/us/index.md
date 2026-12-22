@@ -55,14 +55,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-uploadId"><code>uploadId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Aborts an in-progress multipart upload and deletes all parts that have been uploaded.&lt;br /&gt;</td>
+    <td>Aborts an in-progress multipart upload and deletes all parts that have been uploaded.<br /></td>
 </tr>
 <tr>
     <td><a href="#commit_multipart_upload"><CopyableCode code="commit_multipart_upload" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-uploadId"><code>uploadId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-partsToCommit"><code>partsToCommit</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-if-none-match"><code>if-none-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Commits a multipart upload, which involves checking part numbers and entity tags (ETags) of the parts, to create an aggregate object.&lt;br /&gt;</td>
+    <td>Commits a multipart upload, which involves checking part numbers and entity tags (ETags) of the parts, to create an aggregate object.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -134,7 +134,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="abort_multipart_upload">
 
-Aborts an in-progress multipart upload and deletes all parts that have been uploaded.&lt;br /&gt;
+Aborts an in-progress multipart upload and deletes all parts that have been uploaded.<br />
 
 ```sql
 EXEC oci.object_storage.us.abort_multipart_upload 
@@ -149,7 +149,7 @@ EXEC oci.object_storage.us.abort_multipart_upload
 </TabItem>
 <TabItem value="commit_multipart_upload">
 
-Commits a multipart upload, which involves checking part numbers and entity tags (ETags) of the parts, to create an aggregate object.&lt;br /&gt;
+Commits a multipart upload, which involves checking part numbers and entity tags (ETags) of the parts, to create an aggregate object.<br />
 
 ```sql
 EXEC oci.object_storage.us.commit_multipart_upload 

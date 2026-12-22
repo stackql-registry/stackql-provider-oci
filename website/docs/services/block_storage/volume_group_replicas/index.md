@@ -117,7 +117,7 @@ The volume group replica was retrieved.
 </TabItem>
 <TabItem value="list">
 
-An asynchronous replica of a volume group that can then be used to create a new volume group&lt;br /&gt;or recover a volume group. For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+An asynchronous replica of a volume group that can then be used to create a new volume group<br />or recover a volume group. For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -220,7 +220,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the volume group replicas in the specified compartment. You can filter the results by volume group.&lt;br /&gt;For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).&lt;br /&gt;</td>
+    <td>Lists the volume group replicas in the specified compartment. You can filter the results by volume group.<br />For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -326,7 +326,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the volume group replicas in the specified compartment. You can filter the results by volume group.&lt;br /&gt;For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).&lt;br /&gt;
+Lists the volume group replicas in the specified compartment. You can filter the results by volume group.<br />For more information, see &#91;Volume Group Replication&#93;(/iaas/Content/Block/Concepts/volumegroupreplication.htm).<br />
 
 ```sql
 SELECT

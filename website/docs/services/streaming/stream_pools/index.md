@@ -220,21 +220,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Starts the provisioning of a new stream pool.&lt;br /&gt;To track the progress of the provisioning, you can periodically call GetStreamPool.&lt;br /&gt;In the response, the `lifecycleState` parameter of the object tells you its current state.&lt;br /&gt;</td>
+    <td>Starts the provisioning of a new stream pool.<br />To track the progress of the provisioning, you can periodically call GetStreamPool.<br />In the response, the `lifecycleState` parameter of the object tells you its current state.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-streamPoolId"><code>streamPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified stream pool.&lt;br /&gt;</td>
+    <td>Updates the specified stream pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-streamPoolId"><code>streamPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a stream pool. All containing streams will also be deleted.&lt;br /&gt;The default stream pool of a compartment cannot be deleted.&lt;br /&gt;</td>
+    <td>Deletes a stream pool. All containing streams will also be deleted.<br />The default stream pool of a compartment cannot be deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
@@ -406,7 +406,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Starts the provisioning of a new stream pool.&lt;br /&gt;To track the progress of the provisioning, you can periodically call GetStreamPool.&lt;br /&gt;In the response, the `lifecycleState` parameter of the object tells you its current state.&lt;br /&gt;
+Starts the provisioning of a new stream pool.<br />To track the progress of the provisioning, you can periodically call GetStreamPool.<br />In the response, the `lifecycleState` parameter of the object tells you its current state.<br />
 
 ```sql
 INSERT INTO oci.streaming.stream_pools (
@@ -521,20 +521,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified stream pool.&lt;br /&gt;
+Updates the specified stream pool.<br />
 
 ```sql
-UPDATE oci.streaming.stream_pools
+REPLACE oci.streaming.stream_pools
 SET 
 customEncryptionKeyDetails = '{{ customEncryptionKeyDetails }}',
 definedTags = '{{ definedTags }}',
@@ -577,7 +577,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes a stream pool. All containing streams will also be deleted.&lt;br /&gt;The default stream pool of a compartment cannot be deleted.&lt;br /&gt;
+Deletes a stream pool. All containing streams will also be deleted.<br />The default stream pool of a compartment cannot be deleted.<br />
 
 ```sql
 DELETE FROM oci.streaming.stream_pools

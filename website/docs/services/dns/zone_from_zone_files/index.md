@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a></td>
-    <td>Creates a new zone from a zone file in the specified compartment. Not supported for private zones.&lt;br /&gt;</td>
+    <td>Creates a new zone from a zone file in the specified compartment. Not supported for private zones.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -117,7 +117,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="create">
 
-Creates a new zone from a zone file in the specified compartment. Not supported for private zones.&lt;br /&gt;
+Creates a new zone from a zone file in the specified compartment. Not supported for private zones.<br />
 
 ```sql
 INSERT INTO oci.dns.zone_from_zone_files (

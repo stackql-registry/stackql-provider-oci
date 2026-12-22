@@ -127,7 +127,7 @@ The volume group's information has been retrieved.
 </TabItem>
 <TabItem value="list">
 
-Specifies a volume group which is a collection of&lt;br /&gt;volumes. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+Specifies a volume group which is a collection of<br />volumes. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -240,35 +240,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the volume groups in the specified compartment and availability domain.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Lists the volume groups in the specified compartment and availability domain.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-sourceDetails"><code>sourceDetails</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new volume group in the specified compartment.&lt;br /&gt;A volume group is a collection of volumes and may be created from a list of volumes, cloning an existing&lt;br /&gt;volume group, or by restoring a volume group backup.&lt;br /&gt;You may optionally specify a *display name* for the volume group, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Creates a new volume group in the specified compartment.<br />A volume group is a collection of volumes and may be created from a list of volumes, cloning an existing<br />volume group, or by restoring a volume group backup.<br />You may optionally specify a *display name* for the volume group, which is simply a friendly name or<br />description. It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-preserveVolumeReplica"><code>preserveVolumeReplica</code></a></td>
-    <td>Updates the set of volumes in a volume group along with the display name. Use this operation&lt;br /&gt;to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the&lt;br /&gt;volume group. If the volume ID is not specified in the call, it will be removed from the volume group.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Updates the set of volumes in a volume group along with the display name. Use this operation<br />to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the<br />volume group. If the volume ID is not specified in the call, it will be removed from the volume group.<br />Avoid entering confidential information.<br /><br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified volume group. Individual volumes are not deleted, only the volume group is deleted.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified volume group. Individual volumes are not deleted, only the volume group is deleted.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a volume group into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a volume group into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -396,7 +396,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the volume groups in the specified compartment and availability domain.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Lists the volume groups in the specified compartment and availability domain.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 SELECT
@@ -441,7 +441,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new volume group in the specified compartment.&lt;br /&gt;A volume group is a collection of volumes and may be created from a list of volumes, cloning an existing&lt;br /&gt;volume group, or by restoring a volume group backup.&lt;br /&gt;You may optionally specify a *display name* for the volume group, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Creates a new volume group in the specified compartment.<br />A volume group is a collection of volumes and may be created from a list of volumes, cloning an existing<br />volume group, or by restoring a volume group backup.<br />You may optionally specify a *display name* for the volume group, which is simply a friendly name or<br />description. It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 INSERT INTO oci.block_storage.volume_groups (
@@ -551,20 +551,20 @@ volumeIds
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the set of volumes in a volume group along with the display name. Use this operation&lt;br /&gt;to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the&lt;br /&gt;volume group. If the volume ID is not specified in the call, it will be removed from the volume group.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Updates the set of volumes in a volume group along with the display name. Use this operation<br />to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the<br />volume group. If the volume ID is not specified in the call, it will be removed from the volume group.<br />Avoid entering confidential information.<br /><br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
-UPDATE oci.block_storage.volume_groups
+REPLACE oci.block_storage.volume_groups
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -606,7 +606,7 @@ volumeIds;
 >
 <TabItem value="delete">
 
-Deletes the specified volume group. Individual volumes are not deleted, only the volume group is deleted.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Deletes the specified volume group. Individual volumes are not deleted, only the volume group is deleted.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 DELETE FROM oci.block_storage.volume_groups
@@ -629,7 +629,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a volume group into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a volume group into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.block_storage.volume_groups.change_compartment 

@@ -195,18 +195,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of Cost Alert Subscription in a compartment.&lt;br /&gt;</td>
+    <td>Gets a list of Cost Alert Subscription in a compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-channels"><code>channels</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new CostAlert Subscription.&lt;br /&gt;</td>
+    <td>Creates a new CostAlert Subscription.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-costAlertSubscriptionId"><code>costAlertSubscriptionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update a CostAlertSubscription identified by the OCID.</td>
@@ -333,7 +333,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of Cost Alert Subscription in a compartment.&lt;br /&gt;
+Gets a list of Cost Alert Subscription in a compartment.<br />
 
 ```sql
 SELECT
@@ -371,7 +371,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new CostAlert Subscription.&lt;br /&gt;
+Creates a new CostAlert Subscription.<br />
 
 ```sql
 INSERT INTO oci.budgets.cost_alert_subscriptions (
@@ -474,20 +474,20 @@ type
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update a CostAlertSubscription identified by the OCID.
 
 ```sql
-UPDATE oci.budgets.cost_alert_subscriptions
+REPLACE oci.budgets.cost_alert_subscriptions
 SET 
 channels = '{{ channels }}',
 definedTags = '{{ definedTags }}',

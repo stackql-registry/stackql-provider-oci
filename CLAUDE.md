@@ -107,9 +107,10 @@ Decided from the endpoint inventory (23 services): the kms/vault/secrets family 
 | GET collection (`compartmentId`, `limit`/`page`) | `SELECT` | `<resource>.list` (bare arrays wrapped by normalize) |
 | GET single | `SELECT` | `<resource>.get` |
 | POST create (work-request returning) | `INSERT` | `<resource>.create`, work request projected per the header finding |
-| PUT update | `UPDATE` | `<resource>.update` - OCI PUTs take update details objects (partial semantics); confirm per service and record |
+| PUT update (`Update<Noun>` over PUT) | `REPLACE` | `<resource>.replace` - fleet rule (2026-12-22): a PUT that modifies a resource's properties is REPLACE, a PATCH is UPDATE; OCI PUTs still take update details objects with partial semantics on the wire (NOTES.md #6) |
+| POST update (`UpdateBucket` is a POST) | `UPDATE` | `<resource>.update` |
 | DELETE | `DELETE` | `<resource>.delete` |
-| POST actions (instance action, ADB start/stop, bucket reencrypt) | `EXEC` | `<resource>.<action>` |
+| POST actions (instance action, ADB start/stop, bucket reencrypt) | `EXEC` | `<resource>.<action>` - EXEC is reserved for lifecycle and action operations, whatever the HTTP method |
 | object data plane (get/put object bodies) | skipped | streaming, reason-coded; object metadata/list in scope |
 
 Resource names are plural snake_case (`instances`, `vcns`, `autonomous_databases`, `compartments`), consistent with the sibling builds. The script validates: every generator-relevant operation in tier-1 services mapped or explicitly skipped with a reason code, method names unique per resource, overloaded SQL verbs have unique required-parameter signatures. Fail without writing on any violation.
@@ -140,7 +141,7 @@ Same four layers as the k8s repo, in order:
 
 1. **Offline validation** - local file registry, `SHOW SERVICES/RESOURCES/METHODS`, `DESCRIBE EXTENDED` on representative resources (`oci.identity.compartments`, `oci.compute.instances`, `oci.usage.usage_summaries`)
 2. **Meta-route tests** - `npm run start-server` / `npm run test-meta-routes -- oci --verbose` / `npm run stop-server`
-3. **Integration tests** - `tests/integration/mock_oci_server.mjs` (multi-endpoint aware) serving real wire shapes, asserting the `Authorization: Signature ...` header form and, on POSTs, `x-content-sha256`; row-level assertions per archetype: bare-array wrapping, `compartmentId` scoping, `opc-next-page` traversal per the finding, a VCN `INSERT`/`UPDATE`/`DELETE` lifecycle with work-request projection, an instance-action `EXEC`, and both auth config variants
+3. **Integration tests** - `tests/integration/mock_oci_server.mjs` (multi-endpoint aware) serving real wire shapes, asserting the `Authorization: Signature ...` header form and, on POSTs, `x-content-sha256`; row-level assertions per archetype: bare-array wrapping, `compartmentId` scoping, `opc-next-page` traversal per the finding, a VCN `INSERT`/`REPLACE`/`DELETE` lifecycle with work-request projection, an instance-action `EXEC`, and both auth config variants
 4. **Smoke tests** - `tests/smoke_test.py` (pystackql) against a real tenancy: read smokes across identity/compute/network/usage plus a disposable write lifecycle built entirely from **Always Free** resources (a VCN with subnets, an Always Free-shape compute instance where capacity allows, an object storage bucket), `stackql-smoke-<stamp>` naming with freeform tags for sweeping, breadcrumbs swept first; `--registry public` variant doubles as post-publish verification
 
 An OCI Always Free tenancy is the live test target - the free tier makes the smoke economics closer to hetzner than to snowflake. Always Free capacity for compute shapes is regionally contended; the instance lifecycle degrades gracefully to skip-with-notice when capacity is unavailable. Never run tests against a production tenancy.

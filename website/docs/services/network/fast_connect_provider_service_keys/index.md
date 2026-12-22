@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-providerServiceId"><code>providerServiceId</code></a>, <a href="#parameter-providerServiceKeyName"><code>providerServiceKeyName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified provider service key's information. Use this operation to validate a&lt;br /&gt;provider service key. An invalid key returns a 404 error.&lt;br /&gt;</td>
+    <td>Gets the specified provider service key's information. Use this operation to validate a<br />provider service key. An invalid key returns a 404 error.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified provider service key's information. Use this operation to validate a&lt;br /&gt;provider service key. An invalid key returns a 404 error.&lt;br /&gt;
+Gets the specified provider service key's information. Use this operation to validate a<br />provider service key. An invalid key returns a 404 error.<br />
 
 ```sql
 SELECT

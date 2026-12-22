@@ -79,7 +79,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Each Oracle Cloud Infrastructure tenant is assigned one unique and uneditable Object Storage namespace. The namespace&lt;br /&gt;is a system-generated string assigned during account creation. For some older tenancies, the namespace string may be&lt;br /&gt;the tenancy name in all lower-case letters. You cannot edit a namespace.&lt;br /&gt;&lt;br /&gt;GetNamespace returns the name of the Object Storage namespace for the user making the request.&lt;br /&gt;If an optional compartmentId query parameter is provided, GetNamespace returns the namespace name of the corresponding&lt;br /&gt;tenancy, provided the user has access to it.&lt;br /&gt;</td>
+    <td>Each Oracle Cloud Infrastructure tenant is assigned one unique and uneditable Object Storage namespace. The namespace<br />is a system-generated string assigned during account creation. For some older tenancies, the namespace string may be<br />the tenancy name in all lower-case letters. You cannot edit a namespace.<br /><br />GetNamespace returns the name of the Object Storage namespace for the user making the request.<br />If an optional compartmentId query parameter is provided, GetNamespace returns the namespace name of the corresponding<br />tenancy, provided the user has access to it.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -125,7 +125,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Each Oracle Cloud Infrastructure tenant is assigned one unique and uneditable Object Storage namespace. The namespace&lt;br /&gt;is a system-generated string assigned during account creation. For some older tenancies, the namespace string may be&lt;br /&gt;the tenancy name in all lower-case letters. You cannot edit a namespace.&lt;br /&gt;&lt;br /&gt;GetNamespace returns the name of the Object Storage namespace for the user making the request.&lt;br /&gt;If an optional compartmentId query parameter is provided, GetNamespace returns the namespace name of the corresponding&lt;br /&gt;tenancy, provided the user has access to it.&lt;br /&gt;
+Each Oracle Cloud Infrastructure tenant is assigned one unique and uneditable Object Storage namespace. The namespace<br />is a system-generated string assigned during account creation. For some older tenancies, the namespace string may be<br />the tenancy name in all lower-case letters. You cannot edit a namespace.<br /><br />GetNamespace returns the name of the Object Storage namespace for the user making the request.<br />If an optional compartmentId query parameter is provided, GetNamespace returns the namespace name of the corresponding<br />tenancy, provided the user has access to it.<br />
 
 ```sql
 SELECT

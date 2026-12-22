@@ -106,7 +106,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the identified error for the specified IPSec tunnel ID.&lt;br /&gt;</td>
+    <td>Gets the identified error for the specified IPSec tunnel ID.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -152,7 +152,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the identified error for the specified IPSec tunnel ID.&lt;br /&gt;
+Gets the identified error for the specified IPSec tunnel ID.<br />
 
 ```sql
 SELECT

@@ -101,7 +101,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-targetResourceId"><code>targetResourceId</code></a>, <a href="#parameter-targetResourceType"><code>targetResourceType</code></a>, <a href="#parameter-maintenanceType"><code>maintenanceType</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-maintenanceSubtype"><code>maintenanceSubtype</code></a></td>
-    <td>Gets a list of the maintenance run histories in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the maintenance run histories in the specified compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets a list of the maintenance run histories in the specified compartment.&lt;br /&gt;
+Gets a list of the maintenance run histories in the specified compartment.<br />
 
 ```sql
 SELECT

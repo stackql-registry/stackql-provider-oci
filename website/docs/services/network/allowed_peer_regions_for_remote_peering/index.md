@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Details about a region that supports remote VCN peering. For more&lt;br /&gt;information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;
+Details about a region that supports remote VCN peering. For more<br />information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br />
 
 <table>
 <thead>
@@ -81,7 +81,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the regions that support remote VCN peering (which is peering across regions).&lt;br /&gt;For more information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;</td>
+    <td>Lists the regions that support remote VCN peering (which is peering across regions).<br />For more information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -117,7 +117,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the regions that support remote VCN peering (which is peering across regions).&lt;br /&gt;For more information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).&lt;br /&gt;
+Lists the regions that support remote VCN peering (which is peering across regions).<br />For more information, see &#91;VCN Peering&#93;(/iaas/Content/Network/Tasks/VCNpeering.htm).<br />
 
 ```sql
 SELECT

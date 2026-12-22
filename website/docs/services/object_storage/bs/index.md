@@ -62,42 +62,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-sourceObjectName"><code>sourceObjectName</code></a>, <a href="#parameter-destinationRegion"><code>destinationRegion</code></a>, <a href="#parameter-destinationNamespace"><code>destinationNamespace</code></a>, <a href="#parameter-destinationBucket"><code>destinationBucket</code></a>, <a href="#parameter-destinationObjectName"><code>destinationObjectName</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-opc-sse-customer-algorithm"><code>opc-sse-customer-algorithm</code></a>, <a href="#parameter-opc-sse-customer-key"><code>opc-sse-customer-key</code></a>, <a href="#parameter-opc-sse-customer-key-sha256"><code>opc-sse-customer-key-sha256</code></a>, <a href="#parameter-opc-source-sse-customer-algorithm"><code>opc-source-sse-customer-algorithm</code></a>, <a href="#parameter-opc-source-sse-customer-key"><code>opc-source-sse-customer-key</code></a>, <a href="#parameter-opc-source-sse-customer-key-sha256"><code>opc-source-sse-customer-key-sha256</code></a>, <a href="#parameter-opc-sse-kms-key-id"><code>opc-sse-kms-key-id</code></a></td>
-    <td>Creates a request to copy an object within a region or to another region.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;</td>
+    <td>Creates a request to copy an object within a region or to another region.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br /></td>
 </tr>
 <tr>
     <td><a href="#make_bucket_writable"><CopyableCode code="make_bucket_writable" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Stops replication to the destination bucket and removes the replication policy. When the replication&lt;br /&gt;policy was created, this destination bucket became read-only except for new and changed objects replicated&lt;br /&gt;automatically from the source bucket. MakeBucketWritable removes the replication policy. This bucket is no&lt;br /&gt;longer the target for replication and is now writable, allowing users to make changes to bucket contents.&lt;br /&gt;</td>
+    <td>Stops replication to the destination bucket and removes the replication policy. When the replication<br />policy was created, this destination bucket became read-only except for new and changed objects replicated<br />automatically from the source bucket. MakeBucketWritable removes the replication policy. This bucket is no<br />longer the target for replication and is now writable, allowing users to make changes to bucket contents.<br /></td>
 </tr>
 <tr>
     <td><a href="#reencrypt_bucket"><CopyableCode code="reencrypt_bucket" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-isReencryptBucketKeyOnly"><code>isReencryptBucketKeyOnly</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Re-encrypts the unique data encryption key that encrypts each object written to the bucket by using the most recent &lt;br /&gt;version of the master encryption key assigned to the bucket. (All data encryption keys are encrypted by a master &lt;br /&gt;encryption key. Master encryption keys are assigned to buckets and managed by Oracle by default, but you can assign &lt;br /&gt;a key that you created and control through the Oracle Cloud Infrastructure Key Management service.) The kmsKeyId property &lt;br /&gt;of the bucket determines which master encryption key is assigned to the bucket. If you assigned a different Key Management &lt;br /&gt;master encryption key to the bucket, you can call this API to re-encrypt all data encryption keys with the newly &lt;br /&gt;assigned key. Similarly, you might want to re-encrypt all data encryption keys if the assigned key has been rotated to &lt;br /&gt;a new key version since objects were last added to the bucket. If you call this API and there is no kmsKeyId associated &lt;br /&gt;with the bucket, the call will fail. &lt;br /&gt;Also, if you set isBucketKeyEnabled, you might want to re-encrypt all data encryption keys&lt;br /&gt;using the bucket key. This will help reduce calls to OCI Vault KMS when older objects are downloaded.&lt;br /&gt;&lt;br /&gt;Calling this API starts a work request task to re-encrypt the data encryption key of all objects in the bucket. Only &lt;br /&gt;objects created before the time of the API call will be re-encrypted. The call can take a long time, depending on how many &lt;br /&gt;objects are in the bucket and how big they are. This API returns a work request ID that you can use to retrieve the status &lt;br /&gt;of the work request task.&lt;br /&gt;All the versions of objects will be re-encrypted whether versioning is enabled or suspended at the bucket.&lt;br /&gt;</td>
+    <td>Re-encrypts the unique data encryption key that encrypts each object written to the bucket by using the most recent <br />version of the master encryption key assigned to the bucket. (All data encryption keys are encrypted by a master <br />encryption key. Master encryption keys are assigned to buckets and managed by Oracle by default, but you can assign <br />a key that you created and control through the Oracle Cloud Infrastructure Key Management service.) The kmsKeyId property <br />of the bucket determines which master encryption key is assigned to the bucket. If you assigned a different Key Management <br />master encryption key to the bucket, you can call this API to re-encrypt all data encryption keys with the newly <br />assigned key. Similarly, you might want to re-encrypt all data encryption keys if the assigned key has been rotated to <br />a new key version since objects were last added to the bucket. If you call this API and there is no kmsKeyId associated <br />with the bucket, the call will fail. <br />Also, if you set isBucketKeyEnabled, you might want to re-encrypt all data encryption keys<br />using the bucket key. This will help reduce calls to OCI Vault KMS when older objects are downloaded.<br /><br />Calling this API starts a work request task to re-encrypt the data encryption key of all objects in the bucket. Only <br />objects created before the time of the API call will be re-encrypted. The call can take a long time, depending on how many <br />objects are in the bucket and how big they are. This API returns a work request ID that you can use to retrieve the status <br />of the work request task.<br />All the versions of objects will be re-encrypted whether versioning is enabled or suspended at the bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#reencrypt_object"><CopyableCode code="reencrypt_object" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-versionId"><code>versionId</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Re-encrypts the data encryption keys that encrypt the object and its chunks. By default, when you create a bucket, the Object Storage&lt;br /&gt;service manages the master encryption key used to encrypt each object's data encryption keys. The encryption mechanism that you specify for&lt;br /&gt;the bucket applies to the objects it contains.&lt;br /&gt;&lt;br /&gt;You can alternatively employ one of these encryption strategies for an object:&lt;br /&gt;&lt;br /&gt;- You can assign a key that you created and control through the Oracle Cloud Infrastructure Vault service.&lt;br /&gt;&lt;br /&gt;- You can encrypt an object using your own encryption key. The key you supply is known as a customer-provided encryption key (SSE-C).&lt;br /&gt;</td>
+    <td>Re-encrypts the data encryption keys that encrypt the object and its chunks. By default, when you create a bucket, the Object Storage<br />service manages the master encryption key used to encrypt each object's data encryption keys. The encryption mechanism that you specify for<br />the bucket applies to the objects it contains.<br /><br />You can alternatively employ one of these encryption strategies for an object:<br /><br />- You can assign a key that you created and control through the Oracle Cloud Infrastructure Vault service.<br /><br />- You can encrypt an object using your own encryption key. The key you supply is known as a customer-provided encryption key (SSE-C).<br /></td>
 </tr>
 <tr>
     <td><a href="#rename_object"><CopyableCode code="rename_object" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-sourceName"><code>sourceName</code></a>, <a href="#parameter-newName"><code>newName</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Rename an object in the given Object Storage namespace.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;</td>
+    <td>Rename an object in the given Object Storage namespace.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br /></td>
 </tr>
 <tr>
     <td><a href="#restore_objects"><CopyableCode code="restore_objects" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-objectName"><code>objectName</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Restores the object specified by the objectName parameter.&lt;br /&gt;By default object will be restored for 24 hours. Duration can be configured using the hours parameter.&lt;br /&gt;</td>
+    <td>Restores the object specified by the objectName parameter.<br />By default object will be restored for 24 hours. Duration can be configured using the hours parameter.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -222,7 +222,7 @@ EXEC oci.object_storage.bs.batch_delete_objects
 </TabItem>
 <TabItem value="copy_object">
 
-Creates a request to copy an object within a region or to another region.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;
+Creates a request to copy an object within a region or to another region.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br />
 
 ```sql
 EXEC oci.object_storage.bs.copy_object 
@@ -256,7 +256,7 @@ EXEC oci.object_storage.bs.copy_object
 </TabItem>
 <TabItem value="make_bucket_writable">
 
-Stops replication to the destination bucket and removes the replication policy. When the replication&lt;br /&gt;policy was created, this destination bucket became read-only except for new and changed objects replicated&lt;br /&gt;automatically from the source bucket. MakeBucketWritable removes the replication policy. This bucket is no&lt;br /&gt;longer the target for replication and is now writable, allowing users to make changes to bucket contents.&lt;br /&gt;
+Stops replication to the destination bucket and removes the replication policy. When the replication<br />policy was created, this destination bucket became read-only except for new and changed objects replicated<br />automatically from the source bucket. MakeBucketWritable removes the replication policy. This bucket is no<br />longer the target for replication and is now writable, allowing users to make changes to bucket contents.<br />
 
 ```sql
 EXEC oci.object_storage.bs.make_bucket_writable 
@@ -269,7 +269,7 @@ EXEC oci.object_storage.bs.make_bucket_writable
 </TabItem>
 <TabItem value="reencrypt_bucket">
 
-Re-encrypts the unique data encryption key that encrypts each object written to the bucket by using the most recent &lt;br /&gt;version of the master encryption key assigned to the bucket. (All data encryption keys are encrypted by a master &lt;br /&gt;encryption key. Master encryption keys are assigned to buckets and managed by Oracle by default, but you can assign &lt;br /&gt;a key that you created and control through the Oracle Cloud Infrastructure Key Management service.) The kmsKeyId property &lt;br /&gt;of the bucket determines which master encryption key is assigned to the bucket. If you assigned a different Key Management &lt;br /&gt;master encryption key to the bucket, you can call this API to re-encrypt all data encryption keys with the newly &lt;br /&gt;assigned key. Similarly, you might want to re-encrypt all data encryption keys if the assigned key has been rotated to &lt;br /&gt;a new key version since objects were last added to the bucket. If you call this API and there is no kmsKeyId associated &lt;br /&gt;with the bucket, the call will fail. &lt;br /&gt;Also, if you set isBucketKeyEnabled, you might want to re-encrypt all data encryption keys&lt;br /&gt;using the bucket key. This will help reduce calls to OCI Vault KMS when older objects are downloaded.&lt;br /&gt;&lt;br /&gt;Calling this API starts a work request task to re-encrypt the data encryption key of all objects in the bucket. Only &lt;br /&gt;objects created before the time of the API call will be re-encrypted. The call can take a long time, depending on how many &lt;br /&gt;objects are in the bucket and how big they are. This API returns a work request ID that you can use to retrieve the status &lt;br /&gt;of the work request task.&lt;br /&gt;All the versions of objects will be re-encrypted whether versioning is enabled or suspended at the bucket.&lt;br /&gt;
+Re-encrypts the unique data encryption key that encrypts each object written to the bucket by using the most recent <br />version of the master encryption key assigned to the bucket. (All data encryption keys are encrypted by a master <br />encryption key. Master encryption keys are assigned to buckets and managed by Oracle by default, but you can assign <br />a key that you created and control through the Oracle Cloud Infrastructure Key Management service.) The kmsKeyId property <br />of the bucket determines which master encryption key is assigned to the bucket. If you assigned a different Key Management <br />master encryption key to the bucket, you can call this API to re-encrypt all data encryption keys with the newly <br />assigned key. Similarly, you might want to re-encrypt all data encryption keys if the assigned key has been rotated to <br />a new key version since objects were last added to the bucket. If you call this API and there is no kmsKeyId associated <br />with the bucket, the call will fail. <br />Also, if you set isBucketKeyEnabled, you might want to re-encrypt all data encryption keys<br />using the bucket key. This will help reduce calls to OCI Vault KMS when older objects are downloaded.<br /><br />Calling this API starts a work request task to re-encrypt the data encryption key of all objects in the bucket. Only <br />objects created before the time of the API call will be re-encrypted. The call can take a long time, depending on how many <br />objects are in the bucket and how big they are. This API returns a work request ID that you can use to retrieve the status <br />of the work request task.<br />All the versions of objects will be re-encrypted whether versioning is enabled or suspended at the bucket.<br />
 
 ```sql
 EXEC oci.object_storage.bs.reencrypt_bucket 
@@ -283,7 +283,7 @@ EXEC oci.object_storage.bs.reencrypt_bucket
 </TabItem>
 <TabItem value="reencrypt_object">
 
-Re-encrypts the data encryption keys that encrypt the object and its chunks. By default, when you create a bucket, the Object Storage&lt;br /&gt;service manages the master encryption key used to encrypt each object's data encryption keys. The encryption mechanism that you specify for&lt;br /&gt;the bucket applies to the objects it contains.&lt;br /&gt;&lt;br /&gt;You can alternatively employ one of these encryption strategies for an object:&lt;br /&gt;&lt;br /&gt;- You can assign a key that you created and control through the Oracle Cloud Infrastructure Vault service.&lt;br /&gt;&lt;br /&gt;- You can encrypt an object using your own encryption key. The key you supply is known as a customer-provided encryption key (SSE-C).&lt;br /&gt;
+Re-encrypts the data encryption keys that encrypt the object and its chunks. By default, when you create a bucket, the Object Storage<br />service manages the master encryption key used to encrypt each object's data encryption keys. The encryption mechanism that you specify for<br />the bucket applies to the objects it contains.<br /><br />You can alternatively employ one of these encryption strategies for an object:<br /><br />- You can assign a key that you created and control through the Oracle Cloud Infrastructure Vault service.<br /><br />- You can encrypt an object using your own encryption key. The key you supply is known as a customer-provided encryption key (SSE-C).<br />
 
 ```sql
 EXEC oci.object_storage.bs.reencrypt_object 
@@ -304,7 +304,7 @@ EXEC oci.object_storage.bs.reencrypt_object
 </TabItem>
 <TabItem value="rename_object">
 
-Rename an object in the given Object Storage namespace.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;
+Rename an object in the given Object Storage namespace.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br />
 
 ```sql
 EXEC oci.object_storage.bs.rename_object 
@@ -325,7 +325,7 @@ EXEC oci.object_storage.bs.rename_object
 </TabItem>
 <TabItem value="restore_objects">
 
-Restores the object specified by the objectName parameter.&lt;br /&gt;By default object will be restored for 24 hours. Duration can be configured using the hours parameter.&lt;br /&gt;
+Restores the object specified by the objectName parameter.<br />By default object will be restored for 24 hours. Duration can be configured using the hours parameter.<br />
 
 ```sql
 EXEC oci.object_storage.bs.restore_objects 

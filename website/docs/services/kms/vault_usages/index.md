@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the count of keys and key versions in the specified vault to calculate usage against service limits.&lt;br /&gt;</td>
+    <td>Gets the count of keys and key versions in the specified vault to calculate usage against service limits.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the count of keys and key versions in the specified vault to calculate usage against service limits.&lt;br /&gt;
+Gets the count of keys and key versions in the specified vault to calculate usage against service limits.<br />
 
 ```sql
 SELECT

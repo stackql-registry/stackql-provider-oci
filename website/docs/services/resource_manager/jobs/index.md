@@ -75,7 +75,7 @@ A job object.
 <tr>
     <td><CopyableCode code="configSource" /></td>
     <td><code>object</code></td>
-    <td>Information about the Terraform configuration.  (x-example: Sample 1: Local Terraform configuration (zip file)&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceRecordType": "ZIP_UPLOAD"&lt;br /&gt;&#125;&lt;br /&gt;&lt;br /&gt;Sample 2: Remote Terraform configuration (Git)&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "GIT_CONFIG_SOURCE",&lt;br /&gt;  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",&lt;br /&gt;  "configurationSourceProviderId": "ocid1.ormconfigsourceprovider.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "repositoryUrl": "https:​//github.com/user/repo.git",&lt;br /&gt;  "branchName": "MyBranch",&lt;br /&gt;  "commitId": "2dc979a95e86abb211eda8515e1655dfa4275a00"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Information about the Terraform configuration.  (x-example: Sample 1: Local Terraform configuration (zip file)<br /><br />&#123;<br />  "configSourceRecordType": "ZIP_UPLOAD"<br />&#125;<br /><br />Sample 2: Remote Terraform configuration (Git)<br /><br />&#123;<br />  "configSourceType": "GIT_CONFIG_SOURCE",<br />  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",<br />  "configurationSourceProviderId": "ocid1.ormconfigsourceprovider.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "repositoryUrl": "https:​//github.com/user/repo.git",<br />  "branchName": "MyBranch",<br />  "commitId": "2dc979a95e86abb211eda8515e1655dfa4275a00"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="definedTags" /></td>
@@ -268,35 +268,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the properties of the specified job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Job's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-job.htm).&lt;br /&gt;</td>
+    <td>Gets the properties of the specified job.<br />For more information, see<br />&#91;Getting a Job's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-job.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists jobs according to the specified filter. By default, the list is ordered by time created.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Jobs&#93;(/iaas/Content/ResourceManager/Tasks/list-jobs.htm).&lt;br /&gt;&lt;br /&gt;- To list all jobs in a stack, provide the stack &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;- To list all jobs in a compartment, provide the compartment &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;- To return a specific job, provide the job &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). (Equivalent to &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)&lt;br /&gt;</td>
+    <td>Lists jobs according to the specified filter. By default, the list is ordered by time created.<br />For more information, see<br />&#91;Listing Jobs&#93;(/iaas/Content/ResourceManager/Tasks/list-jobs.htm).<br /><br />- To list all jobs in a stack, provide the stack &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />- To list all jobs in a compartment, provide the compartment &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />- To return a specific job, provide the job &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). (Equivalent to &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-stackId"><code>stackId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Job&#93;(/iaas/Content/ResourceManager/Tasks/create-job.htm).&lt;br /&gt;</td>
+    <td>Creates a job.<br />For more information, see<br />&#91;Creating a Job&#93;(/iaas/Content/ResourceManager/Tasks/create-job.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Job&#93;(/iaas/Content/ResourceManager/Tasks/update-job.htm).&lt;br /&gt;</td>
+    <td>Updates the specified job.<br />For more information, see<br />&#91;Updating a Job&#93;(/iaas/Content/ResourceManager/Tasks/update-job.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_job"><CopyableCode code="cancel_job" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isForced"><code>isForced</code></a></td>
-    <td>Indicates the intention to cancel the specified job.&lt;br /&gt;Cancellation of the job is not immediate, and may be delayed,&lt;br /&gt;or may not happen at all.&lt;br /&gt;You can optionally choose forced cancellation by setting `isForced` to true.&lt;br /&gt;A forced cancellation can result in an incorrect state file.&lt;br /&gt;For example, the state file might not reflect the exact state of the provisioned resources.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Canceling a Job&#93;(/iaas/Content/ResourceManager/Tasks/cancel-job.htm).&lt;br /&gt;</td>
+    <td>Indicates the intention to cancel the specified job.<br />Cancellation of the job is not immediate, and may be delayed,<br />or may not happen at all.<br />You can optionally choose forced cancellation by setting `isForced` to true.<br />A forced cancellation can result in an incorrect state file.<br />For example, the state file might not reflect the exact state of the provisioned resources.<br />For more information, see<br />&#91;Canceling a Job&#93;(/iaas/Content/ResourceManager/Tasks/cancel-job.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -403,7 +403,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the properties of the specified job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Job's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-job.htm).&lt;br /&gt;
+Gets the properties of the specified job.<br />For more information, see<br />&#91;Getting a Job's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-job.htm).<br />
 
 ```sql
 SELECT
@@ -437,7 +437,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists jobs according to the specified filter. By default, the list is ordered by time created.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Jobs&#93;(/iaas/Content/ResourceManager/Tasks/list-jobs.htm).&lt;br /&gt;&lt;br /&gt;- To list all jobs in a stack, provide the stack &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;- To list all jobs in a compartment, provide the compartment &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;- To return a specific job, provide the job &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). (Equivalent to &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)&lt;br /&gt;
+Lists jobs according to the specified filter. By default, the list is ordered by time created.<br />For more information, see<br />&#91;Listing Jobs&#93;(/iaas/Content/ResourceManager/Tasks/list-jobs.htm).<br /><br />- To list all jobs in a stack, provide the stack &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />- To list all jobs in a compartment, provide the compartment &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />- To return a specific job, provide the job &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). (Equivalent to &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)<br />
 
 ```sql
 SELECT
@@ -484,7 +484,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Job&#93;(/iaas/Content/ResourceManager/Tasks/create-job.htm).&lt;br /&gt;
+Creates a job.<br />For more information, see<br />&#91;Creating a Job&#93;(/iaas/Content/ResourceManager/Tasks/create-job.htm).<br />
 
 ```sql
 INSERT INTO oci.resource_manager.jobs (
@@ -594,20 +594,20 @@ workingDirectory
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified job.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Job&#93;(/iaas/Content/ResourceManager/Tasks/update-job.htm).&lt;br /&gt;
+Updates the specified job.<br />For more information, see<br />&#91;Updating a Job&#93;(/iaas/Content/ResourceManager/Tasks/update-job.htm).<br />
 
 ```sql
-UPDATE oci.resource_manager.jobs
+REPLACE oci.resource_manager.jobs
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -654,7 +654,7 @@ workingDirectory;
 >
 <TabItem value="cancel_job">
 
-Indicates the intention to cancel the specified job.&lt;br /&gt;Cancellation of the job is not immediate, and may be delayed,&lt;br /&gt;or may not happen at all.&lt;br /&gt;You can optionally choose forced cancellation by setting `isForced` to true.&lt;br /&gt;A forced cancellation can result in an incorrect state file.&lt;br /&gt;For example, the state file might not reflect the exact state of the provisioned resources.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Canceling a Job&#93;(/iaas/Content/ResourceManager/Tasks/cancel-job.htm).&lt;br /&gt;
+Indicates the intention to cancel the specified job.<br />Cancellation of the job is not immediate, and may be delayed,<br />or may not happen at all.<br />You can optionally choose forced cancellation by setting `isForced` to true.<br />A forced cancellation can result in an incorrect state file.<br />For example, the state file might not reflect the exact state of the provisioned resources.<br />For more information, see<br />&#91;Canceling a Job&#93;(/iaas/Content/ResourceManager/Tasks/cancel-job.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.jobs.cancel_job 

@@ -198,49 +198,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-byoasnId"><code>byoasnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the `Byoasn` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Gets the `Byoasn` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the `Byoasn` resources in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;</td>
+    <td>Lists the `Byoasn` resources in the specified compartment.<br />You can filter the list using query parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-asn"><code>asn</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a BYOASN Resource&lt;br /&gt;</td>
+    <td>Creates a BYOASN Resource<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-byoasnId"><code>byoasnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the tags or display name associated with the specified BYOASN Resource.&lt;br /&gt;</td>
+    <td>Updates the tags or display name associated with the specified BYOASN Resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-byoasnId"><code>byoasnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified `Byoasn` resource.&lt;br /&gt;The resource must be in one of the following states: CREATING, ACTIVE or FAILED.&lt;br /&gt;It must not be in use by any of the byoipRanges or deletion will fail.&lt;br /&gt;You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified `Byoasn` resource.<br />The resource must be in one of the following states: CREATING, ACTIVE or FAILED.<br />It must not be in use by any of the byoipRanges or deletion will fail.<br />You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoasnId"><code>byoasnId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Moves a BYOASN Resource to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a BYOASN Resource to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#validate_byoasn"><CopyableCode code="validate_byoasn" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoasnId"><code>byoasnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Submits the BYOASN for validation. Please do not submit to Oracle for validation if the information for the BYOASN is not already modified in the Regional Internet Registry.&lt;br /&gt;See &#91;To import a BYOASN&#93;(/iaas/Content/Network/Concepts/BYOASN.htm) for details.&lt;br /&gt;</td>
+    <td>Submits the BYOASN for validation. Please do not submit to Oracle for validation if the information for the BYOASN is not already modified in the Regional Internet Registry.<br />See &#91;To import a BYOASN&#93;(/iaas/Content/Network/Concepts/BYOASN.htm) for details.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -332,7 +332,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the `Byoasn` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Gets the `Byoasn` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -357,7 +357,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the `Byoasn` resources in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;
+Lists the `Byoasn` resources in the specified compartment.<br />You can filter the list using query parameters.<br />
 
 ```sql
 SELECT
@@ -397,7 +397,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a BYOASN Resource&lt;br /&gt;
+Creates a BYOASN Resource<br />
 
 ```sql
 INSERT INTO oci.network.byoasns (
@@ -482,20 +482,20 @@ validationToken
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the tags or display name associated with the specified BYOASN Resource.&lt;br /&gt;
+Updates the tags or display name associated with the specified BYOASN Resource.<br />
 
 ```sql
-UPDATE oci.network.byoasns
+REPLACE oci.network.byoasns
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -533,7 +533,7 @@ validationToken;
 >
 <TabItem value="delete">
 
-Deletes the specified `Byoasn` resource.&lt;br /&gt;The resource must be in one of the following states: CREATING, ACTIVE or FAILED.&lt;br /&gt;It must not be in use by any of the byoipRanges or deletion will fail.&lt;br /&gt;You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Deletes the specified `Byoasn` resource.<br />The resource must be in one of the following states: CREATING, ACTIVE or FAILED.<br />It must not be in use by any of the byoipRanges or deletion will fail.<br />You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 DELETE FROM oci.network.byoasns
@@ -558,7 +558,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a BYOASN Resource to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a BYOASN Resource to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.byoasns.change_compartment 
@@ -576,7 +576,7 @@ EXEC oci.network.byoasns.change_compartment
 </TabItem>
 <TabItem value="validate_byoasn">
 
-Submits the BYOASN for validation. Please do not submit to Oracle for validation if the information for the BYOASN is not already modified in the Regional Internet Registry.&lt;br /&gt;See &#91;To import a BYOASN&#93;(/iaas/Content/Network/Concepts/BYOASN.htm) for details.&lt;br /&gt;
+Submits the BYOASN for validation. Please do not submit to Oracle for validation if the information for the BYOASN is not already modified in the Regional Internet Registry.<br />See &#91;To import a BYOASN&#93;(/iaas/Content/Network/Concepts/BYOASN.htm) for details.<br />
 
 ```sql
 EXEC oci.network.byoasns.validate_byoasn 

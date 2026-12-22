@@ -212,7 +212,7 @@ The virtual circuit was retrieved.
 </TabItem>
 <TabItem value="list">
 
-For use with Oracle Cloud Infrastructure FastConnect.&lt;br /&gt;&lt;br /&gt;A virtual circuit is an isolated network path that runs over one or more physical&lt;br /&gt;network connections to provide a single, logical connection between the edge router&lt;br /&gt;on the customer's existing network and Oracle Cloud Infrastructure. *Private*&lt;br /&gt;virtual circuits support private peering, and *public* virtual circuits support&lt;br /&gt;public peering. For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;Each virtual circuit is made up of information shared between a customer, Oracle,&lt;br /&gt;and a provider (if the customer is using FastConnect via a provider). Who fills in&lt;br /&gt;a given property of a virtual circuit depends on whether the BGP session related to&lt;br /&gt;that virtual circuit goes from the customer's edge router to Oracle, or from the provider's&lt;br /&gt;edge router to Oracle. Also, in the case where the customer is using a provider, values&lt;br /&gt;for some of the properties may not be present immediately, but may get filled in as the&lt;br /&gt;provider and Oracle each do their part to provision the virtual circuit.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+For use with Oracle Cloud Infrastructure FastConnect.<br /><br />A virtual circuit is an isolated network path that runs over one or more physical<br />network connections to provide a single, logical connection between the edge router<br />on the customer's existing network and Oracle Cloud Infrastructure. *Private*<br />virtual circuits support private peering, and *public* virtual circuits support<br />public peering. For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />Each virtual circuit is made up of information shared between a customer, Oracle,<br />and a provider (if the customer is using FastConnect via a provider). Who fills in<br />a given property of a virtual circuit depends on whether the BGP session related to<br />that virtual circuit goes from the customer's edge router to Oracle, or from the provider's<br />edge router to Oracle. Also, in the case where the customer is using a provider, values<br />for some of the properties may not be present immediately, but may get filled in as the<br />provider and Oracle each do their part to provision the virtual circuit.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -410,49 +410,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the virtual circuits in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the virtual circuits in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new virtual circuit to use with Oracle Cloud&lt;br /&gt;Infrastructure FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the virtual circuit to reside. If you're&lt;br /&gt;not sure which compartment to use, put the virtual circuit in the&lt;br /&gt;same compartment with the DRG it's using. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the virtual circuit.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;**Important:** When creating a virtual circuit, you specify a DRG for&lt;br /&gt;the traffic to flow through. Make sure you attach the DRG to your&lt;br /&gt;VCN and confirm the VCN's routing sends traffic to the DRG. Otherwise&lt;br /&gt;traffic will not flow. For more information, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;</td>
+    <td>Creates a new virtual circuit to use with Oracle Cloud<br />Infrastructure FastConnect. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the virtual circuit to reside. If you're<br />not sure which compartment to use, put the virtual circuit in the<br />same compartment with the DRG it's using. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the virtual circuit.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />**Important:** When creating a virtual circuit, you specify a DRG for<br />the traffic to flow through. Make sure you attach the DRG to your<br />VCN and confirm the VCN's routing sends traffic to the DRG. Otherwise<br />traffic will not flow. For more information, see<br />&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified virtual circuit. This can be called by&lt;br /&gt;either the customer who owns the virtual circuit, or the&lt;br /&gt;provider (when provisioning or de-provisioning the virtual&lt;br /&gt;circuit from their end). The documentation for&lt;br /&gt;&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)&lt;br /&gt;indicates who can update each property of the virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If the virtual circuit is working and in the&lt;br /&gt;PROVISIONED state, updating any of the network-related properties&lt;br /&gt;(such as the DRG being used, the BGP ASN, and so on) will cause the virtual&lt;br /&gt;circuit's state to switch to PROVISIONING and the related BGP&lt;br /&gt;session to go down. After Oracle re-provisions the virtual circuit,&lt;br /&gt;its state will return to PROVISIONED. Make sure you confirm that&lt;br /&gt;the associated BGP session is back up. For more information&lt;br /&gt;about the various states and how to test connectivity, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;To change the list of public IP prefixes for a public virtual circuit,&lt;br /&gt;use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)&lt;br /&gt;and&lt;br /&gt;&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).&lt;br /&gt;Updating the list of prefixes does NOT cause the BGP session to go down. However,&lt;br /&gt;Oracle must verify the customer's ownership of each added prefix before&lt;br /&gt;traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;</td>
+    <td>Updates the specified virtual circuit. This can be called by<br />either the customer who owns the virtual circuit, or the<br />provider (when provisioning or de-provisioning the virtual<br />circuit from their end). The documentation for<br />&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)<br />indicates who can update each property of the virtual circuit.<br /><br />**Important:** If the virtual circuit is working and in the<br />PROVISIONED state, updating any of the network-related properties<br />(such as the DRG being used, the BGP ASN, and so on) will cause the virtual<br />circuit's state to switch to PROVISIONING and the related BGP<br />session to go down. After Oracle re-provisions the virtual circuit,<br />its state will return to PROVISIONED. Make sure you confirm that<br />the associated BGP session is back up. For more information<br />about the various states and how to test connectivity, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />To change the list of public IP prefixes for a public virtual circuit,<br />use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)<br />and<br />&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).<br />Updating the list of prefixes does NOT cause the BGP session to go down. However,<br />Oracle must verify the customer's ownership of each added prefix before<br />traffic for that prefix will flow across the virtual circuit.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If you're using FastConnect via a provider,&lt;br /&gt;make sure to also terminate the connection with&lt;br /&gt;the provider, or else the provider may continue to bill you.&lt;br /&gt;</td>
+    <td>Deletes the specified virtual circuit.<br /><br />**Important:** If you're using FastConnect via a provider,<br />make sure to also terminate the connection with<br />the provider, or else the provider may continue to bill you.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_add_virtual_circuit_public_prefixes"><CopyableCode code="bulk_add_virtual_circuit_public_prefixes" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-publicPrefixes"><code>publicPrefixes</code></a></td>
     <td></td>
-    <td>Adds one or more customer public IP prefixes to the specified public virtual circuit.&lt;br /&gt;Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))&lt;br /&gt;to add prefixes to the virtual circuit. Oracle must verify the customer's ownership&lt;br /&gt;of each prefix before traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;</td>
+    <td>Adds one or more customer public IP prefixes to the specified public virtual circuit.<br />Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))<br />to add prefixes to the virtual circuit. Oracle must verify the customer's ownership<br />of each prefix before traffic for that prefix will flow across the virtual circuit.<br /></td>
 </tr>
 <tr>
     <td><a href="#bulk_delete_virtual_circuit_public_prefixes"><CopyableCode code="bulk_delete_virtual_circuit_public_prefixes" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-publicPrefixes"><code>publicPrefixes</code></a></td>
     <td></td>
-    <td>Removes one or more customer public IP prefixes from the specified public virtual circuit.&lt;br /&gt;Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))&lt;br /&gt;to remove prefixes from the virtual circuit. When the virtual circuit's state switches&lt;br /&gt;back to PROVISIONED, Oracle stops advertising the specified prefixes across the connection.&lt;br /&gt;</td>
+    <td>Removes one or more customer public IP prefixes from the specified public virtual circuit.<br />Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))<br />to remove prefixes from the virtual circuit. When the virtual circuit's state switches<br />back to PROVISIONED, Oracle stops advertising the specified prefixes across the connection.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a virtual circuit into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a virtual circuit into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -587,7 +587,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the virtual circuits in the specified compartment.&lt;br /&gt;
+Lists the virtual circuits in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -648,7 +648,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new virtual circuit to use with Oracle Cloud&lt;br /&gt;Infrastructure FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the virtual circuit to reside. If you're&lt;br /&gt;not sure which compartment to use, put the virtual circuit in the&lt;br /&gt;same compartment with the DRG it's using. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the virtual circuit.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;**Important:** When creating a virtual circuit, you specify a DRG for&lt;br /&gt;the traffic to flow through. Make sure you attach the DRG to your&lt;br /&gt;VCN and confirm the VCN's routing sends traffic to the DRG. Otherwise&lt;br /&gt;traffic will not flow. For more information, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;
+Creates a new virtual circuit to use with Oracle Cloud<br />Infrastructure FastConnect. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the virtual circuit to reside. If you're<br />not sure which compartment to use, put the virtual circuit in the<br />same compartment with the DRG it's using. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the virtual circuit.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />**Important:** When creating a virtual circuit, you specify a DRG for<br />the traffic to flow through. Make sure you attach the DRG to your<br />VCN and confirm the VCN's routing sends traffic to the DRG. Otherwise<br />traffic will not flow. For more information, see<br />&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br />
 
 ```sql
 INSERT INTO oci.network.virtual_circuits (
@@ -871,20 +871,20 @@ virtualCircuitRedundancyMetadata
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified virtual circuit. This can be called by&lt;br /&gt;either the customer who owns the virtual circuit, or the&lt;br /&gt;provider (when provisioning or de-provisioning the virtual&lt;br /&gt;circuit from their end). The documentation for&lt;br /&gt;&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)&lt;br /&gt;indicates who can update each property of the virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If the virtual circuit is working and in the&lt;br /&gt;PROVISIONED state, updating any of the network-related properties&lt;br /&gt;(such as the DRG being used, the BGP ASN, and so on) will cause the virtual&lt;br /&gt;circuit's state to switch to PROVISIONING and the related BGP&lt;br /&gt;session to go down. After Oracle re-provisions the virtual circuit,&lt;br /&gt;its state will return to PROVISIONED. Make sure you confirm that&lt;br /&gt;the associated BGP session is back up. For more information&lt;br /&gt;about the various states and how to test connectivity, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;To change the list of public IP prefixes for a public virtual circuit,&lt;br /&gt;use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)&lt;br /&gt;and&lt;br /&gt;&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).&lt;br /&gt;Updating the list of prefixes does NOT cause the BGP session to go down. However,&lt;br /&gt;Oracle must verify the customer's ownership of each added prefix before&lt;br /&gt;traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;
+Updates the specified virtual circuit. This can be called by<br />either the customer who owns the virtual circuit, or the<br />provider (when provisioning or de-provisioning the virtual<br />circuit from their end). The documentation for<br />&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)<br />indicates who can update each property of the virtual circuit.<br /><br />**Important:** If the virtual circuit is working and in the<br />PROVISIONED state, updating any of the network-related properties<br />(such as the DRG being used, the BGP ASN, and so on) will cause the virtual<br />circuit's state to switch to PROVISIONING and the related BGP<br />session to go down. After Oracle re-provisions the virtual circuit,<br />its state will return to PROVISIONED. Make sure you confirm that<br />the associated BGP session is back up. For more information<br />about the various states and how to test connectivity, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />To change the list of public IP prefixes for a public virtual circuit,<br />use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)<br />and<br />&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).<br />Updating the list of prefixes does NOT cause the BGP session to go down. However,<br />Oracle must verify the customer's ownership of each added prefix before<br />traffic for that prefix will flow across the virtual circuit.<br />
 
 ```sql
-UPDATE oci.network.virtual_circuits
+REPLACE oci.network.virtual_circuits
 SET 
 bandwidthShapeName = '{{ bandwidthShapeName }}',
 bgpAdminState = '{{ bgpAdminState }}',
@@ -952,7 +952,7 @@ virtualCircuitRedundancyMetadata;
 >
 <TabItem value="delete">
 
-Deletes the specified virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If you're using FastConnect via a provider,&lt;br /&gt;make sure to also terminate the connection with&lt;br /&gt;the provider, or else the provider may continue to bill you.&lt;br /&gt;
+Deletes the specified virtual circuit.<br /><br />**Important:** If you're using FastConnect via a provider,<br />make sure to also terminate the connection with<br />the provider, or else the provider may continue to bill you.<br />
 
 ```sql
 DELETE FROM oci.network.virtual_circuits
@@ -977,7 +977,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="bulk_add_virtual_circuit_public_prefixes">
 
-Adds one or more customer public IP prefixes to the specified public virtual circuit.&lt;br /&gt;Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))&lt;br /&gt;to add prefixes to the virtual circuit. Oracle must verify the customer's ownership&lt;br /&gt;of each prefix before traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;
+Adds one or more customer public IP prefixes to the specified public virtual circuit.<br />Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))<br />to add prefixes to the virtual circuit. Oracle must verify the customer's ownership<br />of each prefix before traffic for that prefix will flow across the virtual circuit.<br />
 
 ```sql
 EXEC oci.network.virtual_circuits.bulk_add_virtual_circuit_public_prefixes 
@@ -992,7 +992,7 @@ EXEC oci.network.virtual_circuits.bulk_add_virtual_circuit_public_prefixes
 </TabItem>
 <TabItem value="bulk_delete_virtual_circuit_public_prefixes">
 
-Removes one or more customer public IP prefixes from the specified public virtual circuit.&lt;br /&gt;Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))&lt;br /&gt;to remove prefixes from the virtual circuit. When the virtual circuit's state switches&lt;br /&gt;back to PROVISIONED, Oracle stops advertising the specified prefixes across the connection.&lt;br /&gt;
+Removes one or more customer public IP prefixes from the specified public virtual circuit.<br />Use this operation (and not &#91;UpdateVirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/UpdateVirtualCircuit))<br />to remove prefixes from the virtual circuit. When the virtual circuit's state switches<br />back to PROVISIONED, Oracle stops advertising the specified prefixes across the connection.<br />
 
 ```sql
 EXEC oci.network.virtual_circuits.bulk_delete_virtual_circuit_public_prefixes 
@@ -1007,7 +1007,7 @@ EXEC oci.network.virtual_circuits.bulk_delete_virtual_circuit_public_prefixes
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a virtual circuit into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a virtual circuit into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.virtual_circuits.change_compartment 

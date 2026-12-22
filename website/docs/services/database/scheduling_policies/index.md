@@ -122,7 +122,7 @@ The Scheduling Policy details.
 </TabItem>
 <TabItem value="list">
 
-Details of a Scheduling Policy.&lt;br /&gt;
+Details of a Scheduling Policy.<br />
 
 <table>
 <thead>
@@ -223,42 +223,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-schedulingPolicyId"><code>schedulingPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified Scheduling Policy.&lt;br /&gt;</td>
+    <td>Gets information about the specified Scheduling Policy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-cadence"><code>cadence</code></a></td>
-    <td>Lists the Scheduling Policy resources in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the Scheduling Policy resources in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-cadence"><code>cadence</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a Scheduling Policy resource.&lt;br /&gt;</td>
+    <td>Creates a Scheduling Policy resource.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-schedulingPolicyId"><code>schedulingPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Scheduling Policy resource.&lt;br /&gt;</td>
+    <td>Updates the Scheduling Policy resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-schedulingPolicyId"><code>schedulingPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the scheduling policy.&lt;br /&gt;</td>
+    <td>Deletes the scheduling policy.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-schedulingPolicyId"><code>schedulingPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an scheduling policy resource to another compartment.&lt;br /&gt;</td>
+    <td>Moves an scheduling policy resource to another compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -355,7 +355,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified Scheduling Policy.&lt;br /&gt;
+Gets information about the specified Scheduling Policy.<br />
 
 ```sql
 SELECT
@@ -381,7 +381,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the Scheduling Policy resources in the specified compartment.&lt;br /&gt;
+Lists the Scheduling Policy resources in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -426,7 +426,7 @@ AND cadence = '{{ cadence }}'
 >
 <TabItem value="create">
 
-Creates a Scheduling Policy resource.&lt;br /&gt;
+Creates a Scheduling Policy resource.<br />
 
 ```sql
 INSERT INTO oci.database.scheduling_policies (
@@ -518,20 +518,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the Scheduling Policy resource.&lt;br /&gt;
+Updates the Scheduling Policy resource.<br />
 
 ```sql
-UPDATE oci.database.scheduling_policies
+REPLACE oci.database.scheduling_policies
 SET 
 cadence = '{{ cadence }}',
 cadenceStartMonth = '{{ cadenceStartMonth }}',
@@ -572,7 +572,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes the scheduling policy.&lt;br /&gt;
+Deletes the scheduling policy.<br />
 
 ```sql
 DELETE FROM oci.database.scheduling_policies
@@ -596,7 +596,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves an scheduling policy resource to another compartment.&lt;br /&gt;
+Moves an scheduling policy resource to another compartment.<br />
 
 ```sql
 EXEC oci.database.scheduling_policies.change_compartment 

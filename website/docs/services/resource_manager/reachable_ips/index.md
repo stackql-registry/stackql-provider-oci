@@ -81,7 +81,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-privateIp"><code>privateIp</code></a>, <a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Gets the reachable, or alternative, IP address for a nonpublic IP address that is associated with the private endpoint.&lt;br /&gt;Resource Manager uses this IP address to connect to nonpublic resources through the associated private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting the Reachable IP Address for a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoint-reachable-ip.htm).&lt;br /&gt;</td>
+    <td>Gets the reachable, or alternative, IP address for a nonpublic IP address that is associated with the private endpoint.<br />Resource Manager uses this IP address to connect to nonpublic resources through the associated private endpoint.<br />For more information, see<br />&#91;Getting the Reachable IP Address for a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoint-reachable-ip.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the reachable, or alternative, IP address for a nonpublic IP address that is associated with the private endpoint.&lt;br /&gt;Resource Manager uses this IP address to connect to nonpublic resources through the associated private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting the Reachable IP Address for a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoint-reachable-ip.htm).&lt;br /&gt;
+Gets the reachable, or alternative, IP address for a nonpublic IP address that is associated with the private endpoint.<br />Resource Manager uses this IP address to connect to nonpublic resources through the associated private endpoint.<br />For more information, see<br />&#91;Getting the Reachable IP Address for a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoint-reachable-ip.htm).<br />
 
 ```sql
 SELECT

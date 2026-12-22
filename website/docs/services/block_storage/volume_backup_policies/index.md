@@ -97,7 +97,7 @@ The volume backup policy was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A policy for automatically creating volume backups according to a&lt;br /&gt;recurring schedule. Has a set of one or more schedules that control when and&lt;br /&gt;how backups are created.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A policy for automatically creating volume backups according to a<br />recurring schedule. Has a set of one or more schedules that control when and<br />how backups are created.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -180,28 +180,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Lists all the volume backup policies available in the specified compartment.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and user defined backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;</td>
+    <td>Lists all the volume backup policies available in the specified compartment.<br /><br />For more information about Oracle defined backup policies and user defined backup policies,<br />see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new user defined backup policy.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and user defined backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;</td>
+    <td>Creates a new user defined backup policy.<br /><br />For more information about Oracle defined backup policies and user defined backup policies,<br />see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Updates a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates a user defined backup policy.<br /> For more information about user defined backup policies,<br /> see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).<br /><br /> Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Deletes a user defined backup policy.<br /> For more information about user defined backup policies,<br /> see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).<br /><br /> Avoid entering confidential information.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -293,7 +293,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists all the volume backup policies available in the specified compartment.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and user defined backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;
+Lists all the volume backup policies available in the specified compartment.<br /><br />For more information about Oracle defined backup policies and user defined backup policies,<br />see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).<br />
 
 ```sql
 SELECT
@@ -327,7 +327,7 @@ AND compartmentId = '{{ compartmentId }}'
 >
 <TabItem value="create">
 
-Creates a new user defined backup policy.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and user defined backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;
+Creates a new user defined backup policy.<br /><br />For more information about Oracle defined backup policies and user defined backup policies,<br />see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).<br />
 
 ```sql
 INSERT INTO oci.block_storage.volume_backup_policies (
@@ -427,20 +427,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;
+Updates a user defined backup policy.<br /> For more information about user defined backup policies,<br /> see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).<br /><br /> Avoid entering confidential information.<br />
 
 ```sql
-UPDATE oci.block_storage.volume_backup_policies
+REPLACE oci.block_storage.volume_backup_policies
 SET 
 definedTags = '{{ definedTags }}',
 destinationRegion = '{{ destinationRegion }}',
@@ -477,7 +477,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;
+Deletes a user defined backup policy.<br /> For more information about user defined backup policies,<br /> see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).<br /><br /> Avoid entering confidential information.<br />
 
 ```sql
 DELETE FROM oci.block_storage.volume_backup_policies

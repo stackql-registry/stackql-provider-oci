@@ -102,7 +102,7 @@ Console history metadata
 </TabItem>
 <TabItem value="list">
 
-An instance's serial console data. It includes configuration messages that occur when the&lt;br /&gt;instance boots, such as kernel and BIOS messages, and is useful for checking the status of&lt;br /&gt;the instance or diagnosing problems. The console data is minimally formatted ASCII text.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+An instance's serial console data. It includes configuration messages that occur when the<br />instance boots, such as kernel and BIOS messages, and is useful for checking the status of<br />the instance or diagnosing problems. The console data is minimally formatted ASCII text.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -183,18 +183,18 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instanceConsoleHistoryId"><code>instanceConsoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Shows the metadata for the specified console history.&lt;br /&gt;See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)&lt;br /&gt;for details about using the console history operations.&lt;br /&gt;</td>
+    <td>Shows the metadata for the specified console history.<br />See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)<br />for details about using the console history operations.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the console history metadata for the specified compartment or instance.&lt;br /&gt;</td>
+    <td>Lists the console history metadata for the specified compartment or instance.<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instanceConsoleHistoryId"><code>instanceConsoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified console history metadata.</td>
@@ -204,7 +204,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-instanceConsoleHistoryId"><code>instanceConsoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified console history metadata and the console history data.&lt;br /&gt;</td>
+    <td>Deletes the specified console history metadata and the console history data.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -291,7 +291,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Shows the metadata for the specified console history.&lt;br /&gt;See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)&lt;br /&gt;for details about using the console history operations.&lt;br /&gt;
+Shows the metadata for the specified console history.<br />See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)<br />for details about using the console history operations.<br />
 
 ```sql
 SELECT
@@ -312,7 +312,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the console history metadata for the specified compartment or instance.&lt;br /&gt;
+Lists the console history metadata for the specified compartment or instance.<br />
 
 ```sql
 SELECT
@@ -341,20 +341,20 @@ AND lifecycleState = '{{ lifecycleState }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified console history metadata.
 
 ```sql
-UPDATE oci.compute.console_histories
+REPLACE oci.compute.console_histories
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
@@ -388,7 +388,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified console history metadata and the console history data.&lt;br /&gt;
+Deletes the specified console history metadata and the console history data.<br />
 
 ```sql
 DELETE FROM oci.compute.console_histories

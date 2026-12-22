@@ -19,7 +19,7 @@
 //   GET    /20160918/vcns                bare array, compartmentId scope
 //   POST   /20160918/vcns                create -> VCN object
 //   GET    /20160918/vcns/{id}           VCN object
-//   PUT    /20160918/vcns/{id}           update -> VCN object
+//   PUT    /20160918/vcns/{id}           replace -> VCN object
 //   DELETE /20160918/vcns/{id}           204 + opc-work-request-id
 //   POST   /20160918/instances/{id}      instance action (query param
 //                                        `action`) -> instance object

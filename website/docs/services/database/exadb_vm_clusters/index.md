@@ -302,7 +302,7 @@ Information about the Exadata VM cluster on Exascale Infrastructure
 </TabItem>
 <TabItem value="list">
 
-Details of the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Details of the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 <table>
 <thead>
@@ -578,63 +578,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;</td>
+    <td>Gets information about the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-exascaleDbStorageVaultId"><code>exascaleDbStorageVaultId</code></a>, <a href="#parameter-clusterPlacementGroupId"><code>clusterPlacementGroupId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of the Exadata VM clusters on Exascale Infrastructure in the specified compartment. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;</td>
+    <td>Gets a list of the Exadata VM clusters on Exascale Infrastructure in the specified compartment. Applies to Exadata Database Service on Exascale Infrastructure only.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sshPublicKeys"><code>sshPublicKeys</code></a>, <a href="#parameter-gridImageId"><code>gridImageId</code></a>, <a href="#parameter-hostname"><code>hostname</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-backupSubnetId"><code>backupSubnetId</code></a>, <a href="#parameter-nodeCount"><code>nodeCount</code></a>, <a href="#parameter-totalECpuCount"><code>totalECpuCount</code></a>, <a href="#parameter-enabledECpuCount"><code>enabledECpuCount</code></a>, <a href="#parameter-vmFileSystemStorage"><code>vmFileSystemStorage</code></a>, <a href="#parameter-exascaleDbStorageVaultId"><code>exascaleDbStorageVaultId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-shape"><code>shape</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates an Exadata VM cluster on Exascale Infrastructure&lt;br /&gt;</td>
+    <td>Creates an Exadata VM cluster on Exascale Infrastructure<br /></td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;</td>
+    <td>Updates the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;</td>
+    <td>Deletes the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_dbnode_snapshots_for_exadb_vm_cluster"><CopyableCode code="add_dbnode_snapshots_for_exadb_vm_cluster" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sourceDbnodeIds"><code>sourceDbnodeIds</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Add a database node snapshots to the Exadb VM cluster..&lt;br /&gt;</td>
+    <td>Add a database node snapshots to the Exadb VM cluster..<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Moves a Exadata VM cluster on Exascale Infrastructure and its dependent resources to another compartment. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;</td>
+    <td>Moves a Exadata VM cluster on Exascale Infrastructure and its dependent resources to another compartment. Applies to Exadata Database Service on Exascale Infrastructure only.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_exadb_vm_cluster_subscription"><CopyableCode code="change_exadb_vm_cluster_subscription" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Associate a Exadata VM cluster on Exascale Infrastructure with a different subscription.&lt;br /&gt;</td>
+    <td>Associate a Exadata VM cluster on Exascale Infrastructure with a different subscription.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_virtual_machine_from_exadb_vm_cluster"><CopyableCode code="remove_virtual_machine_from_exadb_vm_cluster" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadbVmClusterId"><code>exadbVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-dbNodes"><code>dbNodes</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Remove Virtual Machines from the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Cloud instances only.&lt;br /&gt;</td>
+    <td>Remove Virtual Machines from the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Cloud instances only.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -736,7 +736,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Gets information about the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 ```sql
 SELECT
@@ -798,7 +798,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the Exadata VM clusters on Exascale Infrastructure in the specified compartment. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Gets a list of the Exadata VM clusters on Exascale Infrastructure in the specified compartment. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 ```sql
 SELECT
@@ -879,7 +879,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates an Exadata VM cluster on Exascale Infrastructure&lt;br /&gt;
+Creates an Exadata VM cluster on Exascale Infrastructure<br />
 
 ```sql
 INSERT INTO oci.database.exadb_vm_clusters (
@@ -1169,20 +1169,20 @@ zoneId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Updates the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 ```sql
-UPDATE oci.database.exadb_vm_clusters
+REPLACE oci.database.exadb_vm_clusters
 SET 
 backupNetworkNsgIds = '{{ backupNetworkNsgIds }}',
 dataCollectionOptions = '{{ dataCollectionOptions }}',
@@ -1270,7 +1270,7 @@ zoneId;
 >
 <TabItem value="delete">
 
-Deletes the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Deletes the specified Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 ```sql
 DELETE FROM oci.database.exadb_vm_clusters
@@ -1297,7 +1297,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="add_dbnode_snapshots_for_exadb_vm_cluster">
 
-Add a database node snapshots to the Exadb VM cluster..&lt;br /&gt;
+Add a database node snapshots to the Exadb VM cluster..<br />
 
 ```sql
 EXEC oci.database.exadb_vm_clusters.add_dbnode_snapshots_for_exadb_vm_cluster 
@@ -1318,7 +1318,7 @@ EXEC oci.database.exadb_vm_clusters.add_dbnode_snapshots_for_exadb_vm_cluster
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a Exadata VM cluster on Exascale Infrastructure and its dependent resources to another compartment. Applies to Exadata Database Service on Exascale Infrastructure only.&lt;br /&gt;
+Moves a Exadata VM cluster on Exascale Infrastructure and its dependent resources to another compartment. Applies to Exadata Database Service on Exascale Infrastructure only.<br />
 
 ```sql
 EXEC oci.database.exadb_vm_clusters.change_compartment 
@@ -1336,7 +1336,7 @@ EXEC oci.database.exadb_vm_clusters.change_compartment
 </TabItem>
 <TabItem value="change_exadb_vm_cluster_subscription">
 
-Associate a Exadata VM cluster on Exascale Infrastructure with a different subscription.&lt;br /&gt;
+Associate a Exadata VM cluster on Exascale Infrastructure with a different subscription.<br />
 
 ```sql
 EXEC oci.database.exadb_vm_clusters.change_exadb_vm_cluster_subscription 
@@ -1355,7 +1355,7 @@ EXEC oci.database.exadb_vm_clusters.change_exadb_vm_cluster_subscription
 </TabItem>
 <TabItem value="remove_virtual_machine_from_exadb_vm_cluster">
 
-Remove Virtual Machines from the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Cloud instances only.&lt;br /&gt;
+Remove Virtual Machines from the Exadata VM cluster on Exascale Infrastructure. Applies to Exadata Cloud instances only.<br />
 
 ```sql
 EXEC oci.database.exadb_vm_clusters.remove_virtual_machine_from_exadb_vm_cluster 

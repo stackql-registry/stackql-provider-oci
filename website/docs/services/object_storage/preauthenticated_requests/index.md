@@ -92,7 +92,7 @@ Fetches the metadata for the specified pre-authenticated request.
 </TabItem>
 <TabItem value="list">
 
-Get summary information about pre-authenticated requests.&lt;br /&gt;
+Get summary information about pre-authenticated requests.<br />
 
 <table>
 <thead>
@@ -170,14 +170,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-objectNamePrefix"><code>objectNamePrefix</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Lists pre-authenticated requests for the bucket.&lt;br /&gt;</td>
+    <td>Lists pre-authenticated requests for the bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-accessType"><code>accessType</code></a>, <a href="#parameter-timeExpires"><code>timeExpires</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Creates a pre-authenticated request specific to the bucket.&lt;br /&gt;</td>
+    <td>Creates a pre-authenticated request specific to the bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -278,7 +278,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists pre-authenticated requests for the bucket.&lt;br /&gt;
+Lists pre-authenticated requests for the bucket.<br />
 
 ```sql
 SELECT
@@ -314,7 +314,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 >
 <TabItem value="create">
 
-Creates a pre-authenticated request specific to the bucket.&lt;br /&gt;
+Creates a pre-authenticated request specific to the bucket.<br />
 
 ```sql
 INSERT INTO oci.object_storage.preauthenticated_requests (
