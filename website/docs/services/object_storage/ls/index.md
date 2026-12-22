@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage oci resources using SQL
+description: "Query, deploy and manage the ls resource in the oci object_storage service using SQL"
 custom_edit_url: null
 image: /img/stackql-oci-provider-featured-image.png
 ---
