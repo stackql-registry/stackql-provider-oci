@@ -630,8 +630,8 @@ The following methods are available for this resource:
     <td>Creates an Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To create an Exadata Cloud Service infrastructure resource, use the  &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.&lt;br /&gt;</td>
@@ -1189,20 +1189,20 @@ timeZone
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.exadata_infrastructures
+REPLACE oci.database.exadata_infrastructures
 SET 
 additionalComputeCount = {{ additionalComputeCount }},
 additionalComputeSystemModel = '{{ additionalComputeSystemModel }}',

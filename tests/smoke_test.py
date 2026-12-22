@@ -273,10 +273,10 @@ def main():
             note("FAIL", "vcns INSERT (signed POST)", err.strip()[:200])
 
         if created["vcn"]:
-            sq.run(f"update oci.network.vcns set display_name = '{SMOKE_NAME}-vcn-renamed' where vcn_id = '{created['vcn']}'")
+            sq.run(f"replace oci.network.vcns set display_name = '{SMOKE_NAME}-vcn-renamed' where vcn_id = '{created['vcn']}'")
             rows, _ = sq.rows(f"select display_name from oci.network.vcns where vcn_id = '{created['vcn']}'")
             note("PASS" if rows and rows[0]["display_name"] == f"{SMOKE_NAME}-vcn-renamed" else "FAIL",
-                 "vcns UPDATE (partial details)")
+                 "vcns REPLACE (partial details)")
 
         # --- bucket lifecycle ----------------------------------------------
         if namespace:
@@ -380,7 +380,7 @@ def main():
                             note("PASS" if ok2 else "FAIL", "instance START (EXEC) -> RUNNING", state or err.strip()[:200])
 
                             _, err, _ = sq.run(
-                                f"update oci.compute.instances set display_name = '{SMOKE_NAME}-vm-renamed' "
+                                f"replace oci.compute.instances set display_name = '{SMOKE_NAME}-vm-renamed' "
                                 f"where instance_id = '{created['instance']}'"
                             )
                             rows, _ = sq.rows(
@@ -388,7 +388,7 @@ def main():
                                 f"where instance_id = '{created['instance']}'"
                             )
                             renamed = rows and rows[0].get("display_name") == f"{SMOKE_NAME}-vm-renamed"
-                            note("PASS" if renamed else "FAIL", "instance UPDATE (rename) + select-back",
+                            note("PASS" if renamed else "FAIL", "instance REPLACE (rename) + select-back",
                                  (rows[0].get("display_name") if rows else err.strip()[:200]) or "")
                     else:
                         note("FAIL", "instance launch despatched", err.strip()[:300])

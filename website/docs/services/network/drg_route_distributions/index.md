@@ -200,8 +200,8 @@ The following methods are available for this resource:
     <td>Creates a new route distribution for the specified DRG.&lt;br /&gt;Assign the route distribution as an import distribution to a DRG route table using the `UpdateDrgRouteTable` or `CreateDrgRouteTable` operations.&lt;br /&gt;Assign the route distribution as an export distribution to a DRG attachment&lt;br /&gt;using the `UpdateDrgAttachment` or `CreateDrgAttachment` operations.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified route distribution&lt;br /&gt;</td>
@@ -449,20 +449,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified route distribution&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.drg_route_distributions
+REPLACE oci.network.drg_route_distributions
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

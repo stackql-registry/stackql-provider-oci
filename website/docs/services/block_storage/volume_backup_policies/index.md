@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>Creates a new user defined backup policy.&lt;br /&gt;&lt;br /&gt;For more information about Oracle defined backup policies and user defined backup policies,&lt;br /&gt;see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;</td>
@@ -427,20 +427,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a user defined backup policy.&lt;br /&gt; For more information about user defined backup policies,&lt;br /&gt; see &#91;Policy-Based Backups&#93;(/iaas/Content/Block/Tasks/schedulingvolumebackups.htm#UserDefinedBackupPolicies).&lt;br /&gt;&lt;br /&gt; Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.block_storage.volume_backup_policies
+REPLACE oci.block_storage.volume_backup_policies
 SET 
 definedTags = '{{ definedTags }}',
 destinationRegion = '{{ destinationRegion }}',

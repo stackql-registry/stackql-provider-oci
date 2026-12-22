@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new HSM cluster resource.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
@@ -470,20 +470,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Modifies properties of an HSM cluster resource, including `displayName`, `freeformTags` and `definedTags`.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
 
 ```sql
-UPDATE oci.kms.hsm_clusters
+REPLACE oci.kms.hsm_clusters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

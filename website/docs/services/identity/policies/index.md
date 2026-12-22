@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Creates a new policy in the specified compartment (either the tenancy or another of your compartments).&lt;br /&gt;If you're new to policies, see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *name* for the policy, which must be unique across all policies in your tenancy&lt;br /&gt;and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the policy (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdatePolicy&#93;(#/en/identity/20160918/Policy/UpdatePolicy).&lt;br /&gt;&lt;br /&gt;You must specify one or more policy statements in the statements array. For information about writing&lt;br /&gt;policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm) and&lt;br /&gt;&#91;Common Policies&#93;(/Content/Identity/policiescommon/commonpolicies.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;New policies take effect typically within 10 seconds.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-policyId"><code>policyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
     <td>Updates the specified policy. You can update the description or the policy statements themselves.&lt;br /&gt;&lt;br /&gt;Policy changes take effect typically within 10 seconds.&lt;br /&gt;</td>
@@ -523,20 +523,20 @@ versionDate
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified policy. You can update the description or the policy statements themselves.&lt;br /&gt;&lt;br /&gt;Policy changes take effect typically within 10 seconds.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.policies
+REPLACE oci.identity.policies
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

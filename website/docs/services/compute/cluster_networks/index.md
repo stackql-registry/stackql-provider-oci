@@ -215,8 +215,8 @@ The following methods are available for this resource:
     <td>Creates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;A cluster network is a group of high performance computing (HPC), GPU, or optimized bare metal&lt;br /&gt;instances that are connected with an ultra low-latency remote direct memory access (RDMA) network.&lt;br /&gt;Cluster networks with instance pools use instance pools to manage groups of identical instances.&lt;br /&gt;&lt;br /&gt;Use cluster networks with instance pools when you want predictable capacity for a specific number of identical&lt;br /&gt;instances that are managed as a group.&lt;br /&gt;&lt;br /&gt;If you want to manage instances in the RDMA network independently of each other or use different types of instances&lt;br /&gt;in the network group, create a compute cluster by using the &#91;CreateComputeCluster&#93;(#/en/iaas/latest/ComputeCluster/CreateComputeCluster)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create a cluster network,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;The OCID of the cluster network remains the same.&lt;br /&gt;</td>
@@ -492,20 +492,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;The OCID of the cluster network remains the same.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.cluster_networks
+REPLACE oci.compute.cluster_networks
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

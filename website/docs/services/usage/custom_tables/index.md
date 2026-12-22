@@ -140,8 +140,8 @@ The following methods are available for this resource:
     <td>Returns the created custom table.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-customTableId"><code>customTableId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-savedCustomTable"><code>savedCustomTable</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Update a saved custom table by table ID.&lt;br /&gt;</td>
@@ -358,20 +358,20 @@ savedReportId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update a saved custom table by table ID.&lt;br /&gt;
 
 ```sql
-UPDATE oci.usage.custom_tables
+REPLACE oci.usage.custom_tables
 SET 
 savedCustomTable = '{{ savedCustomTable }}'
 WHERE 

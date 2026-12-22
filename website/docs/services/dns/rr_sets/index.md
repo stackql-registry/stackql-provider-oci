@@ -84,8 +84,8 @@ The following methods are available for this resource:
     <td>Gets a list of all records in the specified RRSet.&lt;br /&gt;&lt;br /&gt;The results are sorted by `recordHash` by default. When the zone name is provided as a path parameter&lt;br /&gt;and `PRIVATE` is used for the scope query parameter then the viewId query parameter is required.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-domain"><code>domain</code></a>, <a href="#parameter-rtype"><code>rtype</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td>Replaces records in the specified RRSet.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope&lt;br /&gt;query parameter then the viewId query parameter is required.&lt;br /&gt;</td>
@@ -226,20 +226,20 @@ AND viewId = '{{ viewId }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Replaces records in the specified RRSet.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope&lt;br /&gt;query parameter then the viewId query parameter is required.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.rr_sets
+REPLACE oci.dns.rr_sets
 SET 
 items = '{{ items }}'
 WHERE 

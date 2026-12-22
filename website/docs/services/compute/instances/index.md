@@ -457,8 +457,8 @@ The following methods are available for this resource:
     <td>Creates a new instance in the specified compartment and the specified availability domain.&lt;br /&gt;For general information about instances, see&lt;br /&gt;&#91;Overview of the Compute Service&#93;(/iaas/Content/Compute/Concepts/computeoverview.htm).&lt;br /&gt;&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;For information about availability domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/iaas/Content/General/Concepts/regions.htm).&lt;br /&gt;To get a list of availability domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity and Access Management Service API.&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including instances, get an Oracle-assigned,&lt;br /&gt;unique ID called an Oracle Cloud Identifier (OCID).&lt;br /&gt;When you create a resource, you can find its OCID in the response. You can&lt;br /&gt;also retrieve a resource's OCID by using a List API operation&lt;br /&gt;on that resource type, or by viewing the resource in the Console.&lt;br /&gt;&lt;br /&gt;To launch an instance using an image or a boot volume use the `sourceDetails` parameter in &#91;LaunchInstanceDetails&#93;(#/en/iaas/latest/LaunchInstanceDetails).&lt;br /&gt;&lt;br /&gt;When you launch an instance, it is automatically attached to a virtual&lt;br /&gt;network interface card (VNIC), called the *primary VNIC*. The VNIC&lt;br /&gt;has a private IP address from the subnet's CIDR. You can either assign a&lt;br /&gt;private IP address of your choice or let Oracle automatically assign one.&lt;br /&gt;You can choose whether the instance has a public IP address. To retrieve the&lt;br /&gt;addresses, use the &#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)&lt;br /&gt;operation to get the VNIC ID for the instance, and then call&lt;br /&gt;&#91;GetVnic&#93;(#/en/iaas/latest/Vnic/GetVnic) with the VNIC ID.&lt;br /&gt;&lt;br /&gt;You can later add secondary VNICs to an instance. For more information, see&lt;br /&gt;&#91;Virtual Network Interface Cards (VNICs)&#93;(/iaas/Content/Network/Tasks/managingVNICs.htm).&lt;br /&gt;&lt;br /&gt;To launch an instance from a Marketplace image listing, you must provide the image ID of the&lt;br /&gt;listing resource version that you want, but you also must subscribe to the listing before you try&lt;br /&gt;to launch the instance. To subscribe to the listing, use the &#91;GetAppCatalogListingAgreements&#93;(#/en/iaas/latest/AppCatalogListingResourceVersionAgreements/GetAppCatalogListingAgreements)&lt;br /&gt;operation to get the signature for the terms of use agreement for the desired listing resource version.&lt;br /&gt;Then, call &#91;CreateAppCatalogSubscription&#93;(#/en/iaas/latest/AppCatalogSubscription/CreateAppCatalogSubscription)&lt;br /&gt;with the signature. To get the image ID for the LaunchInstance operation, call&lt;br /&gt;&#91;GetAppCatalogListingResourceVersion&#93;(#/en/iaas/latest/AppCatalogListingResourceVersion/GetAppCatalogListingResourceVersion).&lt;br /&gt;&lt;br /&gt;When launching an instance, you may provide the `securityAttributes` parameter in&lt;br /&gt;&#91;LaunchInstanceDetails&#93;(#/en/iaas/latest/LaunchInstanceDetails) to manage security attributes via the instance, &lt;br /&gt;or in the embedded &#91;CreateVnicDetails&#93;(#/en/iaas/latest/CreateVnicDetails/) to manage security attributes&lt;br /&gt;via the VNIC directly, but not both.  Providing `securityAttributes` in both locations will return a&lt;br /&gt;400 Bad Request response.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates certain fields on the specified instance. Fields that are not provided in the&lt;br /&gt;request will not be updated. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Changes to metadata fields will be reflected in the instance metadata service (this may take&lt;br /&gt;up to a minute).&lt;br /&gt;&lt;br /&gt;The OCID of the instance remains the same.&lt;br /&gt;</td>
@@ -1219,20 +1219,20 @@ timeMaintenanceRebootDue
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates certain fields on the specified instance. Fields that are not provided in the&lt;br /&gt;request will not be updated. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Changes to metadata fields will be reflected in the instance metadata service (this may take&lt;br /&gt;up to a minute).&lt;br /&gt;&lt;br /&gt;The OCID of the instance remains the same.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.instances
+REPLACE oci.compute.instances
 SET 
 agentConfig = '{{ agentConfig }}',
 availabilityConfig = '{{ availabilityConfig }}',

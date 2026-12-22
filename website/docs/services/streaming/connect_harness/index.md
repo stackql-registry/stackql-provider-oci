@@ -124,8 +124,8 @@ The following methods are available for this resource:
     <td>Starts the provisioning of a new connect harness.&lt;br /&gt;To track the progress of the provisioning, you can periodically call &#91;GetConnectHarness&#93;.&lt;br /&gt;In the response, the `lifecycleState` parameter of the &#91;ConnectHarness&#93;(#/en/streaming/20180418/ConnectHarness/) object tells you its current state.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-connectHarnessId"><code>connectHarnessId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the tags applied to the connect harness.&lt;br /&gt;</td>
@@ -305,20 +305,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the tags applied to the connect harness.&lt;br /&gt;
 
 ```sql
-UPDATE oci.streaming.connect_harness
+REPLACE oci.streaming.connect_harness
 SET 
 definedTags = '{{ definedTags }}',
 freeformTags = '{{ freeformTags }}'

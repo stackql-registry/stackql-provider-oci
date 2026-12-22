@@ -84,8 +84,8 @@ The following methods are available for this resource:
     <td>Gets all records in the specified zone.&lt;br /&gt;&lt;br /&gt;The results are sorted by `domain` in alphabetical order by default. For more information about records,&lt;br /&gt;see &#91;Resource Record (RR) TYPEs&#93;(https:​//www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4).&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter&lt;br /&gt;then the viewId query parameter is required.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td>Replaces records in the specified zone with the records specified in the request body.&lt;br /&gt;&lt;br /&gt;If a specified record does not exist, it will be created. If the record exists, then it will be updated&lt;br /&gt;to represent the record in the body of the request. If a record in the zone does not exist in the&lt;br /&gt;request body, the record will be removed from the zone. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;</td>
@@ -237,20 +237,20 @@ AND viewId = '{{ viewId }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Replaces records in the specified zone with the records specified in the request body.&lt;br /&gt;&lt;br /&gt;If a specified record does not exist, it will be created. If the record exists, then it will be updated&lt;br /&gt;to represent the record in the body of the request. If a record in the zone does not exist in the&lt;br /&gt;request body, the record will be removed from the zone. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.zone_records
+REPLACE oci.dns.zone_records
 SET 
 items = '{{ items }}'
 WHERE 

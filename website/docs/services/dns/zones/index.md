@@ -300,8 +300,8 @@ The following methods are available for this resource:
     <td>Creates a new zone in the specified compartment.&lt;br /&gt;&lt;br /&gt;Private zones must have a zone type of `PRIMARY`. Creating a private zone at or under `oraclevcn.com`&lt;br /&gt;within the default protected view of a VCN-dedicated resolver is not permitted.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td>Updates the zone with the specified information.&lt;br /&gt;&lt;br /&gt;Global secondary zones may have their external masters updated. For more information about secondary&lt;br /&gt;zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name&lt;br /&gt;is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId&lt;br /&gt;query parameter is required.&lt;br /&gt;</td>
@@ -700,20 +700,20 @@ zoneType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the zone with the specified information.&lt;br /&gt;&lt;br /&gt;Global secondary zones may have their external masters updated. For more information about secondary&lt;br /&gt;zones, see &#91;Manage DNS Service Zone&#93;(/iaas/Content/DNS/Tasks/managingdnszones.htm). When the zone name&lt;br /&gt;is provided as a path parameter and `PRIVATE` is used for the scope query parameter then the viewId&lt;br /&gt;query parameter is required.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.zones
+REPLACE oci.dns.zones
 SET 
 definedTags = '{{ definedTags }}',
 dnssecState = '{{ dnssecState }}',

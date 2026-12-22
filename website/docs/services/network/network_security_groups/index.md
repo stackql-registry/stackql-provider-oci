@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>Creates a new network security group for the specified VCN.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified network security group.&lt;br /&gt;&lt;br /&gt;To add or remove an existing VNIC from the group, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.&lt;br /&gt;For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).&lt;br /&gt;&lt;br /&gt;To add or remove security rules from the group, use&lt;br /&gt;&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)&lt;br /&gt;or&lt;br /&gt;&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;To edit the contents of existing security rules in the group, use&lt;br /&gt;&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).&lt;br /&gt;</td>
@@ -461,20 +461,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified network security group.&lt;br /&gt;&lt;br /&gt;To add or remove an existing VNIC from the group, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.&lt;br /&gt;For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).&lt;br /&gt;&lt;br /&gt;To add or remove security rules from the group, use&lt;br /&gt;&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)&lt;br /&gt;or&lt;br /&gt;&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;To edit the contents of existing security rules in the group, use&lt;br /&gt;&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.network_security_groups
+REPLACE oci.network.network_security_groups
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Creates a new NAT gateway for the specified VCN. You must also set up a route rule with the&lt;br /&gt;NAT gateway as the rule's target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-natGatewayId"><code>natGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified NAT gateway.&lt;br /&gt;</td>
@@ -515,20 +515,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified NAT gateway.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.nat_gateways
+REPLACE oci.network.nat_gateways
 SET 
 blockTraffic = {{ blockTraffic }},
 definedTags = '{{ definedTags }}',

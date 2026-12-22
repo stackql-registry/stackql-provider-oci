@@ -240,8 +240,8 @@ The following methods are available for this resource:
     <td>Creates a new IPSec connection between the specified DRG and CPE. For more information, see&lt;br /&gt;&#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;If you configure at least one tunnel to use static routing, then in the request you must provide&lt;br /&gt;at least one valid static route (you're allowed a maximum of 10). For example: 10.0.0.0/16.&lt;br /&gt;If you configure both tunnels to use BGP dynamic routing, you can provide an empty list for&lt;br /&gt;the static routes. For more information, see the important note in&lt;br /&gt;&#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the&lt;br /&gt;IPSec connection to reside. Notice that the IPSec connection doesn't have to be in the same compartment&lt;br /&gt;as the DRG, CPE, or other Networking Service components. If you're not sure which compartment to&lt;br /&gt;use, put the IPSec connection in the same compartment as the DRG. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the IPSec connection, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;After creating the IPSec connection, you need to configure your on-premises router&lt;br /&gt;with tunnel-specific information. For tunnel status and the required configuration information, see:&lt;br /&gt;&lt;br /&gt;  * &#91;IPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/)&lt;br /&gt;  * &#91;IPSecConnectionTunnelSharedSecret&#93;(#/en/iaas/latest/IPSecConnectionTunnelSharedSecret/)&lt;br /&gt;&lt;br /&gt;For each tunnel, you need the IP address of Oracle's VPN headend and the shared secret&lt;br /&gt;(that is, the pre-shared key). For more information, see&lt;br /&gt;&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified IPSec connection.&lt;br /&gt;&lt;br /&gt;To update an individual IPSec tunnel's attributes, use&lt;br /&gt;&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).&lt;br /&gt;</td>
@@ -574,20 +574,20 @@ transportType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified IPSec connection.&lt;br /&gt;&lt;br /&gt;To update an individual IPSec tunnel's attributes, use&lt;br /&gt;&#91;UpdateIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/UpdateIPSecConnectionTunnel).&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.ip_sec_connections
+REPLACE oci.network.ip_sec_connections
 SET 
 cpeLocalIdentifier = '{{ cpeLocalIdentifier }}',
 cpeLocalIdentifierType = '{{ cpeLocalIdentifierType }}',

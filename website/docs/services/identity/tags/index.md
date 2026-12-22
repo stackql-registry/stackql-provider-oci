@@ -235,8 +235,8 @@ The following methods are available for this resource:
     <td>Creates a new tag in the specified tag namespace.&lt;br /&gt;&lt;br /&gt;The tag requires either the OCID or the name of the tag namespace that will contain this&lt;br /&gt;tag definition.&lt;br /&gt;&lt;br /&gt;You must specify a *name* for the tag, which must be unique across all tags in the tag namespace&lt;br /&gt;and cannot be changed. The name can contain any ASCII character except the space (_) or period (.) characters.&lt;br /&gt;Names are case insensitive. That means, for example, "myTag" and "mytag" are not allowed in the same namespace.&lt;br /&gt;If you specify a name that's already in use in the tag namespace, a 409 error is returned.&lt;br /&gt;&lt;br /&gt;The tag must have a *description*. It does not have to be unique, and you can change it with&lt;br /&gt;&#91;UpdateTag&#93;(#/en/identity/latest/Tag/UpdateTag).&lt;br /&gt;&lt;br /&gt;The tag must have a value type, which is specified with a validator. Tags can use either a&lt;br /&gt;static value or a list of possible values. Static values are entered by a user applying the tag&lt;br /&gt;to a resource. Lists are created by you and the user must apply a value from the list. Lists&lt;br /&gt;are validiated.&lt;br /&gt;&lt;br /&gt;* If no `validator` is set, the user applying the tag to a resource can type in a static&lt;br /&gt;value or leave the tag value empty.&lt;br /&gt;* If a `validator` is set, the user applying the tag to a resource must select from a list&lt;br /&gt;of values that you supply with &#91;EnumTagDefinitionValidator&#93;(#/en/identity/latest/datatypes/EnumTagDefinitionValidator).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-tagName"><code>tagName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
     <td>Updates the specified tag definition.&lt;br /&gt;&lt;br /&gt;Setting `validator` determines the value type. Tags can use either a static value or a&lt;br /&gt;list of possible values. Static values are entered by a user applying the tag to a resource.&lt;br /&gt;Lists are created by you and the user must apply a value from the list. On update, any values&lt;br /&gt;in a list that were previously set do not change, but new values must pass validation. Values&lt;br /&gt;already applied to a resource do not change.&lt;br /&gt;&lt;br /&gt;You cannot remove list values that appear in a TagDefault. To remove a list value that&lt;br /&gt;appears in a TagDefault, first update the TagDefault to use a different value.&lt;br /&gt;</td>
@@ -521,20 +521,20 @@ validator
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified tag definition.&lt;br /&gt;&lt;br /&gt;Setting `validator` determines the value type. Tags can use either a static value or a&lt;br /&gt;list of possible values. Static values are entered by a user applying the tag to a resource.&lt;br /&gt;Lists are created by you and the user must apply a value from the list. On update, any values&lt;br /&gt;in a list that were previously set do not change, but new values must pass validation. Values&lt;br /&gt;already applied to a resource do not change.&lt;br /&gt;&lt;br /&gt;You cannot remove list values that appear in a TagDefault. To remove a list value that&lt;br /&gt;appears in a TagDefault, first update the TagDefault to use a different value.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.tags
+REPLACE oci.identity.tags
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

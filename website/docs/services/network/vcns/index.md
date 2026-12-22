@@ -320,8 +320,8 @@ The following methods are available for this resource:
     <td>Creates a new virtual cloud network (VCN). For more information, see&lt;br /&gt;&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;&lt;br /&gt;For the VCN, you specify a list of one or more IPv4 CIDR blocks that meet the following criteria:&lt;br /&gt;&lt;br /&gt;- The CIDR blocks must be valid.&lt;br /&gt;- They must not overlap with each other or with the on-premises network CIDR block.&lt;br /&gt;- The number of CIDR blocks does not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;&lt;br /&gt;For a CIDR block, Oracle recommends that you use one of the private IP address ranges specified in &#91;RFC 1918&#93;(https:​//tools.ietf.org/html/rfc1918) (10.0.0.0/8, 172.16/12, and 192.168/16). Example:&lt;br /&gt;172.16.0.0/16. The CIDR blocks can range from /16 to /30.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the VCN to&lt;br /&gt;reside. Consult an Oracle Cloud Infrastructure administrator in your organization if you're not sure which&lt;br /&gt;compartment to use. Notice that the VCN doesn't have to be in the same compartment as the subnets or other&lt;br /&gt;Networking Service components. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VCN, otherwise a default is provided. It does not have to&lt;br /&gt;be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the VCN, which is required if you want the instances to use the&lt;br /&gt;Interent and VCN Resolver option for DNS in the VCN. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;&lt;br /&gt;The VCN automatically comes with a default route table, default security list, and default set of DHCP options.&lt;br /&gt;The &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) for each is returned in the response. You can't delete these default objects, but you can change their&lt;br /&gt;contents (that is, change the route rules, security list rules, and so on).&lt;br /&gt;&lt;br /&gt;The VCN and subnets you create are not accessible until you attach an internet gateway or set up a Site-to-Site VPN&lt;br /&gt;or FastConnect. For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified VCN.&lt;br /&gt;</td>
@@ -747,20 +747,20 @@ vcnDomainName
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified VCN.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.vcns
+REPLACE oci.network.vcns
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

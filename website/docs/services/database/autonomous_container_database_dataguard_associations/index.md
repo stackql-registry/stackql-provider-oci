@@ -290,8 +290,8 @@ The following methods are available for this resource:
     <td>**Deprecated.** Use the &#91;AddStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/AddStandbyAutonomousContainerDatabase) operation to create a new Autonomous Data Guard association. An Autonomous Data Guard association represents the replication relationship between the&lt;br /&gt;specified Autonomous Container database and a peer Autonomous Container database. For more information, see &#91;Using Oracle Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/#articletitle.html).        &lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>**Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.&lt;br /&gt;</td>
@@ -601,20 +601,20 @@ transportLag
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 **Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.autonomous_container_database_dataguard_associations
+REPLACE oci.database.autonomous_container_database_dataguard_associations
 SET 
 fastStartFailOverLagLimitInSeconds = {{ fastStartFailOverLagLimitInSeconds }},
 isAutomaticFailoverEnabled = {{ isAutomaticFailoverEnabled }},

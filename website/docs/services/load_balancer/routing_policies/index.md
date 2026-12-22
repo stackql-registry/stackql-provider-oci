@@ -140,8 +140,8 @@ The following methods are available for this resource:
     <td>Adds a routing policy to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-routingPolicyName"><code>routingPolicyName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-rules"><code>rules</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;routing policy rules in a routing policy.&lt;br /&gt;&lt;br /&gt;To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.&lt;br /&gt;</td>
@@ -331,20 +331,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Overwrites an existing routing policy on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;routing policy rules in a routing policy.&lt;br /&gt;&lt;br /&gt;To add a new routing rule to a routing policy, the body must include both the new routing rule to add and the existing rules to retain.&lt;br /&gt;
 
 ```sql
-UPDATE oci.load_balancer.routing_policies
+REPLACE oci.load_balancer.routing_policies
 SET 
 conditionLanguageVersion = '{{ conditionLanguageVersion }}',
 rules = '{{ rules }}'

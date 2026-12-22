@@ -196,8 +196,8 @@ The following methods are available for this resource:
     <td>Creates a backup destination in an Exadata Cloud@Customer system.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-backupDestinationId"><code>backupDestinationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>If no database is associated with the backup destination:&lt;br /&gt;- For a RECOVERY_APPLIANCE backup destination, updates the connection string and/or the list of VPC users.&lt;br /&gt;- For an NFS backup destination, updates the NFS location.&lt;br /&gt;</td>
@@ -411,20 +411,20 @@ vpcUsers
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 If no database is associated with the backup destination:&lt;br /&gt;- For a RECOVERY_APPLIANCE backup destination, updates the connection string and/or the list of VPC users.&lt;br /&gt;- For an NFS backup destination, updates the NFS location.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.backup_destinations
+REPLACE oci.database.backup_destinations
 SET 
 connectionString = '{{ connectionString }}',
 definedTags = '{{ definedTags }}',

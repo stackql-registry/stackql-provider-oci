@@ -225,8 +225,8 @@ The following methods are available for this resource:
     <td>Creates a new network source in your tenancy.&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the tenancy&lt;br /&gt;is simply the root compartment). Notice that IAM resources (users, groups, compartments, and some policies)&lt;br /&gt;reside within the tenancy itself, unlike cloud resources such as compute instances, which typically&lt;br /&gt;reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the network source, which must be unique across all network sources in your&lt;br /&gt;tenancy, and cannot be changed.&lt;br /&gt;You can use this name or the OCID when writing policies that apply to the network source. For more information&lt;br /&gt;about policies, see &#91;How Policies Work&#93;(/Content/Identity/policieshow/how-policies-work.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the network source (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with &#91;UpdateNetworkSource&#93;(#/en/identity/20160918/NetworkSource/UpdateNetworkSource).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before using the&lt;br /&gt;object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;After your network resource is created, you can use it in policy to restrict access to only requests made from an allowed&lt;br /&gt;IP address specified in your network source. For more information, see &#91;Managing Network Sources&#93;(/Content/Identity/Tasks/managingnetworksources.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-networkSourceId"><code>networkSourceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified network source.&lt;br /&gt;</td>
@@ -490,20 +490,20 @@ virtualSourceList
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified network source.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.network_sources
+REPLACE oci.identity.network_sources
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

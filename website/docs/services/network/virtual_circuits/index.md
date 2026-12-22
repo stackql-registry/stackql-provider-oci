@@ -420,8 +420,8 @@ The following methods are available for this resource:
     <td>Creates a new virtual circuit to use with Oracle Cloud&lt;br /&gt;Infrastructure FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the virtual circuit to reside. If you're&lt;br /&gt;not sure which compartment to use, put the virtual circuit in the&lt;br /&gt;same compartment with the DRG it's using. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the virtual circuit.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;**Important:** When creating a virtual circuit, you specify a DRG for&lt;br /&gt;the traffic to flow through. Make sure you attach the DRG to your&lt;br /&gt;VCN and confirm the VCN's routing sends traffic to the DRG. Otherwise&lt;br /&gt;traffic will not flow. For more information, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified virtual circuit. This can be called by&lt;br /&gt;either the customer who owns the virtual circuit, or the&lt;br /&gt;provider (when provisioning or de-provisioning the virtual&lt;br /&gt;circuit from their end). The documentation for&lt;br /&gt;&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)&lt;br /&gt;indicates who can update each property of the virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If the virtual circuit is working and in the&lt;br /&gt;PROVISIONED state, updating any of the network-related properties&lt;br /&gt;(such as the DRG being used, the BGP ASN, and so on) will cause the virtual&lt;br /&gt;circuit's state to switch to PROVISIONING and the related BGP&lt;br /&gt;session to go down. After Oracle re-provisions the virtual circuit,&lt;br /&gt;its state will return to PROVISIONED. Make sure you confirm that&lt;br /&gt;the associated BGP session is back up. For more information&lt;br /&gt;about the various states and how to test connectivity, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;To change the list of public IP prefixes for a public virtual circuit,&lt;br /&gt;use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)&lt;br /&gt;and&lt;br /&gt;&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).&lt;br /&gt;Updating the list of prefixes does NOT cause the BGP session to go down. However,&lt;br /&gt;Oracle must verify the customer's ownership of each added prefix before&lt;br /&gt;traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;</td>
@@ -871,20 +871,20 @@ virtualCircuitRedundancyMetadata
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified virtual circuit. This can be called by&lt;br /&gt;either the customer who owns the virtual circuit, or the&lt;br /&gt;provider (when provisioning or de-provisioning the virtual&lt;br /&gt;circuit from their end). The documentation for&lt;br /&gt;&#91;UpdateVirtualCircuitDetails&#93;(#/en/iaas/latest/requests/UpdateVirtualCircuitDetails)&lt;br /&gt;indicates who can update each property of the virtual circuit.&lt;br /&gt;&lt;br /&gt;**Important:** If the virtual circuit is working and in the&lt;br /&gt;PROVISIONED state, updating any of the network-related properties&lt;br /&gt;(such as the DRG being used, the BGP ASN, and so on) will cause the virtual&lt;br /&gt;circuit's state to switch to PROVISIONING and the related BGP&lt;br /&gt;session to go down. After Oracle re-provisions the virtual circuit,&lt;br /&gt;its state will return to PROVISIONED. Make sure you confirm that&lt;br /&gt;the associated BGP session is back up. For more information&lt;br /&gt;about the various states and how to test connectivity, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;To change the list of public IP prefixes for a public virtual circuit,&lt;br /&gt;use &#91;BulkAddVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkAddVirtualCircuitPublicPrefixes)&lt;br /&gt;and&lt;br /&gt;&#91;BulkDeleteVirtualCircuitPublicPrefixes&#93;(#/en/iaas/latest/VirtualCircuitPublicPrefix/BulkDeleteVirtualCircuitPublicPrefixes).&lt;br /&gt;Updating the list of prefixes does NOT cause the BGP session to go down. However,&lt;br /&gt;Oracle must verify the customer's ownership of each added prefix before&lt;br /&gt;traffic for that prefix will flow across the virtual circuit.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.virtual_circuits
+REPLACE oci.network.virtual_circuits
 SET 
 bandwidthShapeName = '{{ bandwidthShapeName }}',
 bgpAdminState = '{{ bgpAdminState }}',

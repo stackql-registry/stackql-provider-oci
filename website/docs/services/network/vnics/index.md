@@ -179,8 +179,8 @@ The following methods are available for this resource:
     <td>Gets the information for the specified virtual network interface card (VNIC).&lt;br /&gt;You can get the VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) from the&lt;br /&gt;&#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)&lt;br /&gt;operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vnicId"><code>vnicId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified VNIC.&lt;br /&gt;</td>
@@ -262,20 +262,20 @@ AND region = '{{ region }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified VNIC.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.vnics
+REPLACE oci.network.vnics
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

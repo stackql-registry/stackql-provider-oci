@@ -310,8 +310,8 @@ The following methods are available for this resource:
     <td>Creates a new external container database resource.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-externalContainerDatabaseId"><code>externalContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the properties of&lt;br /&gt;an &#91;ExternalContainerDatabase&#93;(#/en/database/latest/datatypes/CreateExternalContainerDatabaseDetails) resource,&lt;br /&gt;such as the display name.&lt;br /&gt;</td>
@@ -589,20 +589,20 @@ timeZone
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of&lt;br /&gt;an &#91;ExternalContainerDatabase&#93;(#/en/database/latest/datatypes/CreateExternalContainerDatabaseDetails) resource,&lt;br /&gt;such as the display name.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.external_container_databases
+REPLACE oci.database.external_container_databases
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

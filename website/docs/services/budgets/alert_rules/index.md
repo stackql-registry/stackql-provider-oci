@@ -260,8 +260,8 @@ The following methods are available for this resource:
     <td>Creates a new Alert Rule.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-budgetId"><code>budgetId</code></a>, <a href="#parameter-alertRuleId"><code>alertRuleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update an Alert Rule for the budget identified by the OCID.</td>
@@ -559,20 +559,20 @@ version
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update an Alert Rule for the budget identified by the OCID.
 
 ```sql
-UPDATE oci.budgets.alert_rules
+REPLACE oci.budgets.alert_rules
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

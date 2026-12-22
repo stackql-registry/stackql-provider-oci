@@ -94,8 +94,8 @@ The following methods are available for this resource:
     <td>Returns the current state of a consumer group.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-groupName"><code>groupName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.&lt;br /&gt;</td>
@@ -167,20 +167,20 @@ AND opc-request-id = '{{ opc-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.&lt;br /&gt;
 
 ```sql
-UPDATE oci.streaming.groups
+REPLACE oci.streaming.groups
 SET 
 time = '{{ time }}',
 type = '{{ type }}'

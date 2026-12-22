@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new attachment between a steering policy and a domain, giving the&lt;br /&gt;policy permission to answer queries for the specified domain. A steering policy must&lt;br /&gt;be attached to a domain for the policy to answer DNS queries for that domain.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, the attachment is automatically placed&lt;br /&gt;into the same compartment as the domain's zone.&lt;br /&gt;&lt;br /&gt;Attachments cannot be created for private zones.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-steeringPolicyAttachmentId"><code>steeringPolicyAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
     <td>Updates the specified steering policy attachment with your new information.&lt;br /&gt;</td>
@@ -523,20 +523,20 @@ zoneId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified steering policy attachment with your new information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.steering_policy_attachments
+REPLACE oci.dns.steering_policy_attachments
 SET 
 displayName = '{{ displayName }}'
 WHERE 

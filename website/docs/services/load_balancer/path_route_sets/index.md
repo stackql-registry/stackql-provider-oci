@@ -130,8 +130,8 @@ The following methods are available for this resource:
     <td>Adds a path route set to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-pathRouteSetName"><code>pathRouteSetName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-pathRoutes"><code>pathRoutes</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;path route rules in a path route set.&lt;br /&gt;&lt;br /&gt;To add a new path route rule to a path route set, the `pathRoutes` in the&lt;br /&gt;&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include&lt;br /&gt;both the new path route rule to add and the existing path route rules to retain.&lt;br /&gt;</td>
@@ -301,20 +301,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;path route rules in a path route set.&lt;br /&gt;&lt;br /&gt;To add a new path route rule to a path route set, the `pathRoutes` in the&lt;br /&gt;&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include&lt;br /&gt;both the new path route rule to add and the existing path route rules to retain.&lt;br /&gt;
 
 ```sql
-UPDATE oci.load_balancer.path_route_sets
+REPLACE oci.load_balancer.path_route_sets
 SET 
 pathRoutes = '{{ pathRoutes }}'
 WHERE 

@@ -220,8 +220,8 @@ The following methods are available for this resource:
     <td>Creates a new tag namespace in the specified compartment.&lt;br /&gt;&lt;br /&gt;You must specify the compartment ID in the request object (remember that the tenancy is simply the root&lt;br /&gt;compartment).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the namespace, which must be unique across all namespaces in your tenancy&lt;br /&gt;and cannot be changed. The name can contain any ASCII character except the space (_) or period (.).&lt;br /&gt;Names are case insensitive. That means, for example, "myNamespace" and "mynamespace" are not allowed&lt;br /&gt;in the same tenancy. Once you created a namespace, you cannot change the name.&lt;br /&gt;If you specify a name that's already in use in the tenancy, a 409 error is returned.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the namespace.&lt;br /&gt;It does not have to be unique, and you can change it with&lt;br /&gt;&#91;UpdateTagNamespace&#93;(#/en/identity/latest/TagNamespace/UpdateTagNamespace).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
     <td>Updates the the specified tag namespace. You can't update the namespace name.&lt;br /&gt;&lt;br /&gt;Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a&lt;br /&gt;namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.&lt;br /&gt;To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,&lt;br /&gt;using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see&lt;br /&gt;&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).&lt;br /&gt;&lt;br /&gt;You can't add a namespace with the same name as a retired namespace in the same tenancy.&lt;br /&gt;</td>
@@ -494,20 +494,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the the specified tag namespace. You can't update the namespace name.&lt;br /&gt;&lt;br /&gt;Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a&lt;br /&gt;namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.&lt;br /&gt;To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,&lt;br /&gt;using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see&lt;br /&gt;&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).&lt;br /&gt;&lt;br /&gt;You can't add a namespace with the same name as a retired namespace in the same tenancy.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.tag_namespaces
+REPLACE oci.identity.tag_namespaces
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

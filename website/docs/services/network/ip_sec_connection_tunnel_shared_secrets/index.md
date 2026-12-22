@@ -84,8 +84,8 @@ The following methods are available for this resource:
     <td>Gets the specified tunnel's shared secret (pre-shared key). To get other information&lt;br /&gt;about the tunnel, use &#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the shared secret (pre-shared key) for the specified tunnel.&lt;br /&gt;&lt;br /&gt;**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.&lt;br /&gt;</td>
@@ -154,20 +154,20 @@ AND region = '{{ region }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the shared secret (pre-shared key) for the specified tunnel.&lt;br /&gt;&lt;br /&gt;**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.ip_sec_connection_tunnel_shared_secrets
+REPLACE oci.network.ip_sec_connection_tunnel_shared_secrets
 SET 
 sharedSecret = '{{ sharedSecret }}'
 WHERE 

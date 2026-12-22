@@ -205,8 +205,8 @@ The following methods are available for this resource:
     <td>Creates a new compute capacity topology in the specified compartment and availability domain.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies provide the RDMA network topology of your bare metal hosts so that you can launch&lt;br /&gt;instances on your bare metal hosts with targeted network locations.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies report the health status of your bare metal hosts.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeCapacityTopologyId"><code>computeCapacityTopologyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.&lt;br /&gt;</td>
@@ -469,20 +469,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.compute_capacity_topologies
+REPLACE oci.compute.compute_capacity_topologies
 SET 
 capacitySource = '{{ capacitySource }}',
 definedTags = '{{ definedTags }}',

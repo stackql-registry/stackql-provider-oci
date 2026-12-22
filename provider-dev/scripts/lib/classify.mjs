@@ -101,6 +101,12 @@ export function classifyOperation({ indexKey, catalogService, pathKey, verb, op 
     return { service, resource: pluralize(toSnake(m[1])), methodName: 'launch', sqlVerb: 'insert', skipReason: '' };
   }
   if ((m = opId.match(/^Update(.+)$/))) {
+    // fleet mapping rule (2026-12-22): a PUT that modifies a resource's
+    // properties is REPLACE (method `replace`); PATCH and POST updates
+    // (e.g. object storage UpdateBucket) stay UPDATE
+    if (verb === 'put') {
+      return { service, resource: pluralize(toSnake(m[1])), methodName: 'replace', sqlVerb: 'replace', skipReason: '' };
+    }
     return { service, resource: pluralize(toSnake(m[1])), methodName: 'update', sqlVerb: 'update', skipReason: '' };
   }
   if (verb === 'delete' && (m = opId.match(/^Delete(.+)$/))) {

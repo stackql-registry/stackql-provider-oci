@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a single mapping between an IdP group and an IAM Service&lt;br /&gt;&#91;group&#93;(#/en/identity/20160918/Group/).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-mappingId"><code>mappingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified group mapping.&lt;br /&gt;</td>
@@ -381,20 +381,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 **Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified group mapping.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.idp_group_mappings
+REPLACE oci.identity.idp_group_mappings
 SET 
 groupId = '{{ groupId }}',
 idpGroupName = '{{ idpGroupName }}'

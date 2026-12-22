@@ -130,8 +130,8 @@ The following methods are available for this resource:
     <td>Creates a new rule set associated with the specified load balancer. For more information, see&lt;br /&gt;&#91;Managing Rule Sets&#93;(/Content/Balance/Tasks/managingrulesets.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-ruleSetName"><code>ruleSetName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-items"><code>items</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Overwrites an existing set of rules on the specified load balancer. Use this operation to add or alter&lt;br /&gt;the rules in a rule set.&lt;br /&gt;&lt;br /&gt;To add a new rule to a set, the body must include both the new rule to add and the existing rules to retain.&lt;br /&gt;</td>
@@ -298,20 +298,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Overwrites an existing set of rules on the specified load balancer. Use this operation to add or alter&lt;br /&gt;the rules in a rule set.&lt;br /&gt;&lt;br /&gt;To add a new rule to a set, the body must include both the new rule to add and the existing rules to retain.&lt;br /&gt;
 
 ```sql
-UPDATE oci.load_balancer.rule_sets
+REPLACE oci.load_balancer.rule_sets
 SET 
 items = '{{ items }}'
 WHERE 

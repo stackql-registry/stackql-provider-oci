@@ -240,8 +240,8 @@ The following methods are available for this resource:
     <td>Creates a VLAN in the specified VCN and the specified compartment.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vlanId"><code>vlanId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified VLAN. Note that this operation might require changes to all&lt;br /&gt;the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.&lt;br /&gt;</td>
@@ -553,20 +553,20 @@ vlanTag
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified VLAN. Note that this operation might require changes to all&lt;br /&gt;the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.vlans
+REPLACE oci.network.vlans
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

@@ -270,8 +270,8 @@ The following methods are available for this resource:
     <td>Creates an IPv6 for the specified VNIC.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipv6Id"><code>ipv6Id</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  * Move an IPv6 to a different VNIC in the same subnet.&lt;br /&gt;  * Enable/disable internet access for an IPv6.&lt;br /&gt;  * Change the display name for an IPv6.&lt;br /&gt;  * Update resource tags for an IPv6.&lt;br /&gt;</td>
@@ -628,20 +628,20 @@ vnicId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified IPv6. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  * Move an IPv6 to a different VNIC in the same subnet.&lt;br /&gt;  * Enable/disable internet access for an IPv6.&lt;br /&gt;  * Change the display name for an IPv6.&lt;br /&gt;  * Update resource tags for an IPv6.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.ipv6s
+REPLACE oci.network.ipv6s
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

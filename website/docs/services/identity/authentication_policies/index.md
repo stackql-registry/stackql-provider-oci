@@ -94,8 +94,8 @@ The following methods are available for this resource:
     <td>Gets the authentication policy for the given tenancy. You must specify your tenant's OCID as the value for&lt;br /&gt;the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates authentication policy for the specified tenancy.&lt;br /&gt;</td>
@@ -160,20 +160,20 @@ AND region = '{{ region }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates authentication policy for the specified tenancy.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.authentication_policies
+REPLACE oci.identity.authentication_policies
 SET 
 networkPolicy = '{{ networkPolicy }}',
 passwordPolicy = '{{ passwordPolicy }}'

@@ -84,8 +84,8 @@ The following methods are available for this resource:
     <td>Gets the Vault service encryption key assigned to the specified boot volume.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified volume with a new Vault service master encryption key.&lt;br /&gt;</td>
@@ -156,20 +156,20 @@ AND if-match = '{{ if-match }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified volume with a new Vault service master encryption key.&lt;br /&gt;
 
 ```sql
-UPDATE oci.block_storage.boot_volume_kms_keys
+REPLACE oci.block_storage.boot_volume_kms_keys
 SET 
 kmsKeyId = '{{ kmsKeyId }}'
 WHERE 

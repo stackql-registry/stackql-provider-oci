@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new tag default in the specified compartment for the specified tag definition.&lt;br /&gt;&lt;br /&gt;If you specify that a value is required, a value is set during resource creation (either by&lt;br /&gt;the user creating the resource or another tag defualt). If no value is set, resource creation&lt;br /&gt;is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td><a href="#parameter-isLockOverride"><code>isLockOverride</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified tag default. If you specify that a value is required, a value is set&lt;br /&gt;during resource creation (either by the user creating the resource or another tag defualt).&lt;br /&gt;If no value is set, resource creation is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;</td>
@@ -486,20 +486,20 @@ value
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified tag default. If you specify that a value is required, a value is set&lt;br /&gt;during resource creation (either by the user creating the resource or another tag defualt).&lt;br /&gt;If no value is set, resource creation is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.tag_defaults
+REPLACE oci.identity.tag_defaults
 SET 
 isRequired = {{ isRequired }},
 value = '{{ value }}'

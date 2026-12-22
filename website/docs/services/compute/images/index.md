@@ -270,8 +270,8 @@ The following methods are available for this resource:
     <td>Creates a boot disk image for the specified instance or imports an exported image from the Oracle Cloud Infrastructure Object Storage service.&lt;br /&gt;&lt;br /&gt;When creating a new image, you must provide the OCID of the instance you want to use as the basis for the image, and&lt;br /&gt;the OCID of the compartment containing that instance. For more information about images,&lt;br /&gt;see &#91;Managing Custom Images&#93;(/iaas/Content/Compute/Tasks/managingcustomimages.htm).&lt;br /&gt;&lt;br /&gt;When importing an exported image from Object Storage, you specify the source information&lt;br /&gt;in &#91;ImageSourceDetails&#93;(#/en/iaas/latest/requests/ImageSourceDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the namespace, bucket name, and object name,&lt;br /&gt;use &#91;ImageSourceViaObjectStorageTupleDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageTupleDetails).&lt;br /&gt;&lt;br /&gt;When importing an image based on the Object Storage URL, use&lt;br /&gt;&#91;ImageSourceViaObjectStorageUriDetails&#93;(#/en/iaas/latest/requests/ImageSourceViaObjectStorageUriDetails).&lt;br /&gt;See &#91;Object Storage URLs&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm#URLs) and &#91;Using Pre-Authenticated Requests&#93;(/iaas/Content/Object/Tasks/usingpreauthenticatedrequests.htm)&lt;br /&gt;for constructing URLs for image import/export.&lt;br /&gt;&lt;br /&gt;For more information about importing exported images, see&lt;br /&gt;&#91;Image Import/Export&#93;(/iaas/Content/Compute/Tasks/imageimportexport.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the image, which is simply a friendly name or description.&lt;br /&gt;It does not have to be unique, and you can change it. See &#91;UpdateImage&#93;(#/en/iaas/latest/Image/UpdateImage).&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the display name of the image. Avoid entering confidential information.&lt;br /&gt;</td>
@@ -597,20 +597,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the display name of the image. Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.images
+REPLACE oci.compute.images
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

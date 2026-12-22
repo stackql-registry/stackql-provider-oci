@@ -121,8 +121,8 @@ The following methods are available for this resource:
     <td>Creates a new secret key for the specified user. Secret keys are used for authentication with the Object Storage Service's Amazon S3&lt;br /&gt;compatible API. The secret key consists of an Access Key/Secret Key pair. For information, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/access/managing-user-credentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the secret key (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateCustomerSecretKey&#93;(#/en/identity/20160918/CustomerSecretKeySummary/UpdateCustomerSecretKey).&lt;br /&gt;&lt;br /&gt;Every user has permission to create a secret key for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create a secret key for any user, including themselves.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-customerSecretKeyId"><code>customerSecretKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified secret key's description.&lt;br /&gt;</td>
@@ -270,20 +270,20 @@ userId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified secret key's description.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.customer_secret_keys
+REPLACE oci.identity.customer_secret_keys
 SET 
 displayName = '{{ displayName }}'
 WHERE 

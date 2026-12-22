@@ -320,8 +320,8 @@ The following methods are available for this resource:
     <td>Creates a new secret according to the details of the request.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the properties of a secret. Specifically, you can update the version number of the secret to make&lt;br /&gt;that version number the current version. You can also update a secret's description, its free-form or defined tags, rules&lt;br /&gt;and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the&lt;br /&gt;same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;</td>
@@ -697,20 +697,20 @@ vaultId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of a secret. Specifically, you can update the version number of the secret to make&lt;br /&gt;that version number the current version. You can also update a secret's description, its free-form or defined tags, rules&lt;br /&gt;and the secret contents. Updating the secret content automatically creates a new secret version. You cannot, however, update the current secret version number, secret contents, and secret rules at the&lt;br /&gt;same time. Furthermore, the secret must in an `ACTIVE` lifecycle state to be updated.&lt;br /&gt;&lt;br /&gt;This operation is not supported by the Oracle Cloud Infrastructure Terraform Provider.&lt;br /&gt;
 
 ```sql
-UPDATE oci.vault.secrets
+REPLACE oci.vault.secrets
 SET 
 currentVersionNumber = {{ currentVersionNumber }},
 definedTags = '{{ definedTags }}',

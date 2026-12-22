@@ -340,8 +340,8 @@ The following methods are available for this resource:
     <td>Creates a new subnet in the specified VCN. You can't change the size of the subnet after creation,&lt;br /&gt;so it's important to think about the size of subnets you need before creating them.&lt;br /&gt;For more information, see &#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;For information on the number of subnets you can have in a VCN, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the subnet&lt;br /&gt;to reside. Notice that the subnet doesn't have to be in the same compartment as the VCN, route tables, or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the subnet in&lt;br /&gt;the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs,&lt;br /&gt;see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a route table with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default route table. For more information about route tables, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a security list with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default security list. For more information about security lists, see&lt;br /&gt;&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a set of DHCP options with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default set. For more information about DHCP options, see&lt;br /&gt;&#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the subnet, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the subnet, which is required if you want the Internet and&lt;br /&gt;VCN Resolver to resolve hostnames for instances in the subnet. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified subnet.&lt;br /&gt;</td>
@@ -779,20 +779,20 @@ virtualRouterMac
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified subnet.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.subnets
+REPLACE oci.network.subnets
 SET 
 definedTags = '{{ definedTags }}',
 dhcpOptionsId = '{{ dhcpOptionsId }}',

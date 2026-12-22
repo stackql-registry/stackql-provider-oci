@@ -200,8 +200,8 @@ The following methods are available for this resource:
     <td>Creates a new dynamic routing gateway (DRG) in the specified compartment. For more information,&lt;br /&gt;see &#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the DRG to reside. Notice that the DRG doesn't have to be in the same compartment as the VCN,&lt;br /&gt;the DRG attachment, or other Networking Service components. If you're not sure which compartment&lt;br /&gt;to use, put the DRG in the same compartment as the VCN. For more information about compartments&lt;br /&gt;and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the DRG, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified DRG's display name or tags. Avoid entering confidential information.&lt;br /&gt;</td>
@@ -433,20 +433,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified DRG's display name or tags. Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.drgs
+REPLACE oci.network.drgs
 SET 
 defaultDrgRouteTables = '{{ defaultDrgRouteTables }}',
 definedTags = '{{ definedTags }}',

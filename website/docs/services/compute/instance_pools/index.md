@@ -237,8 +237,8 @@ The following methods are available for this resource:
     <td>Creates an instance pool.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance pool,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Update the specified instance pool.&lt;br /&gt;&lt;br /&gt;The OCID of the instance pool remains the same.&lt;br /&gt;</td>
@@ -683,20 +683,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update the specified instance pool.&lt;br /&gt;&lt;br /&gt;The OCID of the instance pool remains the same.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.instance_pools
+REPLACE oci.compute.instance_pools
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

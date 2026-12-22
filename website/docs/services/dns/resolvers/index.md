@@ -238,8 +238,8 @@ The following methods are available for this resource:
     <td>Gets a list of all resolvers within a compartment.&lt;br /&gt;&lt;br /&gt;The collection can be filtered by display name, id, or lifecycle state. It can be sorted&lt;br /&gt;on creation time or displayName both in ASC or DESC order. Note that when no lifecycleState&lt;br /&gt;query parameter is provided, the collection does not include resolvers in the DELETED&lt;br /&gt;lifecycleState to be consistent with other operations of the API.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resolverId"><code>resolverId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
     <td>Updates the specified resolver with your new information.&lt;br /&gt;</td>
@@ -431,20 +431,20 @@ AND scope = '{{ scope }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified resolver with your new information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.resolvers
+REPLACE oci.dns.resolvers
 SET 
 attachedViews = '{{ attachedViews }}',
 definedTags = '{{ definedTags }}',

@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Creates a new compute capacity reservation in the specified compartment and availability domain.&lt;br /&gt;Compute capacity reservations let you reserve instances in a compartment.&lt;br /&gt;When you launch an instance using this reservation, you are assured that you have enough space for your instance,&lt;br /&gt;and you won't get out of capacity errors.&lt;br /&gt;For more information, see &#91;Reserved Capacity&#93;(/iaas/Content/Compute/Tasks/reserve-capacity.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-capacityReservationId"><code>capacityReservationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified capacity reservation and its associated capacity configurations.&lt;br /&gt;Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
@@ -528,20 +528,20 @@ usedInstanceCount
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified capacity reservation and its associated capacity configurations.&lt;br /&gt;Fields that are not provided in the request will not be updated. Capacity configurations that are not included will be deleted.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.compute_capacity_reservations
+REPLACE oci.compute.compute_capacity_reservations
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

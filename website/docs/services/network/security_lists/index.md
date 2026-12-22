@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new security list for the specified VCN. For more information&lt;br /&gt;about security lists, see &#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;For information on the number of rules you can have in a security list, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the security&lt;br /&gt;list to reside. Notice that the security list doesn't have to be in the same compartment as the VCN, subnets,&lt;br /&gt;or other Networking Service components. If you're not sure which compartment to use, put the security&lt;br /&gt;list in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the security list, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-securityListId"><code>securityListId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified security list's display name or rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire&lt;br /&gt;existing objects.&lt;br /&gt;</td>
@@ -521,20 +521,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified security list's display name or rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire&lt;br /&gt;existing objects.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.security_lists
+REPLACE oci.network.security_lists
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

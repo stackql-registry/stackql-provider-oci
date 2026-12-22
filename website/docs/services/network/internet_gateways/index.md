@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new internet gateway for the specified VCN. For more information, see&lt;br /&gt;&#91;Access to the Internet&#93;(/iaas/Content/Network/Tasks/managingIGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the Internet&lt;br /&gt;Gateway to reside. Notice that the internet gateway doesn't have to be in the same compartment as the VCN or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the Internet&lt;br /&gt;Gateway in the same compartment with the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the internet gateway, otherwise a default is provided. It&lt;br /&gt;does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For traffic to flow between a subnet and an internet gateway, you must create a route rule accordingly in&lt;br /&gt;the subnet's route table (for example, 0.0.0.0/0 &gt; internet gateway). See&lt;br /&gt;&#91;UpdateRouteTable&#93;(#/en/iaas/latest/RouteTable/UpdateRouteTable).&lt;br /&gt;&lt;br /&gt;You must specify whether the internet gateway is enabled when you create it. If it's disabled, that means no&lt;br /&gt;traffic will flow to/from the internet even if there's a route rule that enables that traffic. You can later&lt;br /&gt;use &#91;UpdateInternetGateway&#93;(#/en/iaas/latest/InternetGateway/UpdateInternetGateway) to easily disable/enable&lt;br /&gt;the gateway without changing the route rule.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-igId"><code>igId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified internet gateway. You can disable/enable it, or change its display name&lt;br /&gt;or tags. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;If the gateway is disabled, that means no traffic will flow to/from the internet even if there's&lt;br /&gt;a route rule that enables that traffic.&lt;br /&gt;</td>
@@ -477,20 +477,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified internet gateway. You can disable/enable it, or change its display name&lt;br /&gt;or tags. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;If the gateway is disabled, that means no traffic will flow to/from the internet even if there's&lt;br /&gt;a route rule that enables that traffic.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.internet_gateways
+REPLACE oci.network.internet_gateways
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

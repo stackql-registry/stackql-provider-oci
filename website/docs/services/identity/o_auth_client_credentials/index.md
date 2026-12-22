@@ -131,8 +131,8 @@ The following methods are available for this resource:
     <td>Creates Oauth token for the user&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-oauth2ClientCredentialId"><code>oauth2ClientCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-scopes"><code>scopes</code></a>, <a href="#parameter-passwordReset"><code>passwordReset</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates Oauth token for the user&lt;br /&gt;</td>
@@ -316,20 +316,20 @@ userId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates Oauth token for the user&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.o_auth_client_credentials
+REPLACE oci.identity.o_auth_client_credentials
 SET 
 description = '{{ description }}',
 isResetPassword = {{ isResetPassword }},

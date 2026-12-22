@@ -280,8 +280,8 @@ The following methods are available for this resource:
     <td>Creates a new dedicated virtual machine host in the specified compartment and the specified availability domain.&lt;br /&gt;Dedicated virtual machine hosts enable you to run your Compute virtual machine (VM) instances on dedicated servers&lt;br /&gt;that are a single tenant and not shared with other customers.&lt;br /&gt;For more information, see &#91;Dedicated Virtual Machine Hosts&#93;(/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dedicatedVmHostId"><code>dedicatedVmHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.&lt;br /&gt;If an attribute value is not included, it will not be updated.&lt;br /&gt;</td>
@@ -639,20 +639,20 @@ totalOcpus
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.&lt;br /&gt;If an attribute value is not included, it will not be updated.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.dedicated_vm_hosts
+REPLACE oci.compute.dedicated_vm_hosts
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

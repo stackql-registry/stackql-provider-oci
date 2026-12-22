@@ -330,8 +330,8 @@ The following methods are available for this resource:
     <td>Creates a virtual test access point (VTAP) in the specified compartment.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment that contains the VTAP.&lt;br /&gt;For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VTAP, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vtapId"><code>vtapId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified VTAP's display name or tags.&lt;br /&gt;</td>
@@ -739,20 +739,20 @@ vxlanNetworkIdentifier
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified VTAP's display name or tags.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.vtaps
+REPLACE oci.network.vtaps
 SET 
 captureFilterId = '{{ captureFilterId }}',
 definedTags = '{{ definedTags }}',

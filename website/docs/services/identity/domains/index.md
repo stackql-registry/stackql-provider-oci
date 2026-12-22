@@ -270,8 +270,8 @@ The following methods are available for this resource:
     <td>(For tenancies that support identity domains) Creates a new identity domain in the tenancy with the identity domain home in `homeRegion`.&lt;br /&gt;After you send your request, the temporary `lifecycleState` of this identity domain is set to CREATING and `lifecycleDetails` to UPDATING.&lt;br /&gt;When creation of the identity domain completes, this identity domain's `lifecycleState` is set to ACTIVE and `lifecycleDetails` to null.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;&lt;br /&gt;After creating an `identity domain`, first make sure its `lifecycleState` changes from CREATING to ACTIVE before you use it.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>(For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
@@ -653,20 +653,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 (For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.domains
+REPLACE oci.identity.domains
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

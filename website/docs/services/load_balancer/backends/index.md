@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>Adds a backend server to a backend set.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a>, <a href="#parameter-backendName"><code>backendName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-weight"><code>weight</code></a>, <a href="#parameter-backup"><code>backup</code></a>, <a href="#parameter-drain"><code>drain</code></a>, <a href="#parameter-offline"><code>offline</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates the configuration of a backend server within the specified backend set.</td>
@@ -431,20 +431,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the configuration of a backend server within the specified backend set.
 
 ```sql
-UPDATE oci.load_balancer.backends
+REPLACE oci.load_balancer.backends
 SET 
 backup = {{ backup }},
 drain = {{ drain }},

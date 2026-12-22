@@ -270,8 +270,8 @@ The following methods are available for this resource:
     <td>Creates a new local peering gateway (LPG) for the specified VCN.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-localPeeringGatewayId"><code>localPeeringGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified local peering gateway (LPG).&lt;br /&gt;</td>
@@ -546,20 +546,20 @@ vcnId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified local peering gateway (LPG).&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.local_peering_gateways
+REPLACE oci.network.local_peering_gateways
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

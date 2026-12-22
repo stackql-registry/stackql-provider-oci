@@ -640,8 +640,8 @@ The following methods are available for this resource:
     <td>Creates an Autonomous VM cluster for Exadata Cloud@Customer. To create an Autonomous VM Cluster in the Oracle cloud, see &#91;CreateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/CreateCloudAutonomousVmCluster).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousVmClusterId"><code>autonomousVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified Autonomous VM cluster for the Exadata Cloud@Customer system.To update an Autonomous VM Cluster in the Oracle cloud, see &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster).&lt;br /&gt;</td>
@@ -1168,20 +1168,20 @@ vmClusterNetworkId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified Autonomous VM cluster for the Exadata Cloud@Customer system.To update an Autonomous VM Cluster in the Oracle cloud, see &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster).&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.autonomous_vm_clusters
+REPLACE oci.database.autonomous_vm_clusters
 SET 
 autonomousDataStorageSizeInTBs = {{ autonomousDataStorageSizeInTBs }},
 cpuCoreCountPerNode = {{ cpuCoreCountPerNode }},

@@ -180,8 +180,8 @@ The following methods are available for this resource:
     <td>Adds a backend set to a load balancer.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-policy"><code>policy</code></a>, <a href="#parameter-backends"><code>backends</code></a>, <a href="#parameter-healthChecker"><code>healthChecker</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates a backend set.</td>
@@ -434,20 +434,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a backend set.
 
 ```sql
-UPDATE oci.load_balancer.backend_sets
+REPLACE oci.load_balancer.backend_sets
 SET 
 backendMaxConnections = {{ backendMaxConnections }},
 backends = '{{ backends }}',

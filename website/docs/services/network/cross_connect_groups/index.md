@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Creates a new cross-connect group to use with Oracle Cloud Infrastructure&lt;br /&gt;FastConnect. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the cross-connect group to reside. If you're&lt;br /&gt;not sure which compartment to use, put the cross-connect group in the&lt;br /&gt;same compartment with your VCN. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the cross-connect group.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-crossConnectGroupId"><code>crossConnectGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified cross-connect group's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
@@ -498,20 +498,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified cross-connect group's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.cross_connect_groups
+REPLACE oci.network.cross_connect_groups
 SET 
 customerReferenceName = '{{ customerReferenceName }}',
 definedTags = '{{ definedTags }}',

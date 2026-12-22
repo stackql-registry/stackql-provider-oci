@@ -290,8 +290,8 @@ The following methods are available for this resource:
     <td>Creates a private IP.&lt;br /&gt;For more information about private IPs, see&lt;br /&gt;&#91;IP Addresses&#93;(/iaas/Content/Network/Tasks/managingIPaddresses.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-privateIpId"><code>privateIpId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  - Move a secondary private IP to a different VNIC in the same subnet.&lt;br /&gt;  - Change the display name for a secondary private IP.&lt;br /&gt;  - Change the hostname for a secondary private IP.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs.&lt;br /&gt;To update the hostname for the primary IP on a VNIC, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;</td>
@@ -666,20 +666,20 @@ vnicId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified private IP. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;Use this operation if you want to:&lt;br /&gt;&lt;br /&gt;  - Move a secondary private IP to a different VNIC in the same subnet.&lt;br /&gt;  - Change the display name for a secondary private IP.&lt;br /&gt;  - Change the hostname for a secondary private IP.&lt;br /&gt;&lt;br /&gt;This operation cannot be used with primary private IPs.&lt;br /&gt;To update the hostname for the primary IP on a VNIC, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.private_ips
+REPLACE oci.network.private_ips
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

@@ -235,8 +235,8 @@ The following methods are available for this resource:
     <td>Create unified agent configuration registration.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-unifiedAgentConfigurationId"><code>unifiedAgentConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-isEnabled"><code>isEnabled</code></a>, <a href="#parameter-serviceConfiguration"><code>serviceConfiguration</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update an existing unified agent configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;</td>
@@ -526,20 +526,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update an existing unified agent configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;
 
 ```sql
-UPDATE oci.logging.unified_agent_configurations
+REPLACE oci.logging.unified_agent_configurations
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

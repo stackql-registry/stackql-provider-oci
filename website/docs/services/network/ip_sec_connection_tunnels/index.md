@@ -293,8 +293,8 @@ The following methods are available for this resource:
     <td>Lists the tunnel information for the specified IPSec connection.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the specified tunnel. This operation lets you change tunnel attributes such as the&lt;br /&gt;routing type (BGP dynamic routing or static routing). Here are some important notes:&lt;br /&gt;&lt;br /&gt;  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go&lt;br /&gt;    down while it's reprovisioned.&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's&lt;br /&gt;    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the&lt;br /&gt;    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR&lt;br /&gt;    static route.&lt;br /&gt;</td>
@@ -430,20 +430,20 @@ AND page = '{{ page }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified tunnel. This operation lets you change tunnel attributes such as the&lt;br /&gt;routing type (BGP dynamic routing or static routing). Here are some important notes:&lt;br /&gt;&lt;br /&gt;  * If you change the tunnel's routing type or BGP session configuration, the tunnel will go&lt;br /&gt;    down while it's reprovisioned.&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `STATIC` to `BGP`, make sure the tunnel's&lt;br /&gt;    BGP session configuration attributes have been set (&#91;bgpSessionConfig&#93;(#/en/iaas/latest/datatypes/BgpSessionInfo)).&lt;br /&gt;&lt;br /&gt;  * If you want to switch the tunnel's `routing` from `BGP` to `STATIC`, make sure the&lt;br /&gt;    &#91;IPSecConnection&#93;(#/en/iaas/latest/IPSecConnection/) already has at least one valid CIDR&lt;br /&gt;    static route.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.ip_sec_connection_tunnels
+REPLACE oci.network.ip_sec_connection_tunnels
 SET 
 bgpSessionConfig = '{{ bgpSessionConfig }}',
 displayName = '{{ displayName }}',

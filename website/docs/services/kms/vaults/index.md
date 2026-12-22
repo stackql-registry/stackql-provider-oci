@@ -245,8 +245,8 @@ The following methods are available for this resource:
     <td>Creates a new vault. The type of vault you create determines key placement, pricing, and&lt;br /&gt;available options. Options include storage isolation, a dedicated service endpoint instead&lt;br /&gt;of a shared service endpoint for API calls, and either a dedicated hardware security module&lt;br /&gt;(HSM) or a multitenant HSM.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the properties of a vault. Specifically, you can update the&lt;br /&gt;`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,&lt;br /&gt;the vault must be in an ACTIVE or CREATING state to be updated.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
@@ -561,20 +561,20 @@ wrappingkeyId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of a vault. Specifically, you can update the&lt;br /&gt;`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,&lt;br /&gt;the vault must be in an ACTIVE or CREATING state to be updated.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
 
 ```sql
-UPDATE oci.kms.vaults
+REPLACE oci.kms.vaults
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

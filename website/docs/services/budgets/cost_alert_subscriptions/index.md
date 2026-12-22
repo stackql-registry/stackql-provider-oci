@@ -205,8 +205,8 @@ The following methods are available for this resource:
     <td>Creates a new CostAlert Subscription.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-costAlertSubscriptionId"><code>costAlertSubscriptionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Update a CostAlertSubscription identified by the OCID.</td>
@@ -474,20 +474,20 @@ type
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Update a CostAlertSubscription identified by the OCID.
 
 ```sql
-UPDATE oci.budgets.cost_alert_subscriptions
+REPLACE oci.budgets.cost_alert_subscriptions
 SET 
 channels = '{{ channels }}',
 definedTags = '{{ definedTags }}',

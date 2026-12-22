@@ -290,8 +290,8 @@ The following methods are available for this resource:
     <td>Creates a new user in your tenancy. For conceptual information about users, your tenancy, and other&lt;br /&gt;IAM Service components, see &#91;Overview of IAM&#93;(/Content/Identity/getstarted/identity-domains.htm).&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object (remember that the&lt;br /&gt;tenancy is simply the root compartment). Notice that IAM resources (users, groups, compartments, and&lt;br /&gt;some policies) reside within the tenancy itself, unlike cloud resources such as compute instances,&lt;br /&gt;which typically reside within compartments inside the tenancy. For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the user, which must be unique across all users in your tenancy&lt;br /&gt;and cannot be changed. Allowed characters: No spaces. Only letters, numerals, hyphens, periods,&lt;br /&gt;underscores, +, and @. If you specify a name that's already in use, you'll get a 409 error.&lt;br /&gt;This name will be the user's login to the Console. You might want to pick a&lt;br /&gt;name that your company's own identity system (e.g., Active Directory, LDAP, etc.) already uses.&lt;br /&gt;If you delete a user and then create a new user with the same name, they'll be considered different&lt;br /&gt;users because they have different OCIDs.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the user (although it can be an empty string).&lt;br /&gt;It does not have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateUser&#93;(#/en/identity/20160918/User/UpdateUser). You can use the field to provide the user's&lt;br /&gt;full name, a description, a nickname, or other information to generally identify the user.&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily be CREATING. Before&lt;br /&gt;using the object, first make sure its `lifecycleState` has changed to ACTIVE.&lt;br /&gt;&lt;br /&gt;A new user has no permissions until you place the user in one or more groups (see&lt;br /&gt;&#91;AddUserToGroup&#93;(#/en/identity/20160918/UserGroupMembership/AddUserToGroup)). If the user needs to&lt;br /&gt;access the Console, you need to provide the user a password (see&lt;br /&gt;&#91;CreateOrResetUIPassword&#93;(#/en/identity/20160918/UIPassword/CreateOrResetUIPassword)).&lt;br /&gt;If the user needs to access the Oracle Cloud Infrastructure REST API, you need to upload a&lt;br /&gt;public API signing key for that user (see&lt;br /&gt;&#91;Required Keys and OCIDs&#93;(/Content/API/Concepts/apisigningkey.htm) and also&lt;br /&gt;&#91;UploadApiKey&#93;(#/en/identity/20160918/ApiKey/UploadApiKey)).&lt;br /&gt;&lt;br /&gt;**Important:** Make sure to inform the new user which compartment(s) they have access to.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the description of the specified user.</td>
@@ -571,20 +571,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the description of the specified user.
 
 ```sql
-UPDATE oci.identity.users
+REPLACE oci.identity.users
 SET 
 dbUserName = '{{ dbUserName }}',
 definedTags = '{{ definedTags }}',

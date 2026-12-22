@@ -430,8 +430,8 @@ The following methods are available for this resource:
     <td>Creates a maintenance run with one of the following:&lt;br /&gt;1. The latest available release update patch (RUP) for the Autonomous Container Database.&lt;br /&gt;2. The latest available RUP and DST time-zone (TZ) file updates for the Autonomous Container Database.&lt;br /&gt;3. The DST TZ file updates for the Autonomous Container Database.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-maintenanceRunId"><code>maintenanceRunId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the properties of a maintenance run, such as the state of a maintenance run.</td>
@@ -771,20 +771,20 @@ timeStarted
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of a maintenance run, such as the state of a maintenance run.
 
 ```sql
-UPDATE oci.database.maintenance_runs
+REPLACE oci.database.maintenance_runs
 SET 
 currentCustomActionTimeoutInMins = {{ currentCustomActionTimeoutInMins }},
 customActionTimeoutInMins = {{ customActionTimeoutInMins }},

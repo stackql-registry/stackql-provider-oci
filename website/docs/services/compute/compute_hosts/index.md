@@ -360,8 +360,8 @@ The following methods are available for this resource:
     <td>Attaches the Compute BM Host to a Host group</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeHostId"><code>computeHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Customer can update the some fields for ComputeHost record&lt;br /&gt;</td>
@@ -691,20 +691,20 @@ timeUpdated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Customer can update the some fields for ComputeHost record&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.compute_hosts
+REPLACE oci.compute.compute_hosts
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

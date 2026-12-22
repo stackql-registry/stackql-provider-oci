@@ -655,8 +655,8 @@ The following methods are available for this resource:
     <td>Creates a new DB system in the specified compartment and availability domain. The Oracle&lt;br /&gt;Database edition that you specify applies to all the databases on that DB system. The selected edition cannot be changed.&lt;br /&gt;&lt;br /&gt;An initial database is created on the DB system based on the request parameters you provide and some default&lt;br /&gt;options. For detailed information about default options, see &#91;Bare metal and virtual machine DB system default options.&#93;(/Content/Database/Tasks/creatingDBsystem.htm#Default)&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;&lt;br /&gt;Use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure/) and &#91;CreateCloudVmCluster&#93;(#/en/database/latest/CloudVmCluster/CreateCloudVmCluster/) APIs to provision a new Exadata Cloud Service instance.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the properties of the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;</td>
@@ -1292,20 +1292,20 @@ zoneId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the properties of the specified DB system.&lt;br /&gt;&lt;br /&gt;**Note:** Deprecated for Exadata Cloud Service systems. Use the &#91;new resource model APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem.htm#exaflexsystem_topic-resource_model) instead.&lt;br /&gt;&lt;br /&gt;For Exadata Cloud Service instances, support for this API will end on May 15th, 2021. See &#91;Switching an Exadata DB System to the New Resource Model and APIs&#93;(/iaas/Content/Database/Concepts/exaflexsystem_topic-resource_model_conversion.htm) for details on converting existing Exadata DB systems to the new resource model.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.db_systems
+REPLACE oci.database.db_systems
 SET 
 backupNetworkNsgIds = '{{ backupNetworkNsgIds }}',
 computeCount = {{ computeCount }},

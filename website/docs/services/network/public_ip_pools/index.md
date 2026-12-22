@@ -185,8 +185,8 @@ The following methods are available for this resource:
     <td>Creates a public IP pool.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified public IP pool.&lt;br /&gt;</td>
@@ -443,20 +443,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified public IP pool.&lt;br /&gt;
 
 ```sql
-UPDATE oci.network.public_ip_pools
+REPLACE oci.network.public_ip_pools
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

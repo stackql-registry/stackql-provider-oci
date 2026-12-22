@@ -250,8 +250,8 @@ The following methods are available for this resource:
     <td>Creates a new volume group in the specified compartment.&lt;br /&gt;A volume group is a collection of volumes and may be created from a list of volumes, cloning an existing&lt;br /&gt;volume group, or by restoring a volume group backup.&lt;br /&gt;You may optionally specify a *display name* for the volume group, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-preserveVolumeReplica"><code>preserveVolumeReplica</code></a></td>
     <td>Updates the set of volumes in a volume group along with the display name. Use this operation&lt;br /&gt;to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the&lt;br /&gt;volume group. If the volume ID is not specified in the call, it will be removed from the volume group.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
@@ -551,20 +551,20 @@ volumeIds
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the set of volumes in a volume group along with the display name. Use this operation&lt;br /&gt;to add or remove volumes in a volume group. Specify the full list of volume IDs to include in the&lt;br /&gt;volume group. If the volume ID is not specified in the call, it will be removed from the volume group.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
 
 ```sql
-UPDATE oci.block_storage.volume_groups
+REPLACE oci.block_storage.volume_groups
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

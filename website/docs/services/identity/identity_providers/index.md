@@ -220,8 +220,8 @@ The following methods are available for this resource:
     <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a new identity provider in your tenancy. For more information, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object.&lt;br /&gt;Remember that the tenancy is simply the root compartment. For information about&lt;br /&gt;OCIDs, see &#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the `IdentityProvider`, which must be unique&lt;br /&gt;across all `IdentityProvider` objects in your tenancy and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the `IdentityProvider` (although&lt;br /&gt;it can be an empty string). It does not have to be unique, and you can change&lt;br /&gt;it anytime with&lt;br /&gt;&#91;UpdateIdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/UpdateIdentityProvider).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily&lt;br /&gt;be CREATING. Before using the object, first make sure its `lifecycleState` has&lt;br /&gt;changed to ACTIVE.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-protocol"><code>protocol</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified identity provider.&lt;br /&gt;</td>
@@ -493,20 +493,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 **Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified identity provider.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.identity_providers
+REPLACE oci.identity.identity_providers
 SET 
 definedTags = '{{ definedTags }}',
 description = '{{ description }}',

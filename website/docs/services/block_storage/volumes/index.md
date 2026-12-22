@@ -320,8 +320,8 @@ The following methods are available for this resource:
     <td>Creates a new volume in the specified compartment. Volumes can be created in sizes ranging from&lt;br /&gt;50 GB (51200 MB) to 32 TB (33554432 MB), in 1 GB (1024 MB) increments. By default, volumes are 1 TB (1048576 MB).&lt;br /&gt;For general information about block volumes, see&lt;br /&gt;&#91;Overview of Block Volume Service&#93;(/iaas/Content/Block/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;A volume and instance can be in separate compartments but must be in the same availability domain.&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about&lt;br /&gt;availability domains, see &#91;Regions and Availability Domains&#93;(/iaas/Content/General/Concepts/regions.htm).&lt;br /&gt;To get a list of availability domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity and Access Management Service API.&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the volume, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-volumeId"><code>volumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified volume's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
@@ -715,20 +715,20 @@ vpusPerGB
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified volume's display name.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
 
 ```sql
-UPDATE oci.block_storage.volumes
+REPLACE oci.block_storage.volumes
 SET 
 autotunePolicies = '{{ autotunePolicies }}',
 blockVolumeReplicas = '{{ blockVolumeReplicas }}',

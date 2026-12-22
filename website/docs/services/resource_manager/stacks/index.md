@@ -240,8 +240,8 @@ The following methods are available for this resource:
     <td>Creates a stack in the specified compartment.&lt;br /&gt;You can create a stack from a Terraform configuration.&lt;br /&gt;The Terraform configuration can be directly uploaded or referenced from a source code control system.&lt;br /&gt;You can also create a stack from an existing compartment, which generates a Terraform configuration.&lt;br /&gt;You can also upload the Terraform configuration from an Object Storage bucket.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/create-stack.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified stack.&lt;br /&gt;Use `UpdateStack` when you update your Terraform configuration&lt;br /&gt;and want your changes to be reflected in the execution plan.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).&lt;br /&gt;</td>
@@ -574,20 +574,20 @@ variables
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified stack.&lt;br /&gt;Use `UpdateStack` when you update your Terraform configuration&lt;br /&gt;and want your changes to be reflected in the execution plan.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).&lt;br /&gt;
 
 ```sql
-UPDATE oci.resource_manager.stacks
+REPLACE oci.resource_manager.stacks
 SET 
 configSource = '{{ configSource }}',
 customTerraformProvider = '{{ customTerraformProvider }}',

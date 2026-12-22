@@ -320,8 +320,8 @@ The following methods are available for this resource:
     <td>Creates a new boot volume in the specified compartment from an existing boot volume or a boot volume backup.&lt;br /&gt;For general information about boot volumes, see &#91;Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).&lt;br /&gt;You may optionally specify a *display name* for the volume, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified boot volume's display name, defined tags, and free-form tags.</td>
@@ -651,20 +651,20 @@ vpusPerGB
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified boot volume's display name, defined tags, and free-form tags.
 
 ```sql
-UPDATE oci.block_storage.boot_volumes
+REPLACE oci.block_storage.boot_volumes
 SET 
 autotunePolicies = '{{ autotunePolicies }}',
 bootVolumeReplicas = '{{ bootVolumeReplicas }}',

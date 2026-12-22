@@ -210,8 +210,8 @@ The following methods are available for this resource:
     <td>Creates a new inventory rule in the namespace&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-inventoryRuleId"><code>inventoryRuleId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ruleName"><code>ruleName</code></a>, <a href="#parameter-filter"><code>filter</code></a>, <a href="#parameter-report"><code>report</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
     <td>Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;</td>
@@ -457,20 +457,20 @@ timeModified
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;
 
 ```sql
-UPDATE oci.object_storage.inventory_rules
+REPLACE oci.object_storage.inventory_rules
 SET 
 filter = '{{ filter }}',
 isEnabled = {{ isEnabled }},

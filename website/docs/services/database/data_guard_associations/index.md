@@ -270,8 +270,8 @@ The following methods are available for this resource:
     <td>Creates a new Data Guard association.  A Data Guard association represents the replication relationship between the&lt;br /&gt;specified database and a peer database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including Data Guard associations, get an Oracle-assigned, unique ID&lt;br /&gt;called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID in the response.&lt;br /&gt;You can also retrieve a resource's OCID by using a List API operation on that resource type, or by viewing the&lt;br /&gt;resource in the Console. For more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-dataGuardAssociationId"><code>dataGuardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
     <td>Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.&lt;br /&gt;</td>
@@ -571,20 +571,20 @@ transportType
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the Data Guard association the specified database. This API can be used to change the `protectionMode` and `transportType` of the Data Guard association.&lt;br /&gt;
 
 ```sql
-UPDATE oci.database.data_guard_associations
+REPLACE oci.database.data_guard_associations
 SET 
 databaseAdminPassword = '{{ databaseAdminPassword }}',
 isActiveDataGuardEnabled = {{ isActiveDataGuardEnabled }},

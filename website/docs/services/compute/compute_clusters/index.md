@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>Creates an empty &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm). A compute cluster&lt;br /&gt;is a remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;After the compute cluster is created, you can use the compute cluster's OCID with the&lt;br /&gt;&#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance) operation to create instances in the compute cluster.&lt;br /&gt;The instances must be created in the same compartment and availability domain as the cluster.&lt;br /&gt;&lt;br /&gt;Use compute clusters when you want to manage instances in the cluster individually in the RDMA network group.&lt;br /&gt;&lt;br /&gt;If you want predictable capacity for a specific number of identical instances that are managed as a group,&lt;br /&gt;create a cluster network that uses instance pools by using the&lt;br /&gt;&#91;CreateClusterNetwork&#93;(#/en/iaas/latest/ClusterNetwork/CreateClusterNetwork) operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeClusterId"><code>computeClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)&lt;br /&gt;operation.&lt;br /&gt;</td>
@@ -442,20 +442,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a compute cluster. A &#91;compute cluster&#93;(/iaas/Content/Compute/Tasks/compute-clusters.htm) is a&lt;br /&gt;remote direct memory access (RDMA) network group.&lt;br /&gt;&lt;br /&gt;To create instances within a compute cluster, use the &#91;LaunchInstance&#93;(#/en/iaas/latest/Instance/LaunchInstance)&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;To delete instances from a compute cluster, use the &#91;TerminateInstance&#93;(#/en/iaas/latest/Instance/TerminateInstance)&lt;br /&gt;operation.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.compute_clusters
+REPLACE oci.compute.compute_clusters
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',

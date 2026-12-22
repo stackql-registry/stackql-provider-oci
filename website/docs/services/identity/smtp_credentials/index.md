@@ -126,8 +126,8 @@ The following methods are available for this resource:
     <td>Creates a new SMTP credential for the specified user. An SMTP credential has an SMTP user name and an SMTP password.&lt;br /&gt;You must specify a *description* for the SMTP credential (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateSmtpCredential&#93;(#/en/identity/20160918/SmtpCredentialSummary/UpdateSmtpCredential).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-smtpCredentialId"><code>smtpCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified SMTP credential's description.&lt;br /&gt;</td>
@@ -278,20 +278,20 @@ username
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified SMTP credential's description.&lt;br /&gt;
 
 ```sql
-UPDATE oci.identity.smtp_credentials
+REPLACE oci.identity.smtp_credentials
 SET 
 description = '{{ description }}'
 WHERE 

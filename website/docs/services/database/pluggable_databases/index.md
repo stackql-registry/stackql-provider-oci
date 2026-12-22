@@ -260,8 +260,8 @@ The following methods are available for this resource:
     <td>Creates and starts a pluggable database in the specified container database.&lt;br /&gt;Pluggable Database can be created using different operations (e.g. LocalClone, RemoteClone, Relocate ) with this API.&lt;br /&gt;Use the &#91;StartPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StartPluggableDatabase) and &#91;StopPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StopPluggableDatabase) APIs to start and stop the pluggable database.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-pluggableDatabaseId"><code>pluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
     <td>Updates the specified pluggable database.</td>
@@ -617,20 +617,20 @@ timeCreated
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the specified pluggable database.
 
 ```sql
-UPDATE oci.database.pluggable_databases
+REPLACE oci.database.pluggable_databases
 SET 
 definedTags = '{{ definedTags }}',
 freeformTags = '{{ freeformTags }}'

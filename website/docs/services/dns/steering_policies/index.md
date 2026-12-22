@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Creates a new steering policy in the specified compartment. For more information on&lt;br /&gt;creating policies with templates, see &#91;Traffic Management API Guide&#93;(/iaas/Content/TrafficManagement/Concepts/trafficmanagementapi.htm).&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-steeringPolicyId"><code>steeringPolicyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
     <td>Updates the configuration of the specified steering policy.&lt;br /&gt;</td>
@@ -626,20 +626,20 @@ ttl
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the configuration of the specified steering policy.&lt;br /&gt;
 
 ```sql
-UPDATE oci.dns.steering_policies
+REPLACE oci.dns.steering_policies
 SET 
 answers = '{{ answers }}',
 definedTags = '{{ definedTags }}',

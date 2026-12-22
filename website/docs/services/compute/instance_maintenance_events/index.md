@@ -338,8 +338,8 @@ The following methods are available for this resource:
     <td>Gets a list of all the maintenance events for the given compartment.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instanceMaintenanceEventId"><code>instanceMaintenanceEventId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates the maintenance event for the given instance.&lt;br /&gt;</td>
@@ -538,20 +538,20 @@ AND opc-request-id = '{{ opc-request-id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the maintenance event for the given instance.&lt;br /&gt;
 
 ```sql
-UPDATE oci.compute.instance_maintenance_events
+REPLACE oci.compute.instance_maintenance_events
 SET 
 alternativeResolutionAction = '{{ alternativeResolutionAction }}',
 canDeleteLocalStorage = {{ canDeleteLocalStorage }},

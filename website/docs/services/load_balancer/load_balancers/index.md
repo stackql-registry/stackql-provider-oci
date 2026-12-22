@@ -380,8 +380,8 @@ The following methods are available for this resource:
     <td>Creates a new load balancer in the specified compartment. For general information about load balancers,&lt;br /&gt;see &#91;Overview of the Load Balancing Service&#93;(/Content/Balance/Concepts/balanceoverview.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the OCID of the compartment where you want&lt;br /&gt;the load balancer to reside. Notice that the load balancer doesn't have to be in the same compartment as the VCN&lt;br /&gt;or backend set. If you're not sure which compartment to use, put the load balancer in the same compartment as the VCN.&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You must specify a display name for the load balancer. It does not have to be unique, and you can change it.&lt;br /&gt;&lt;br /&gt;For information about Availability Domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;To get a list of Availability Domains, use the `ListAvailabilityDomains` operation&lt;br /&gt;in the Identity and Access Management Service API.&lt;br /&gt;&lt;br /&gt;All Oracle Cloud Infrastructure resources, including load balancers, get an Oracle-assigned,&lt;br /&gt;unique ID called an Oracle Cloud Identifier (OCID). When you create a resource, you can find its OCID&lt;br /&gt;in the response. You can also retrieve a resource's OCID by using a List API operation on that resource type,&lt;br /&gt;or by viewing the resource in the Console. Fore more information, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's state will temporarily be PROVISIONING. Before using the&lt;br /&gt;object, first make sure its state has changed to RUNNING.&lt;br /&gt;&lt;br /&gt;When you create a load balancer, the system assigns an IP address.&lt;br /&gt;To get the IP address, use the &#91;GetLoadBalancer&#93;(#/en/loadbalancer/20170115/LoadBalancer/GetLoadBalancer) operation.&lt;br /&gt;</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
     <td>Updates a load balancer's configuration.</td>
@@ -813,20 +813,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a load balancer's configuration.
 
 ```sql
-UPDATE oci.load_balancer.load_balancers
+REPLACE oci.load_balancer.load_balancers
 SET 
 definedTags = '{{ definedTags }}',
 displayName = '{{ displayName }}',
