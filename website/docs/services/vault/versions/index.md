@@ -62,7 +62,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-secretVersionNumber"><code>secretVersionNumber</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Schedules the deletion of the specified secret version. This deletes it after the specified retention period ends. You can only&lt;br /&gt;delete a secret version if the secret version rotation state is marked as `DEPRECATED`.&lt;br /&gt;</td>
+    <td>Schedules the deletion of the specified secret version. This deletes it after the specified retention period ends. You can only<br />delete a secret version if the secret version rotation state is marked as `DEPRECATED`.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -133,7 +133,7 @@ EXEC oci.vault.versions.cancel_secret_version_deletion
 </TabItem>
 <TabItem value="schedule_secret_version_deletion">
 
-Schedules the deletion of the specified secret version. This deletes it after the specified retention period ends. You can only&lt;br /&gt;delete a secret version if the secret version rotation state is marked as `DEPRECATED`.&lt;br /&gt;
+Schedules the deletion of the specified secret version. This deletes it after the specified retention period ends. You can only<br />delete a secret version if the secret version rotation state is marked as `DEPRECATED`.<br />
 
 ```sql
 EXEC oci.vault.versions.schedule_secret_version_deletion 

@@ -127,7 +127,7 @@ The `DrgAttachment` was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A DRG attachment serves as a link between a DRG and a network resource. A DRG can be attached to a VCN,&lt;br /&gt;IPSec tunnel, remote peering connection, or virtual circuit.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;
+A DRG attachment serves as a link between a DRG and a network resource. A DRG can be attached to a VCN,<br />IPSec tunnel, remote peering connection, or virtual circuit.<br /><br />For more information, see &#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br />
 
 <table>
 <thead>
@@ -240,35 +240,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-networkId"><code>networkId</code></a>, <a href="#parameter-attachmentType"><code>attachmentType</code></a>, <a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the `DrgAttachment` resource for the specified compartment. You can filter the&lt;br /&gt;results by DRG, attached network, attachment type, DRG route table or&lt;br /&gt;VCN route table.&lt;br /&gt;&lt;br /&gt;The LIST API lists DRG attachments by attachment type. It will default to list VCN attachments,&lt;br /&gt;but you may request to list ALL attachments of ALL types.&lt;br /&gt;</td>
+    <td>Lists the `DrgAttachment` resource for the specified compartment. You can filter the<br />results by DRG, attached network, attachment type, DRG route table or<br />VCN route table.<br /><br />The LIST API lists DRG attachments by attachment type. It will default to list VCN attachments,<br />but you may request to list ALL attachments of ALL types.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-drgId"><code>drgId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Attaches the specified DRG to the specified network resource. A VCN can be attached to only one DRG&lt;br /&gt;at a time, but a DRG can be attached to more than one VCN. The response includes a `DrgAttachment`&lt;br /&gt;object with its own &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For more information about DRGs, see&lt;br /&gt;&#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the attachment, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, the DRG attachment is automatically placed into the currently selected compartment.&lt;br /&gt;For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;</td>
+    <td>Attaches the specified DRG to the specified network resource. A VCN can be attached to only one DRG<br />at a time, but a DRG can be attached to more than one VCN. The response includes a `DrgAttachment`<br />object with its own &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For more information about DRGs, see<br />&#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).<br /><br />You may optionally specify a *display name* for the attachment, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For the purposes of access control, the DRG attachment is automatically placed into the currently selected compartment.<br />For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgAttachmentId"><code>drgAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the display name and routing information for the specified `DrgAttachment`.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the display name and routing information for the specified `DrgAttachment`.<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-drgAttachmentId"><code>drgAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Detaches a DRG from a network resource by deleting the corresponding `DrgAttachment` resource. This is an asynchronous&lt;br /&gt;operation. The attachment's `lifecycleState` will temporarily change to DETACHING until the attachment&lt;br /&gt;is completely removed.&lt;br /&gt;</td>
+    <td>Detaches a DRG from a network resource by deleting the corresponding `DrgAttachment` resource. This is an asynchronous<br />operation. The attachment's `lifecycleState` will temporarily change to DETACHING until the attachment<br />is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_export_drg_route_distribution"><CopyableCode code="remove_export_drg_route_distribution" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgAttachmentId"><code>drgAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removes the export route distribution from the DRG attachment so no routes are advertised to it.&lt;br /&gt;</td>
+    <td>Removes the export route distribution from the DRG attachment so no routes are advertised to it.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -411,7 +411,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the `DrgAttachment` resource for the specified compartment. You can filter the&lt;br /&gt;results by DRG, attached network, attachment type, DRG route table or&lt;br /&gt;VCN route table.&lt;br /&gt;&lt;br /&gt;The LIST API lists DRG attachments by attachment type. It will default to list VCN attachments,&lt;br /&gt;but you may request to list ALL attachments of ALL types.&lt;br /&gt;
+Lists the `DrgAttachment` resource for the specified compartment. You can filter the<br />results by DRG, attached network, attachment type, DRG route table or<br />VCN route table.<br /><br />The LIST API lists DRG attachments by attachment type. It will default to list VCN attachments,<br />but you may request to list ALL attachments of ALL types.<br />
 
 ```sql
 SELECT
@@ -460,7 +460,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Attaches the specified DRG to the specified network resource. A VCN can be attached to only one DRG&lt;br /&gt;at a time, but a DRG can be attached to more than one VCN. The response includes a `DrgAttachment`&lt;br /&gt;object with its own &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For more information about DRGs, see&lt;br /&gt;&#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the attachment, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, the DRG attachment is automatically placed into the currently selected compartment.&lt;br /&gt;For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;
+Attaches the specified DRG to the specified network resource. A VCN can be attached to only one DRG<br />at a time, but a DRG can be attached to more than one VCN. The response includes a `DrgAttachment`<br />object with its own &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm). For more information about DRGs, see<br />&#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).<br /><br />You may optionally specify a *display name* for the attachment, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For the purposes of access control, the DRG attachment is automatically placed into the currently selected compartment.<br />For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />
 
 ```sql
 INSERT INTO oci.network.drg_attachments (
@@ -578,7 +578,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the display name and routing information for the specified `DrgAttachment`.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Updates the display name and routing information for the specified `DrgAttachment`.<br />Avoid entering confidential information.<br />
 
 ```sql
 REPLACE oci.network.drg_attachments
@@ -624,7 +624,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Detaches a DRG from a network resource by deleting the corresponding `DrgAttachment` resource. This is an asynchronous&lt;br /&gt;operation. The attachment's `lifecycleState` will temporarily change to DETACHING until the attachment&lt;br /&gt;is completely removed.&lt;br /&gt;
+Detaches a DRG from a network resource by deleting the corresponding `DrgAttachment` resource. This is an asynchronous<br />operation. The attachment's `lifecycleState` will temporarily change to DETACHING until the attachment<br />is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.drg_attachments
@@ -647,7 +647,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="remove_export_drg_route_distribution">
 
-Removes the export route distribution from the DRG attachment so no routes are advertised to it.&lt;br /&gt;
+Removes the export route distribution from the DRG attachment so no routes are advertised to it.<br />
 
 ```sql
 EXEC oci.network.drg_attachments.remove_export_drg_route_distribution 

@@ -107,7 +107,7 @@ The security list was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A set of virtual firewall rules for your VCN. Security lists are configured at the subnet&lt;br /&gt;level, but the rules are applied to the ingress and egress traffic for the individual instances&lt;br /&gt;in the subnet. The rules can be stateful or stateless. For more information, see&lt;br /&gt;&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;**Note:** Compare security lists to &#91;NetworkSecurityGroup&#93;(#/en/iaas/latest/NetworkSecurityGroup/)s,&lt;br /&gt;which let you apply a set of security rules to a *specific set of VNICs* instead of an entire&lt;br /&gt;subnet. Oracle recommends using network security groups instead of security lists, although you&lt;br /&gt;can use either or both together.&lt;br /&gt;&lt;br /&gt;**Important:** Oracle Cloud Infrastructure Compute service images automatically include firewall rules (for example,&lt;br /&gt;Linux iptables, Windows firewall). If there are issues with some type of access to an instance,&lt;br /&gt;make sure both the security lists associated with the instance's subnet and the instance's&lt;br /&gt;firewall rules are set correctly.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A set of virtual firewall rules for your VCN. Security lists are configured at the subnet<br />level, but the rules are applied to the ingress and egress traffic for the individual instances<br />in the subnet. The rules can be stateful or stateless. For more information, see<br />&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).<br />**Note:** Compare security lists to &#91;NetworkSecurityGroup&#93;(#/en/iaas/latest/NetworkSecurityGroup/)s,<br />which let you apply a set of security rules to a *specific set of VNICs* instead of an entire<br />subnet. Oracle recommends using network security groups instead of security lists, although you<br />can use either or both together.<br /><br />**Important:** Oracle Cloud Infrastructure Compute service images automatically include firewall rules (for example,<br />Linux iptables, Windows firewall). If there are issues with some type of access to an instance,<br />make sure both the security lists associated with the instance's subnet and the instance's<br />firewall rules are set correctly.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -200,35 +200,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the security lists in the specified VCN and compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the security lists from all VCNs in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the security lists in the specified VCN and compartment.<br />If the VCN ID is not provided, then the list includes the security lists from all VCNs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-egressSecurityRules"><code>egressSecurityRules</code></a>, <a href="#parameter-ingressSecurityRules"><code>ingressSecurityRules</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new security list for the specified VCN. For more information&lt;br /&gt;about security lists, see &#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;For information on the number of rules you can have in a security list, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the security&lt;br /&gt;list to reside. Notice that the security list doesn't have to be in the same compartment as the VCN, subnets,&lt;br /&gt;or other Networking Service components. If you're not sure which compartment to use, put the security&lt;br /&gt;list in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the security list, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new security list for the specified VCN. For more information<br />about security lists, see &#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).<br />For information on the number of rules you can have in a security list, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the security<br />list to reside. Notice that the security list doesn't have to be in the same compartment as the VCN, subnets,<br />or other Networking Service components. If you're not sure which compartment to use, put the security<br />list in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the security list, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-securityListId"><code>securityListId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified security list's display name or rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire&lt;br /&gt;existing objects.&lt;br /&gt;</td>
+    <td>Updates the specified security list's display name or rules.<br />Avoid entering confidential information.<br /><br />Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire<br />existing objects.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-securityListId"><code>securityListId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified security list, but only if it's not associated with a subnet. You can't delete&lt;br /&gt;a VCN's default security list.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The security list's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the security list is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified security list, but only if it's not associated with a subnet. You can't delete<br />a VCN's default security list.<br /><br />This is an asynchronous operation. The security list's `lifecycleState` will change to TERMINATING temporarily<br />until the security list is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-securityListId"><code>securityListId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a security list into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a security list into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -347,7 +347,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the security lists in the specified VCN and compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the security lists from all VCNs in the specified compartment.&lt;br /&gt;
+Lists the security lists in the specified VCN and compartment.<br />If the VCN ID is not provided, then the list includes the security lists from all VCNs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new security list for the specified VCN. For more information&lt;br /&gt;about security lists, see &#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;For information on the number of rules you can have in a security list, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the security&lt;br /&gt;list to reside. Notice that the security list doesn't have to be in the same compartment as the VCN, subnets,&lt;br /&gt;or other Networking Service components. If you're not sure which compartment to use, put the security&lt;br /&gt;list in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the security list, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new security list for the specified VCN. For more information<br />about security lists, see &#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).<br />For information on the number of rules you can have in a security list, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the security<br />list to reside. Notice that the security list doesn't have to be in the same compartment as the VCN, subnets,<br />or other Networking Service components. If you're not sure which compartment to use, put the security<br />list in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the security list, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.security_lists (
@@ -531,7 +531,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified security list's display name or rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire&lt;br /&gt;existing objects.&lt;br /&gt;
+Updates the specified security list's display name or rules.<br />Avoid entering confidential information.<br /><br />Note that the `egressSecurityRules` or `ingressSecurityRules` objects you provide replace the entire<br />existing objects.<br />
 
 ```sql
 REPLACE oci.network.security_lists
@@ -571,7 +571,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified security list, but only if it's not associated with a subnet. You can't delete&lt;br /&gt;a VCN's default security list.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The security list's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the security list is completely removed.&lt;br /&gt;
+Deletes the specified security list, but only if it's not associated with a subnet. You can't delete<br />a VCN's default security list.<br /><br />This is an asynchronous operation. The security list's `lifecycleState` will change to TERMINATING temporarily<br />until the security list is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.security_lists
@@ -594,7 +594,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a security list into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a security list into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.security_lists.change_compartment 

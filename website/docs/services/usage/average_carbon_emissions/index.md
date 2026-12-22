@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-skuPartNumber"><code>skuPartNumber</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the average carbon emissions summary by SKU.&lt;br /&gt;</td>
+    <td>Returns the average carbon emissions summary by SKU.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="request_average_carbon_emission">
 
-Returns the average carbon emissions summary by SKU.&lt;br /&gt;
+Returns the average carbon emissions summary by SKU.<br />
 
 ```sql
 EXEC oci.usage.average_carbon_emissions.request_average_carbon_emission 

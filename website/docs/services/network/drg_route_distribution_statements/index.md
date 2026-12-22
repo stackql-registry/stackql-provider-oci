@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A single statement within a route distribution. All match criteria in a statement must be met&lt;br /&gt;for the action to take place.&lt;br /&gt;
+A single statement within a route distribution. All match criteria in a statement must be met<br />for the action to take place.<br />
 
 <table>
 <thead>
@@ -103,7 +103,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-drgRouteDistributionId"><code>drgRouteDistributionId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-statements"><code>statements</code></a></td>
     <td></td>
-    <td>Updates one or more route distribution statements in the specified route distribution.&lt;br /&gt;</td>
+    <td>Updates one or more route distribution statements in the specified route distribution.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -195,7 +195,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="update">
 
-Updates one or more route distribution statements in the specified route distribution.&lt;br /&gt;
+Updates one or more route distribution statements in the specified route distribution.<br />
 
 ```sql
 UPDATE oci.network.drg_route_distribution_statements

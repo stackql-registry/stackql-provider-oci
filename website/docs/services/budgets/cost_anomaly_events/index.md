@@ -240,7 +240,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-costAnomalyMonitorId"><code>costAnomalyMonitorId</code></a>, <a href="#parameter-timeAnomalyEventStartDate"><code>timeAnomalyEventStartDate</code></a>, <a href="#parameter-timeAnomalyEventEndDate"><code>timeAnomalyEventEndDate</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-costImpact"><code>costImpact</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-targetTenantId"><code>targetTenantId</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of Cost Anomaly Event in a compartment.&lt;br /&gt;</td>
+    <td>Gets a list of Cost Anomaly Event in a compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -383,7 +383,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of Cost Anomaly Event in a compartment.&lt;br /&gt;
+Gets a list of Cost Anomaly Event in a compartment.<br />
 
 ```sql
 SELECT

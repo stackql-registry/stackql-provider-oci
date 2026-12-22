@@ -117,7 +117,7 @@ The provider service is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-A service offering from a supported provider. For more information,&lt;br /&gt;see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;
+A service offering from a supported provider. For more information,<br />see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br />
 
 <table>
 <thead>
@@ -213,14 +213,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-providerServiceId"><code>providerServiceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified provider service.&lt;br /&gt;For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;</td>
+    <td>Gets the specified provider service.<br />For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the service offerings from supported providers. You need this&lt;br /&gt;information so you can specify your desired provider and service&lt;br /&gt;offering when you create a virtual circuit.&lt;br /&gt;&lt;br /&gt;For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).&lt;br /&gt;&lt;br /&gt;For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;</td>
+    <td>Lists the service offerings from supported providers. You need this<br />information so you can specify your desired provider and service<br />offering when you create a virtual circuit.<br /><br />For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).<br /><br />For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -277,7 +277,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified provider service.&lt;br /&gt;For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;
+Gets the specified provider service.<br />For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br />
 
 ```sql
 SELECT
@@ -301,7 +301,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the service offerings from supported providers. You need this&lt;br /&gt;information so you can specify your desired provider and service&lt;br /&gt;offering when you create a virtual circuit.&lt;br /&gt;&lt;br /&gt;For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).&lt;br /&gt;&lt;br /&gt;For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;
+Lists the service offerings from supported providers. You need this<br />information so you can specify your desired provider and service<br />offering when you create a virtual circuit.<br /><br />For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).<br /><br />For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br />
 
 ```sql
 SELECT

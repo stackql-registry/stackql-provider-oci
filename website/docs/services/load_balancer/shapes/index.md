@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A shape is a template that determines the total pre-provisioned bandwidth (ingress plus egress) for the&lt;br /&gt;load balancer.&lt;br /&gt;&lt;br /&gt;Note that the pre-provisioned maximum capacity applies to aggregated connections, not to a single client&lt;br /&gt;attempting to use the full bandwidth.&lt;br /&gt;
+A shape is a template that determines the total pre-provisioned bandwidth (ingress plus egress) for the<br />load balancer.<br /><br />Note that the pre-provisioned maximum capacity applies to aggregated connections, not to a single client<br />attempting to use the full bandwidth.<br />
 
 <table>
 <thead>

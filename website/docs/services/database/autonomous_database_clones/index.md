@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An Oracle Autonomous AI Database.&lt;br /&gt;    &lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An Oracle Autonomous AI Database.<br />    <br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -711,7 +711,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-cloneType"><code>cloneType</code></a></td>
-    <td>Lists the Autonomous AI Database clones for the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Lists the Autonomous AI Database clones for the specified Autonomous AI Database.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -797,7 +797,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the Autonomous AI Database clones for the specified Autonomous AI Database.&lt;br /&gt;
+Lists the Autonomous AI Database clones for the specified Autonomous AI Database.<br />
 
 ```sql
 SELECT

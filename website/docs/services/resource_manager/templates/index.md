@@ -110,7 +110,7 @@ Returns the template.
 <tr>
     <td><CopyableCode code="templateConfigSource" /></td>
     <td><code>object</code></td>
-    <td>Information about the Template.  (x-example: Sample 1: Directly uploaded Template zip file&lt;br /&gt;&#123;&lt;br /&gt;  "templateConfigSourceType": "ZIP_UPLOAD",&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Information about the Template.  (x-example: Sample 1: Directly uploaded Template zip file<br />&#123;<br />  "templateConfigSourceType": "ZIP_UPLOAD",<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="timeCreated" /></td>
@@ -208,42 +208,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-templateId"><code>templateId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Private Template's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-template.htm).&lt;br /&gt;</td>
+    <td>Gets the specified template.<br />For more information, see<br />&#91;Getting a Private Template's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-template.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-templateCategoryId"><code>templateCategoryId</code></a>, <a href="#parameter-templateId"><code>templateId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists templates according to the specified filter.&lt;br /&gt;The attributes `compartmentId` and `templateCategoryId` are required unless `templateId` is specified.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Templates&#93;(/iaas/Content/ResourceManager/Tasks/list-template.htm).&lt;br /&gt;</td>
+    <td>Lists templates according to the specified filter.<br />The attributes `compartmentId` and `templateCategoryId` are required unless `templateId` is specified.<br />For more information, see<br />&#91;Listing Templates&#93;(/iaas/Content/ResourceManager/Tasks/list-template.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-templateConfigSource"><code>templateConfigSource</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a private template in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/create-template.htm).&lt;br /&gt;</td>
+    <td>Creates a private template in the specified compartment.<br />For more information, see<br />&#91;Creating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/create-template.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-templateId"><code>templateId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/update-template.htm).&lt;br /&gt;</td>
+    <td>Updates the specified template.<br />For more information, see<br />&#91;Updating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/update-template.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-templateId"><code>templateId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/delete-template.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified template.<br />For more information, see<br />&#91;Deleting a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/delete-template.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-templateId"><code>templateId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a template into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-template.htm).&lt;br /&gt;</td>
+    <td>Moves a template into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-template.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -340,7 +340,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Private Template's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-template.htm).&lt;br /&gt;
+Gets the specified template.<br />For more information, see<br />&#91;Getting a Private Template's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-template.htm).<br />
 
 ```sql
 SELECT
@@ -366,7 +366,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists templates according to the specified filter.&lt;br /&gt;The attributes `compartmentId` and `templateCategoryId` are required unless `templateId` is specified.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Templates&#93;(/iaas/Content/ResourceManager/Tasks/list-template.htm).&lt;br /&gt;
+Lists templates according to the specified filter.<br />The attributes `compartmentId` and `templateCategoryId` are required unless `templateId` is specified.<br />For more information, see<br />&#91;Listing Templates&#93;(/iaas/Content/ResourceManager/Tasks/list-template.htm).<br />
 
 ```sql
 SELECT
@@ -408,7 +408,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a private template in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/create-template.htm).&lt;br /&gt;
+Creates a private template in the specified compartment.<br />For more information, see<br />&#91;Creating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/create-template.htm).<br />
 
 ```sql
 INSERT INTO oci.resource_manager.templates (
@@ -523,7 +523,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/update-template.htm).&lt;br /&gt;
+Updates the specified template.<br />For more information, see<br />&#91;Updating a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/update-template.htm).<br />
 
 ```sql
 REPLACE oci.resource_manager.templates
@@ -569,7 +569,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified template.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/delete-template.htm).&lt;br /&gt;
+Deletes the specified template.<br />For more information, see<br />&#91;Deleting a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/delete-template.htm).<br />
 
 ```sql
 DELETE FROM oci.resource_manager.templates
@@ -593,7 +593,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a template into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-template.htm).&lt;br /&gt;
+Moves a template into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Private Template&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-template.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.templates.change_compartment 

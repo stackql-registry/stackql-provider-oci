@@ -97,7 +97,7 @@ The backend server information is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-The configuration of a backend server that is a member of a load balancer backend set.&lt;br /&gt;For more information, see &#91;Managing Backend Servers&#93;(/Content/Balance/Tasks/managingbackendservers.htm).&lt;br /&gt;
+The configuration of a backend server that is a member of a load balancer backend set.<br />For more information, see &#91;Managing Backend Servers&#93;(/Content/Balance/Tasks/managingbackendservers.htm).<br />
 
 <table>
 <thead>

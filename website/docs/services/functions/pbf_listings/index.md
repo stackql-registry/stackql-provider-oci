@@ -70,7 +70,7 @@ Retrieves the PbfListing with the given id.
 <tr>
     <td><CopyableCode code="description" /></td>
     <td><code>string</code></td>
-    <td>A short overview of the PBF Listing: the purpose of the PBF and and associated information. (example: A PBF to transform and send logs, metrics and data to Splunk. The PBF pushes data to Splunk through &lt;br /&gt;http/post requests and Splunk's HEC module (https:​//docs.splunk.com/Documentation/Splunk/9.0.0/Data/UsetheHTTPEventCollector).&lt;br /&gt;)</td>
+    <td>A short overview of the PBF Listing: the purpose of the PBF and and associated information. (example: A PBF to transform and send logs, metrics and data to Splunk. The PBF pushes data to Splunk through <br />http/post requests and Splunk's HEC module (https:​//docs.splunk.com/Documentation/Splunk/9.0.0/Data/UsetheHTTPEventCollector).<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="freeformTags" /></td>
@@ -141,7 +141,7 @@ A page of PbfListingSummary objects.
 <tr>
     <td><CopyableCode code="description" /></td>
     <td><code>string</code></td>
-    <td>A short overview of the PBF Listing: the purpose of the PBF and and associated information. (example: A PBF to transform and send logs, metrics and data to Splunk. The PBF pushes data to Splunk through &lt;br /&gt;http/post requests and Splunk's HEC module (https:​//docs.splunk.com/Documentation/Splunk/9.0.0/Data/UsetheHTTPEventCollector).&lt;br /&gt;)</td>
+    <td>A short overview of the PBF Listing: the purpose of the PBF and and associated information. (example: A PBF to transform and send logs, metrics and data to Splunk. The PBF pushes data to Splunk through <br />http/post requests and Splunk's HEC module (https:​//docs.splunk.com/Documentation/Splunk/9.0.0/Data/UsetheHTTPEventCollector).<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="freeformTags" /></td>
@@ -203,14 +203,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-pbfListingId"><code>pbfListingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Fetches a Pre-built Function(PBF) Listing. Returns a PbfListing response model.&lt;br /&gt;</td>
+    <td>Fetches a Pre-built Function(PBF) Listing. Returns a PbfListing response model.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-pbfListingId"><code>pbfListingId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-nameContains"><code>nameContains</code></a>, <a href="#parameter-nameStartsWith"><code>nameStartsWith</code></a>, <a href="#parameter-trigger"><code>trigger</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Fetches a wrapped list of all Pre-built Function(PBF) Listings. Returns a PbfListingCollection containing &lt;br /&gt;an array of PbfListingSummary response models.&lt;br /&gt;</td>
+    <td>Fetches a wrapped list of all Pre-built Function(PBF) Listings. Returns a PbfListingCollection containing <br />an array of PbfListingSummary response models.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -307,7 +307,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Fetches a Pre-built Function(PBF) Listing. Returns a PbfListing response model.&lt;br /&gt;
+Fetches a Pre-built Function(PBF) Listing. Returns a PbfListing response model.<br />
 
 ```sql
 SELECT
@@ -331,7 +331,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Fetches a wrapped list of all Pre-built Function(PBF) Listings. Returns a PbfListingCollection containing &lt;br /&gt;an array of PbfListingSummary response models.&lt;br /&gt;
+Fetches a wrapped list of all Pre-built Function(PBF) Listings. Returns a PbfListingCollection containing <br />an array of PbfListingSummary response models.<br />
 
 ```sql
 SELECT

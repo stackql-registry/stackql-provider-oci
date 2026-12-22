@@ -317,7 +317,7 @@ The Exadata Cloud@Customer infrastructure details.
 </TabItem>
 <TabItem value="list">
 
-Details of the Exadata Cloud@Customer infrastructure. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;See &#91;CloudExadataInfrastructureSummary Reference&#93;(#/en/database/latest/datatypes/CloudExadataInfrastructureSummary) for details of the cloud Exadata infrastructure resource used by Exadata Cloud Service instances.&lt;br /&gt;
+Details of the Exadata Cloud@Customer infrastructure. Applies to Exadata Cloud@Customer instances only.<br />See &#91;CloudExadataInfrastructureSummary Reference&#93;(#/en/database/latest/datatypes/CloudExadataInfrastructureSummary) for details of the cloud Exadata infrastructure resource used by Exadata Cloud Service instances.<br />
 
 <table>
 <thead>
@@ -613,63 +613,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-excludedFields"><code>excludedFields</code></a></td>
-    <td>Gets information about the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To get information on an Exadata Cloud Service infrastructure resource, use the  &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation.&lt;br /&gt;</td>
+    <td>Gets information about the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.<br />To get information on an Exadata Cloud Service infrastructure resource, use the  &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-excludedFields"><code>excludedFields</code></a></td>
-    <td>Lists the Exadata infrastructure resources in the specified compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To list the Exadata Cloud Service infrastructure resources in a compartment, use the  &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation.&lt;br /&gt;</td>
+    <td>Lists the Exadata infrastructure resources in the specified compartment. Applies to Exadata Cloud@Customer instances only.<br />To list the Exadata Cloud Service infrastructure resources in a compartment, use the  &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-shape"><code>shape</code></a>, <a href="#parameter-timeZone"><code>timeZone</code></a>, <a href="#parameter-cloudControlPlaneServer1"><code>cloudControlPlaneServer1</code></a>, <a href="#parameter-cloudControlPlaneServer2"><code>cloudControlPlaneServer2</code></a>, <a href="#parameter-netmask"><code>netmask</code></a>, <a href="#parameter-gateway"><code>gateway</code></a>, <a href="#parameter-adminNetworkCIDR"><code>adminNetworkCIDR</code></a>, <a href="#parameter-infiniBandNetworkCIDR"><code>infiniBandNetworkCIDR</code></a>, <a href="#parameter-dnsServer"><code>dnsServer</code></a>, <a href="#parameter-ntpServer"><code>ntpServer</code></a>, <a href="#parameter-corporateProxy"><code>corporateProxy</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates an Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To create an Exadata Cloud Service infrastructure resource, use the  &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) operation.&lt;br /&gt;</td>
+    <td>Creates an Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br />To create an Exadata Cloud Service infrastructure resource, use the  &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.&lt;br /&gt;</td>
+    <td>Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br />To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the Exadata Cloud@Customer infrastructure.&lt;br /&gt;</td>
+    <td>Deletes the Exadata Cloud@Customer infrastructure.<br /></td>
 </tr>
 <tr>
     <td><a href="#activate_exadata_infrastructure"><CopyableCode code="activate_exadata_infrastructure" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-activationFile"><code>activationFile</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Activates the specified Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Activates the specified Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_storage_capacity_exadata_infrastructure"><CopyableCode code="add_storage_capacity_exadata_infrastructure" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Makes the storage capacity from additional storage servers available for VM Cluster consumption. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Makes the storage capacity from additional storage servers available for VM Cluster consumption. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Moves an Exadata infrastructure resource and its dependent resources to another compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To move an Exadata Cloud Service infrastructure resource to another compartment, use the  &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation.&lt;br /&gt;</td>
+    <td>Moves an Exadata infrastructure resource and its dependent resources to another compartment. Applies to Exadata Cloud@Customer instances only.<br />To move an Exadata Cloud Service infrastructure resource to another compartment, use the  &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#download_exadata_infrastructure_config_file"><CopyableCode code="download_exadata_infrastructure_config_file" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Downloads the configuration file for the specified Exadata Cloud@Customer infrastructure.&lt;br /&gt;</td>
+    <td>Downloads the configuration file for the specified Exadata Cloud@Customer infrastructure.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -766,7 +766,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To get information on an Exadata Cloud Service infrastructure resource, use the  &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation.&lt;br /&gt;
+Gets information about the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.<br />To get information on an Exadata Cloud Service infrastructure resource, use the  &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation.<br />
 
 ```sql
 SELECT
@@ -832,7 +832,7 @@ AND excludedFields = '{{ excludedFields }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the Exadata infrastructure resources in the specified compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To list the Exadata Cloud Service infrastructure resources in a compartment, use the  &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation.&lt;br /&gt;
+Lists the Exadata infrastructure resources in the specified compartment. Applies to Exadata Cloud@Customer instances only.<br />To list the Exadata Cloud Service infrastructure resources in a compartment, use the  &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation.<br />
 
 ```sql
 SELECT
@@ -916,7 +916,7 @@ AND excludedFields = '{{ excludedFields }}'
 >
 <TabItem value="create">
 
-Creates an Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To create an Exadata Cloud Service infrastructure resource, use the  &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) operation.&lt;br /&gt;
+Creates an Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br />To create an Exadata Cloud Service infrastructure resource, use the  &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) operation.<br />
 
 ```sql
 INSERT INTO oci.database.exadata_infrastructures (
@@ -1199,7 +1199,7 @@ timeZone
 >
 <TabItem value="replace">
 
-Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.&lt;br /&gt;
+Updates the Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br />To update an Exadata Cloud Service infrastructure resource, use the  &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation.<br />
 
 ```sql
 REPLACE oci.database.exadata_infrastructures
@@ -1298,7 +1298,7 @@ timeZone;
 >
 <TabItem value="delete">
 
-Deletes the Exadata Cloud@Customer infrastructure.&lt;br /&gt;
+Deletes the Exadata Cloud@Customer infrastructure.<br />
 
 ```sql
 DELETE FROM oci.database.exadata_infrastructures
@@ -1325,7 +1325,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="activate_exadata_infrastructure">
 
-Activates the specified Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Activates the specified Exadata infrastructure resource. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 EXEC oci.database.exadata_infrastructures.activate_exadata_infrastructure 
@@ -1342,7 +1342,7 @@ EXEC oci.database.exadata_infrastructures.activate_exadata_infrastructure
 </TabItem>
 <TabItem value="add_storage_capacity_exadata_infrastructure">
 
-Makes the storage capacity from additional storage servers available for VM Cluster consumption. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Makes the storage capacity from additional storage servers available for VM Cluster consumption. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 EXEC oci.database.exadata_infrastructures.add_storage_capacity_exadata_infrastructure 
@@ -1356,7 +1356,7 @@ EXEC oci.database.exadata_infrastructures.add_storage_capacity_exadata_infrastru
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves an Exadata infrastructure resource and its dependent resources to another compartment. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;To move an Exadata Cloud Service infrastructure resource to another compartment, use the  &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation.&lt;br /&gt;
+Moves an Exadata infrastructure resource and its dependent resources to another compartment. Applies to Exadata Cloud@Customer instances only.<br />To move an Exadata Cloud Service infrastructure resource to another compartment, use the  &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation.<br />
 
 ```sql
 EXEC oci.database.exadata_infrastructures.change_compartment 
@@ -1374,7 +1374,7 @@ EXEC oci.database.exadata_infrastructures.change_compartment
 </TabItem>
 <TabItem value="download_exadata_infrastructure_config_file">
 
-Downloads the configuration file for the specified Exadata Cloud@Customer infrastructure.&lt;br /&gt;
+Downloads the configuration file for the specified Exadata Cloud@Customer infrastructure.<br />
 
 ```sql
 EXEC oci.database.exadata_infrastructures.download_exadata_infrastructure_config_file 

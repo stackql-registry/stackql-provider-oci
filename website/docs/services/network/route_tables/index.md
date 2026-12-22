@@ -102,7 +102,7 @@ The route table was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A collection of `RouteRule` objects, which are used to route packets&lt;br /&gt;based on destination IP to a particular network entity. For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A collection of `RouteRule` objects, which are used to route packets<br />based on destination IP to a particular network entity. For more information, see<br />&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -190,35 +190,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the route tables in the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the route tables from all VCNs in the specified compartment.&lt;br /&gt;The response includes the default route table that automatically comes with&lt;br /&gt;each VCN in the specified compartment, plus any route tables you've created.&lt;br /&gt;</td>
+    <td>Lists the route tables in the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the route tables from all VCNs in the specified compartment.<br />The response includes the default route table that automatically comes with<br />each VCN in the specified compartment, plus any route tables you've created.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-routeRules"><code>routeRules</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new route table for the specified VCN. In the request you must also include at least one route&lt;br /&gt;rule for the new route table. For information on the number of rules you can have in a route table, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm). For general information about route&lt;br /&gt;tables in your VCN and the types of targets you can use in route rules,&lt;br /&gt;see &#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the route&lt;br /&gt;table to reside. Notice that the route table doesn't have to be in the same compartment as the VCN, subnets,&lt;br /&gt;or other Networking Service components. If you're not sure which compartment to use, put the route&lt;br /&gt;table in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the route table, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new route table for the specified VCN. In the request you must also include at least one route<br />rule for the new route table. For information on the number of rules you can have in a route table, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm). For general information about route<br />tables in your VCN and the types of targets you can use in route rules,<br />see &#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the route<br />table to reside. Notice that the route table doesn't have to be in the same compartment as the VCN, subnets,<br />or other Networking Service components. If you're not sure which compartment to use, put the route<br />table in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the route table, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-rtId"><code>rtId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified route table's display name or route rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `routeRules` object you provide replaces the entire existing set of rules.&lt;br /&gt;</td>
+    <td>Updates the specified route table's display name or route rules.<br />Avoid entering confidential information.<br /><br />Note that the `routeRules` object you provide replaces the entire existing set of rules.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-rtId"><code>rtId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified route table, but only if it's not associated with a subnet. You can't delete a&lt;br /&gt;VCN's default route table.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The route table's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the route table is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified route table, but only if it's not associated with a subnet. You can't delete a<br />VCN's default route table.<br /><br />This is an asynchronous operation. The route table's `lifecycleState` will change to TERMINATING temporarily<br />until the route table is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-rtId"><code>rtId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a route table into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a route table into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -336,7 +336,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the route tables in the specified VCN and specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the route tables from all VCNs in the specified compartment.&lt;br /&gt;The response includes the default route table that automatically comes with&lt;br /&gt;each VCN in the specified compartment, plus any route tables you've created.&lt;br /&gt;
+Lists the route tables in the specified VCN and specified compartment.<br />If the VCN ID is not provided, then the list includes the route tables from all VCNs in the specified compartment.<br />The response includes the default route table that automatically comes with<br />each VCN in the specified compartment, plus any route tables you've created.<br />
 
 ```sql
 SELECT
@@ -376,7 +376,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new route table for the specified VCN. In the request you must also include at least one route&lt;br /&gt;rule for the new route table. For information on the number of rules you can have in a route table, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm). For general information about route&lt;br /&gt;tables in your VCN and the types of targets you can use in route rules,&lt;br /&gt;see &#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the route&lt;br /&gt;table to reside. Notice that the route table doesn't have to be in the same compartment as the VCN, subnets,&lt;br /&gt;or other Networking Service components. If you're not sure which compartment to use, put the route&lt;br /&gt;table in the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the route table, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new route table for the specified VCN. In the request you must also include at least one route<br />rule for the new route table. For information on the number of rules you can have in a route table, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm). For general information about route<br />tables in your VCN and the types of targets you can use in route rules,<br />see &#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the route<br />table to reside. Notice that the route table doesn't have to be in the same compartment as the VCN, subnets,<br />or other Networking Service components. If you're not sure which compartment to use, put the route<br />table in the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the route table, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.route_tables (
@@ -474,7 +474,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified route table's display name or route rules.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Note that the `routeRules` object you provide replaces the entire existing set of rules.&lt;br /&gt;
+Updates the specified route table's display name or route rules.<br />Avoid entering confidential information.<br /><br />Note that the `routeRules` object you provide replaces the entire existing set of rules.<br />
 
 ```sql
 REPLACE oci.network.route_tables
@@ -512,7 +512,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified route table, but only if it's not associated with a subnet. You can't delete a&lt;br /&gt;VCN's default route table.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The route table's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the route table is completely removed.&lt;br /&gt;
+Deletes the specified route table, but only if it's not associated with a subnet. You can't delete a<br />VCN's default route table.<br /><br />This is an asynchronous operation. The route table's `lifecycleState` will change to TERMINATING temporarily<br />until the route table is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.route_tables
@@ -535,7 +535,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a route table into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a route table into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.route_tables.change_compartment 

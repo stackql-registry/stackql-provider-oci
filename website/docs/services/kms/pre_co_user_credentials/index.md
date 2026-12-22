@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Retrieves Pre Crypto Officer user credentials for the specified HSM cluster.&lt;br /&gt;</td>
+    <td>Retrieves Pre Crypto Officer user credentials for the specified HSM cluster.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves Pre Crypto Officer user credentials for the specified HSM cluster.&lt;br /&gt;
+Retrieves Pre Crypto Officer user credentials for the specified HSM cluster.<br />
 
 ```sql
 SELECT

@@ -190,14 +190,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-privateEndpointName"><code>privateEndpointName</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists the work requests in a compartment.&lt;br /&gt;</td>
+    <td>Lists the work requests in a compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_work_request"><CopyableCode code="cancel_work_request" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Cancels a work request.&lt;br /&gt;</td>
+    <td>Cancels a work request.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -286,7 +286,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the work requests in a compartment.&lt;br /&gt;
+Lists the work requests in a compartment.<br />
 
 ```sql
 SELECT
@@ -322,7 +322,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="cancel_work_request">
 
-Cancels a work request.&lt;br /&gt;
+Cancels a work request.<br />
 
 ```sql
 EXEC oci.object_storage.work_requests.cancel_work_request 

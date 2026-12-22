@@ -107,7 +107,7 @@ The instance console connection was retrieved.
 </TabItem>
 <TabItem value="list">
 
-The `InstanceConsoleConnection` API provides you with console access to Compute instances,&lt;br /&gt;enabling you to troubleshoot malfunctioning instances remotely.&lt;br /&gt;&lt;br /&gt;For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).&lt;br /&gt;
+The `InstanceConsoleConnection` API provides you with console access to Compute instances,<br />enabling you to troubleshoot malfunctioning instances remotely.<br /><br />For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).<br />
 
 <table>
 <thead>
@@ -200,14 +200,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the console connections for the specified compartment or instance.&lt;br /&gt;&lt;br /&gt;For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).&lt;br /&gt;</td>
+    <td>Lists the console connections for the specified compartment or instance.<br /><br />For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-publicKey"><code>publicKey</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new console connection to the specified instance.&lt;br /&gt;After the console connection has been created and is available,&lt;br /&gt;you connect to the console using SSH.&lt;br /&gt;&lt;br /&gt;For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).&lt;br /&gt;</td>
+    <td>Creates a new console connection to the specified instance.<br />After the console connection has been created and is available,<br />you connect to the console using SSH.<br /><br />For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -320,7 +320,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the console connections for the specified compartment or instance.&lt;br /&gt;&lt;br /&gt;For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).&lt;br /&gt;
+Lists the console connections for the specified compartment or instance.<br /><br />For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).<br />
 
 ```sql
 SELECT
@@ -357,7 +357,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new console connection to the specified instance.&lt;br /&gt;After the console connection has been created and is available,&lt;br /&gt;you connect to the console using SSH.&lt;br /&gt;&lt;br /&gt;For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).&lt;br /&gt;
+Creates a new console connection to the specified instance.<br />After the console connection has been created and is available,<br />you connect to the console using SSH.<br /><br />For more information about instance console connections, see &#91;Troubleshooting Instances Using Instance Console Connections&#93;(/iaas/Content/Compute/References/serialconsole.htm).<br />
 
 ```sql
 INSERT INTO oci.compute.instance_console_connections (

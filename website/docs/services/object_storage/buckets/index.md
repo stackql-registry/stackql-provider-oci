@@ -172,7 +172,7 @@ A bucket representation for the requested bucket.
 </TabItem>
 <TabItem value="list">
 
-To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -253,35 +253,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-if-none-match"><code>if-none-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-fields"><code>fields</code></a></td>
-    <td>Gets the current representation of the given bucket in the given Object Storage namespace.&lt;br /&gt;</td>
+    <td>Gets the current representation of the given bucket in the given Object Storage namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-fields"><code>fields</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Gets a list of all BucketSummary items in a compartment. A BucketSummary contains only summary fields for the bucket&lt;br /&gt;and does not contain fields like the user-defined metadata.&lt;br /&gt;&lt;br /&gt;ListBuckets returns a BucketSummary containing at most 1000 buckets. To paginate through more buckets, use the returned&lt;br /&gt;`opc-next-page` value with the `page` request parameter.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;</td>
+    <td>Gets a list of all BucketSummary items in a compartment. A BucketSummary contains only summary fields for the bucket<br />and does not contain fields like the user-defined metadata.<br /><br />ListBuckets returns a BucketSummary containing at most 1000 buckets. To paginate through more buckets, use the returned<br />`opc-next-page` value with the `page` request parameter.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Creates a bucket in the given namespace with a bucket name and optional user-defined metadata. Avoid entering&lt;br /&gt;confidential information in bucket names.&lt;br /&gt;</td>
+    <td>Creates a bucket in the given namespace with a bucket name and optional user-defined metadata. Avoid entering<br />confidential information in bucket names.<br /></td>
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Performs a partial or full update of a bucket's user-defined metadata.&lt;br /&gt;&lt;br /&gt;Use UpdateBucket to move a bucket from one compartment to another within the same tenancy. Supply the compartmentID&lt;br /&gt;of the compartment that you want to move the bucket to. For more information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Performs a partial or full update of a bucket's user-defined metadata.<br /><br />Use UpdateBucket to move a bucket from one compartment to another within the same tenancy. Supply the compartmentID<br />of the compartment that you want to move the bucket to. For more information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Deletes a bucket if the bucket is already empty. If the bucket is not empty, use&lt;br /&gt;&#91;DeleteObject&#93;(#/en/objectstorage/20160918/Object/DeleteObject) first. In addition,&lt;br /&gt;you cannot delete a bucket that has a multipart upload in progress or a pre-authenticated&lt;br /&gt;request associated with that bucket.&lt;br /&gt;</td>
+    <td>Deletes a bucket if the bucket is already empty. If the bucket is not empty, use<br />&#91;DeleteObject&#93;(#/en/objectstorage/20160918/Object/DeleteObject) first. In addition,<br />you cannot delete a bucket that has a multipart upload in progress or a pre-authenticated<br />request associated with that bucket.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -363,7 +363,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the current representation of the given bucket in the given Object Storage namespace.&lt;br /&gt;
+Gets the current representation of the given bucket in the given Object Storage namespace.<br />
 
 ```sql
 SELECT
@@ -403,7 +403,7 @@ AND fields = '{{ fields }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all BucketSummary items in a compartment. A BucketSummary contains only summary fields for the bucket&lt;br /&gt;and does not contain fields like the user-defined metadata.&lt;br /&gt;&lt;br /&gt;ListBuckets returns a BucketSummary containing at most 1000 buckets. To paginate through more buckets, use the returned&lt;br /&gt;`opc-next-page` value with the `page` request parameter.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Gets a list of all BucketSummary items in a compartment. A BucketSummary contains only summary fields for the bucket<br />and does not contain fields like the user-defined metadata.<br /><br />ListBuckets returns a BucketSummary containing at most 1000 buckets. To paginate through more buckets, use the returned<br />`opc-next-page` value with the `page` request parameter.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 ```sql
 SELECT
@@ -441,7 +441,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 >
 <TabItem value="create">
 
-Creates a bucket in the given namespace with a bucket name and optional user-defined metadata. Avoid entering&lt;br /&gt;confidential information in bucket names.&lt;br /&gt;
+Creates a bucket in the given namespace with a bucket name and optional user-defined metadata. Avoid entering<br />confidential information in bucket names.<br />
 
 ```sql
 INSERT INTO oci.object_storage.buckets (
@@ -616,7 +616,7 @@ versioning
 >
 <TabItem value="update">
 
-Performs a partial or full update of a bucket's user-defined metadata.&lt;br /&gt;&lt;br /&gt;Use UpdateBucket to move a bucket from one compartment to another within the same tenancy. Supply the compartmentID&lt;br /&gt;of the compartment that you want to move the bucket to. For more information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Performs a partial or full update of a bucket's user-defined metadata.<br /><br />Use UpdateBucket to move a bucket from one compartment to another within the same tenancy. Supply the compartmentID<br />of the compartment that you want to move the bucket to. For more information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 UPDATE oci.object_storage.buckets
@@ -679,7 +679,7 @@ versioning;
 >
 <TabItem value="delete">
 
-Deletes a bucket if the bucket is already empty. If the bucket is not empty, use&lt;br /&gt;&#91;DeleteObject&#93;(#/en/objectstorage/20160918/Object/DeleteObject) first. In addition,&lt;br /&gt;you cannot delete a bucket that has a multipart upload in progress or a pre-authenticated&lt;br /&gt;request associated with that bucket.&lt;br /&gt;
+Deletes a bucket if the bucket is already empty. If the bucket is not empty, use<br />&#91;DeleteObject&#93;(#/en/objectstorage/20160918/Object/DeleteObject) first. In addition,<br />you cannot delete a bucket that has a multipart upload in progress or a pre-authenticated<br />request associated with that bucket.<br />
 
 ```sql
 DELETE FROM oci.object_storage.buckets

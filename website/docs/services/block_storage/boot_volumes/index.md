@@ -162,7 +162,7 @@ The boot volume's information has been retrieved.
 </TabItem>
 <TabItem value="list">
 
-A detachable boot volume device that contains the image used to boot a Compute instance. For more information, see&lt;br /&gt;&#91;Overview of Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A detachable boot volume device that contains the image used to boot a Compute instance. For more information, see<br />&#91;Overview of Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -310,14 +310,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a></td>
-    <td>Lists the boot volumes in the specified compartment and availability domain.&lt;br /&gt;</td>
+    <td>Lists the boot volumes in the specified compartment and availability domain.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-sourceDetails"><code>sourceDetails</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new boot volume in the specified compartment from an existing boot volume or a boot volume backup.&lt;br /&gt;For general information about boot volumes, see &#91;Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).&lt;br /&gt;You may optionally specify a *display name* for the volume, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new boot volume in the specified compartment from an existing boot volume or a boot volume backup.<br />For general information about boot volumes, see &#91;Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).<br />You may optionally specify a *display name* for the volume, which is simply a friendly name or<br />description. It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -331,14 +331,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified boot volume. The volume cannot have an active connection to an instance.&lt;br /&gt;To disconnect the boot volume from a connected instance, see&lt;br /&gt;&#91;Disconnecting From a Boot Volume&#93;(/iaas/Content/Block/Tasks/deletingbootvolume.htm).&lt;br /&gt;**Warning:** All data on the boot volume will be permanently lost when the boot volume is deleted.&lt;br /&gt;</td>
+    <td>Deletes the specified boot volume. The volume cannot have an active connection to an instance.<br />To disconnect the boot volume from a connected instance, see<br />&#91;Disconnecting From a Boot Volume&#93;(/iaas/Content/Block/Tasks/deletingbootvolume.htm).<br />**Warning:** All data on the boot volume will be permanently lost when the boot volume is deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a boot volume into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a boot volume into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -453,7 +453,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the boot volumes in the specified compartment and availability domain.&lt;br /&gt;
+Lists the boot volumes in the specified compartment and availability domain.<br />
 
 ```sql
 SELECT
@@ -502,7 +502,7 @@ AND volumeGroupId = '{{ volumeGroupId }}'
 >
 <TabItem value="create">
 
-Creates a new boot volume in the specified compartment from an existing boot volume or a boot volume backup.&lt;br /&gt;For general information about boot volumes, see &#91;Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).&lt;br /&gt;You may optionally specify a *display name* for the volume, which is simply a friendly name or&lt;br /&gt;description. It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new boot volume in the specified compartment from an existing boot volume or a boot volume backup.<br />For general information about boot volumes, see &#91;Boot Volumes&#93;(/iaas/Content/Block/Concepts/bootvolumes.htm).<br />You may optionally specify a *display name* for the volume, which is simply a friendly name or<br />description. It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.block_storage.boot_volumes (
@@ -715,7 +715,7 @@ vpusPerGB;
 >
 <TabItem value="delete">
 
-Deletes the specified boot volume. The volume cannot have an active connection to an instance.&lt;br /&gt;To disconnect the boot volume from a connected instance, see&lt;br /&gt;&#91;Disconnecting From a Boot Volume&#93;(/iaas/Content/Block/Tasks/deletingbootvolume.htm).&lt;br /&gt;**Warning:** All data on the boot volume will be permanently lost when the boot volume is deleted.&lt;br /&gt;
+Deletes the specified boot volume. The volume cannot have an active connection to an instance.<br />To disconnect the boot volume from a connected instance, see<br />&#91;Disconnecting From a Boot Volume&#93;(/iaas/Content/Block/Tasks/deletingbootvolume.htm).<br />**Warning:** All data on the boot volume will be permanently lost when the boot volume is deleted.<br />
 
 ```sql
 DELETE FROM oci.block_storage.boot_volumes
@@ -738,7 +738,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a boot volume into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a boot volume into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.block_storage.boot_volumes.change_compartment 

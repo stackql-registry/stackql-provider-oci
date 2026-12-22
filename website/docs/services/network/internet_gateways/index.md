@@ -107,7 +107,7 @@ The internet gateway was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Represents a router that connects the edge of a VCN with the Internet. For an example scenario&lt;br /&gt;that uses an internet gateway, see&lt;br /&gt;&#91;Typical Networking Service Scenarios&#93;(/iaas/Content/Network/Concepts/overview.htm#scenarios).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Represents a router that connects the edge of a VCN with the Internet. For an example scenario<br />that uses an internet gateway, see<br />&#91;Typical Networking Service Scenarios&#93;(/iaas/Content/Network/Concepts/overview.htm#scenarios).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -200,35 +200,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the internet gateways in the specified VCN and the specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the internet gateways from all VCNs in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the internet gateways in the specified VCN and the specified compartment.<br />If the VCN ID is not provided, then the list includes the internet gateways from all VCNs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-isEnabled"><code>isEnabled</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new internet gateway for the specified VCN. For more information, see&lt;br /&gt;&#91;Access to the Internet&#93;(/iaas/Content/Network/Tasks/managingIGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the Internet&lt;br /&gt;Gateway to reside. Notice that the internet gateway doesn't have to be in the same compartment as the VCN or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the Internet&lt;br /&gt;Gateway in the same compartment with the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the internet gateway, otherwise a default is provided. It&lt;br /&gt;does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For traffic to flow between a subnet and an internet gateway, you must create a route rule accordingly in&lt;br /&gt;the subnet's route table (for example, 0.0.0.0/0 &gt; internet gateway). See&lt;br /&gt;&#91;UpdateRouteTable&#93;(#/en/iaas/latest/RouteTable/UpdateRouteTable).&lt;br /&gt;&lt;br /&gt;You must specify whether the internet gateway is enabled when you create it. If it's disabled, that means no&lt;br /&gt;traffic will flow to/from the internet even if there's a route rule that enables that traffic. You can later&lt;br /&gt;use &#91;UpdateInternetGateway&#93;(#/en/iaas/latest/InternetGateway/UpdateInternetGateway) to easily disable/enable&lt;br /&gt;the gateway without changing the route rule.&lt;br /&gt;</td>
+    <td>Creates a new internet gateway for the specified VCN. For more information, see<br />&#91;Access to the Internet&#93;(/iaas/Content/Network/Tasks/managingIGs.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the Internet<br />Gateway to reside. Notice that the internet gateway doesn't have to be in the same compartment as the VCN or<br />other Networking Service components. If you're not sure which compartment to use, put the Internet<br />Gateway in the same compartment with the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br /><br />You may optionally specify a *display name* for the internet gateway, otherwise a default is provided. It<br />does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For traffic to flow between a subnet and an internet gateway, you must create a route rule accordingly in<br />the subnet's route table (for example, 0.0.0.0/0 &gt; internet gateway). See<br />&#91;UpdateRouteTable&#93;(#/en/iaas/latest/RouteTable/UpdateRouteTable).<br /><br />You must specify whether the internet gateway is enabled when you create it. If it's disabled, that means no<br />traffic will flow to/from the internet even if there's a route rule that enables that traffic. You can later<br />use &#91;UpdateInternetGateway&#93;(#/en/iaas/latest/InternetGateway/UpdateInternetGateway) to easily disable/enable<br />the gateway without changing the route rule.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-igId"><code>igId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified internet gateway. You can disable/enable it, or change its display name&lt;br /&gt;or tags. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;If the gateway is disabled, that means no traffic will flow to/from the internet even if there's&lt;br /&gt;a route rule that enables that traffic.&lt;br /&gt;</td>
+    <td>Updates the specified internet gateway. You can disable/enable it, or change its display name<br />or tags. Avoid entering confidential information.<br /><br />If the gateway is disabled, that means no traffic will flow to/from the internet even if there's<br />a route rule that enables that traffic.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-igId"><code>igId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified internet gateway. The internet gateway does not have to be disabled, but&lt;br /&gt;there must not be a route table that lists it as a target.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The gateway's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the gateway is completely removed.&lt;br /&gt;</td>
+    <td>Deletes the specified internet gateway. The internet gateway does not have to be disabled, but<br />there must not be a route table that lists it as a target.<br /><br />This is an asynchronous operation. The gateway's `lifecycleState` will change to TERMINATING temporarily<br />until the gateway is completely removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-igId"><code>igId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an internet gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves an internet gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -347,7 +347,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the internet gateways in the specified VCN and the specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the internet gateways from all VCNs in the specified compartment.&lt;br /&gt;
+Lists the internet gateways in the specified VCN and the specified compartment.<br />If the VCN ID is not provided, then the list includes the internet gateways from all VCNs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new internet gateway for the specified VCN. For more information, see&lt;br /&gt;&#91;Access to the Internet&#93;(/iaas/Content/Network/Tasks/managingIGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the Internet&lt;br /&gt;Gateway to reside. Notice that the internet gateway doesn't have to be in the same compartment as the VCN or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the Internet&lt;br /&gt;Gateway in the same compartment with the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the internet gateway, otherwise a default is provided. It&lt;br /&gt;does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;For traffic to flow between a subnet and an internet gateway, you must create a route rule accordingly in&lt;br /&gt;the subnet's route table (for example, 0.0.0.0/0 &gt; internet gateway). See&lt;br /&gt;&#91;UpdateRouteTable&#93;(#/en/iaas/latest/RouteTable/UpdateRouteTable).&lt;br /&gt;&lt;br /&gt;You must specify whether the internet gateway is enabled when you create it. If it's disabled, that means no&lt;br /&gt;traffic will flow to/from the internet even if there's a route rule that enables that traffic. You can later&lt;br /&gt;use &#91;UpdateInternetGateway&#93;(#/en/iaas/latest/InternetGateway/UpdateInternetGateway) to easily disable/enable&lt;br /&gt;the gateway without changing the route rule.&lt;br /&gt;
+Creates a new internet gateway for the specified VCN. For more information, see<br />&#91;Access to the Internet&#93;(/iaas/Content/Network/Tasks/managingIGs.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the Internet<br />Gateway to reside. Notice that the internet gateway doesn't have to be in the same compartment as the VCN or<br />other Networking Service components. If you're not sure which compartment to use, put the Internet<br />Gateway in the same compartment with the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br /><br />You may optionally specify a *display name* for the internet gateway, otherwise a default is provided. It<br />does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />For traffic to flow between a subnet and an internet gateway, you must create a route rule accordingly in<br />the subnet's route table (for example, 0.0.0.0/0 &gt; internet gateway). See<br />&#91;UpdateRouteTable&#93;(#/en/iaas/latest/RouteTable/UpdateRouteTable).<br /><br />You must specify whether the internet gateway is enabled when you create it. If it's disabled, that means no<br />traffic will flow to/from the internet even if there's a route rule that enables that traffic. You can later<br />use &#91;UpdateInternetGateway&#93;(#/en/iaas/latest/InternetGateway/UpdateInternetGateway) to easily disable/enable<br />the gateway without changing the route rule.<br />
 
 ```sql
 INSERT INTO oci.network.internet_gateways (
@@ -487,7 +487,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified internet gateway. You can disable/enable it, or change its display name&lt;br /&gt;or tags. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;If the gateway is disabled, that means no traffic will flow to/from the internet even if there's&lt;br /&gt;a route rule that enables that traffic.&lt;br /&gt;
+Updates the specified internet gateway. You can disable/enable it, or change its display name<br />or tags. Avoid entering confidential information.<br /><br />If the gateway is disabled, that means no traffic will flow to/from the internet even if there's<br />a route rule that enables that traffic.<br />
 
 ```sql
 REPLACE oci.network.internet_gateways
@@ -527,7 +527,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified internet gateway. The internet gateway does not have to be disabled, but&lt;br /&gt;there must not be a route table that lists it as a target.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The gateway's `lifecycleState` will change to TERMINATING temporarily&lt;br /&gt;until the gateway is completely removed.&lt;br /&gt;
+Deletes the specified internet gateway. The internet gateway does not have to be disabled, but<br />there must not be a route table that lists it as a target.<br /><br />This is an asynchronous operation. The gateway's `lifecycleState` will change to TERMINATING temporarily<br />until the gateway is completely removed.<br />
 
 ```sql
 DELETE FROM oci.network.internet_gateways
@@ -550,7 +550,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves an internet gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves an internet gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.internet_gateways.change_compartment 

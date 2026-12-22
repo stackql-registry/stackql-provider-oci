@@ -55,21 +55,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Updates a collection of records in the specified zone.&lt;br /&gt;&lt;br /&gt;You can update one record or all records for the specified zone depending on the changes provided in the&lt;br /&gt;request body. You can also add or remove records using this function. When the zone name is provided as&lt;br /&gt;a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;</td>
+    <td>Updates a collection of records in the specified zone.<br /><br />You can update one record or all records for the specified zone depending on the changes provided in the<br />request body. You can also add or remove records using this function. When the zone name is provided as<br />a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br /></td>
 </tr>
 <tr>
     <td><a href="#patch_domain_records"><CopyableCode code="patch_domain_records" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-domain"><code>domain</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Updates records in the specified zone at a domain.&lt;br /&gt;&lt;br /&gt;You can update one record or all records for the specified zone depending on the changes provided in the&lt;br /&gt;request body. You can also add or remove records using this function. When the zone name is provided as&lt;br /&gt;a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;</td>
+    <td>Updates records in the specified zone at a domain.<br /><br />You can update one record or all records for the specified zone depending on the changes provided in the<br />request body. You can also add or remove records using this function. When the zone name is provided as<br />a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br /></td>
 </tr>
 <tr>
     <td><a href="#patch_rr_set"><CopyableCode code="patch_rr_set" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-domain"><code>domain</code></a>, <a href="#parameter-rtype"><code>rtype</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Updates records in the specified RRSet.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query&lt;br /&gt;parameter then the viewId query parameter is required.&lt;br /&gt;</td>
+    <td>Updates records in the specified RRSet.<br /><br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query<br />parameter then the viewId query parameter is required.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -152,7 +152,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="patch_zone_records">
 
-Updates a collection of records in the specified zone.&lt;br /&gt;&lt;br /&gt;You can update one record or all records for the specified zone depending on the changes provided in the&lt;br /&gt;request body. You can also add or remove records using this function. When the zone name is provided as&lt;br /&gt;a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;
+Updates a collection of records in the specified zone.<br /><br />You can update one record or all records for the specified zone depending on the changes provided in the<br />request body. You can also add or remove records using this function. When the zone name is provided as<br />a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br />
 
 ```sql
 EXEC oci.dns.records.patch_zone_records 
@@ -173,7 +173,7 @@ EXEC oci.dns.records.patch_zone_records
 </TabItem>
 <TabItem value="patch_domain_records">
 
-Updates records in the specified zone at a domain.&lt;br /&gt;&lt;br /&gt;You can update one record or all records for the specified zone depending on the changes provided in the&lt;br /&gt;request body. You can also add or remove records using this function. When the zone name is provided as&lt;br /&gt;a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;
+Updates records in the specified zone at a domain.<br /><br />You can update one record or all records for the specified zone depending on the changes provided in the<br />request body. You can also add or remove records using this function. When the zone name is provided as<br />a path parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br />
 
 ```sql
 EXEC oci.dns.records.patch_domain_records 
@@ -195,7 +195,7 @@ EXEC oci.dns.records.patch_domain_records
 </TabItem>
 <TabItem value="patch_rr_set">
 
-Updates records in the specified RRSet.&lt;br /&gt;&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query&lt;br /&gt;parameter then the viewId query parameter is required.&lt;br /&gt;
+Updates records in the specified RRSet.<br /><br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query<br />parameter then the viewId query parameter is required.<br />
 
 ```sql
 EXEC oci.dns.records.patch_rr_set 

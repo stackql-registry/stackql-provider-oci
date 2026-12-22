@@ -227,91 +227,91 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a>, <a href="#parameter-port"><code>port</code></a>, <a href="#parameter-vnicSelection"><code>vnicSelection</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Attach a load balancer to the instance pool.&lt;br /&gt;</td>
+    <td>Attach a load balancer to the instance pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-instanceConfigurationId"><code>instanceConfigurationId</code></a>, <a href="#parameter-placementConfigurations"><code>placementConfigurations</code></a>, <a href="#parameter-size"><code>size</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates an instance pool.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance pool,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;</td>
+    <td>Creates an instance pool.<br /><br />To determine whether capacity is available for a specific shape before you create an instance pool,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update the specified instance pool.&lt;br /&gt;&lt;br /&gt;The OCID of the instance pool remains the same.&lt;br /&gt;</td>
+    <td>Update the specified instance pool.<br /><br />The OCID of the instance pool remains the same.<br /></td>
 </tr>
 <tr>
     <td><a href="#terminate"><CopyableCode code="terminate" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Terminate the specified instance pool.&lt;br /&gt;&lt;br /&gt;**Warning:** When you delete an instance pool, the resources that were created by the pool are permanently&lt;br /&gt;deleted, including associated instances, attached boot volumes, and block volumes.&lt;br /&gt;&lt;br /&gt;If an autoscaling configuration applies to the instance pool, the autoscaling configuration will be deleted&lt;br /&gt;asynchronously after the pool is deleted. You can also manually delete the autoscaling configuration using&lt;br /&gt;the `DeleteAutoScalingConfiguration` operation in the Autoscaling API.&lt;br /&gt;</td>
+    <td>Terminate the specified instance pool.<br /><br />**Warning:** When you delete an instance pool, the resources that were created by the pool are permanently<br />deleted, including associated instances, attached boot volumes, and block volumes.<br /><br />If an autoscaling configuration applies to the instance pool, the autoscaling configuration will be deleted<br />asynchronously after the pool is deleted. You can also manually delete the autoscaling configuration using<br />the `DeleteAutoScalingConfiguration` operation in the Autoscaling API.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves an instance pool into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move an instance pool to a different compartment, associated resources such as the instances in&lt;br /&gt;the pool, boot volumes, VNICs, and autoscaling configurations are not moved.&lt;br /&gt;</td>
+    <td>Moves an instance pool into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move an instance pool to a different compartment, associated resources such as the instances in<br />the pool, boot volumes, VNICs, and autoscaling configurations are not moved.<br /></td>
 </tr>
 <tr>
     <td><a href="#detach_instance_pool_instance"><CopyableCode code="detach_instance_pool_instance" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Detaches an instance from an instance pool.&lt;br /&gt;</td>
+    <td>Detaches an instance from an instance pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#detach_load_balancer"><CopyableCode code="detach_load_balancer" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Detach a load balancer from the instance pool.&lt;br /&gt;</td>
+    <td>Detach a load balancer from the instance pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#reset_instance_pool"><CopyableCode code="reset_instance_pool" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs the reset (immediate power off and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;</td>
+    <td>Performs the reset (immediate power off and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#softreset_instance_pool"><CopyableCode code="softreset_instance_pool" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs the softreset (ACPI shutdown and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;&lt;br /&gt;Softreset gracefully reboots the instances by sending a shutdown command to the operating systems.&lt;br /&gt;After waiting 15 minutes for the OS to shut down, the instances are powered off and then powered back on.&lt;br /&gt;</td>
+    <td>Performs the softreset (ACPI shutdown and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /><br />Softreset gracefully reboots the instances by sending a shutdown command to the operating systems.<br />After waiting 15 minutes for the OS to shut down, the instances are powered off and then powered back on.<br /></td>
 </tr>
 <tr>
     <td><a href="#softstop_instance_pool"><CopyableCode code="softstop_instance_pool" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs the softstop (ACPI shutdown and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;&lt;br /&gt;Softstop gracefully reboots the instances by sending a shutdown command to the operating systems.&lt;br /&gt;After waiting 15 minutes for the OS to shutdown, the instances are powered off and then powered back on.&lt;br /&gt;</td>
+    <td>Performs the softstop (ACPI shutdown and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /><br />Softstop gracefully reboots the instances by sending a shutdown command to the operating systems.<br />After waiting 15 minutes for the OS to shutdown, the instances are powered off and then powered back on.<br /></td>
 </tr>
 <tr>
     <td><a href="#start_instance_pool"><CopyableCode code="start_instance_pool" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs the start (power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;</td>
+    <td>Performs the start (power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#stop_instance_pool"><CopyableCode code="stop_instance_pool" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs the stop (immediate power off) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;</td>
+    <td>Performs the stop (immediate power off) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#termination_proceed_instance_pool_instance"><CopyableCode code="termination_proceed_instance_pool_instance" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-instancePoolId"><code>instancePoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Marks an instance in an instance pool to be ready for termination.&lt;br /&gt;</td>
+    <td>Marks an instance in an instance pool to be ready for termination.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -470,7 +470,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="attach">
 
-Attach a load balancer to the instance pool.&lt;br /&gt;
+Attach a load balancer to the instance pool.<br />
 
 ```sql
 INSERT INTO oci.compute.instance_pools (
@@ -512,7 +512,7 @@ timeCreated
 </TabItem>
 <TabItem value="create">
 
-Creates an instance pool.&lt;br /&gt;&lt;br /&gt;To determine whether capacity is available for a specific shape before you create an instance pool,&lt;br /&gt;use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)&lt;br /&gt;operation.&lt;br /&gt;
+Creates an instance pool.<br /><br />To determine whether capacity is available for a specific shape before you create an instance pool,<br />use the &#91;CreateComputeCapacityReport&#93;(#/en/iaas/latest/ComputeCapacityReport/CreateComputeCapacityReport)<br />operation.<br />
 
 ```sql
 INSERT INTO oci.compute.instance_pools (
@@ -693,7 +693,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Update the specified instance pool.&lt;br /&gt;&lt;br /&gt;The OCID of the instance pool remains the same.&lt;br /&gt;
+Update the specified instance pool.<br /><br />The OCID of the instance pool remains the same.<br />
 
 ```sql
 REPLACE oci.compute.instance_pools
@@ -742,7 +742,7 @@ timeCreated;
 >
 <TabItem value="terminate">
 
-Terminate the specified instance pool.&lt;br /&gt;&lt;br /&gt;**Warning:** When you delete an instance pool, the resources that were created by the pool are permanently&lt;br /&gt;deleted, including associated instances, attached boot volumes, and block volumes.&lt;br /&gt;&lt;br /&gt;If an autoscaling configuration applies to the instance pool, the autoscaling configuration will be deleted&lt;br /&gt;asynchronously after the pool is deleted. You can also manually delete the autoscaling configuration using&lt;br /&gt;the `DeleteAutoScalingConfiguration` operation in the Autoscaling API.&lt;br /&gt;
+Terminate the specified instance pool.<br /><br />**Warning:** When you delete an instance pool, the resources that were created by the pool are permanently<br />deleted, including associated instances, attached boot volumes, and block volumes.<br /><br />If an autoscaling configuration applies to the instance pool, the autoscaling configuration will be deleted<br />asynchronously after the pool is deleted. You can also manually delete the autoscaling configuration using<br />the `DeleteAutoScalingConfiguration` operation in the Autoscaling API.<br />
 
 ```sql
 DELETE FROM oci.compute.instance_pools
@@ -773,7 +773,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves an instance pool into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When you move an instance pool to a different compartment, associated resources such as the instances in&lt;br /&gt;the pool, boot volumes, VNICs, and autoscaling configurations are not moved.&lt;br /&gt;
+Moves an instance pool into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When you move an instance pool to a different compartment, associated resources such as the instances in<br />the pool, boot volumes, VNICs, and autoscaling configurations are not moved.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.change_compartment 
@@ -791,7 +791,7 @@ EXEC oci.compute.instance_pools.change_compartment
 </TabItem>
 <TabItem value="detach_instance_pool_instance">
 
-Detaches an instance from an instance pool.&lt;br /&gt;
+Detaches an instance from an instance pool.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.detach_instance_pool_instance 
@@ -809,7 +809,7 @@ EXEC oci.compute.instance_pools.detach_instance_pool_instance
 </TabItem>
 <TabItem value="detach_load_balancer">
 
-Detach a load balancer from the instance pool.&lt;br /&gt;
+Detach a load balancer from the instance pool.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.detach_load_balancer 
@@ -827,7 +827,7 @@ EXEC oci.compute.instance_pools.detach_load_balancer
 </TabItem>
 <TabItem value="reset_instance_pool">
 
-Performs the reset (immediate power off and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;
+Performs the reset (immediate power off and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.reset_instance_pool 
@@ -840,7 +840,7 @@ EXEC oci.compute.instance_pools.reset_instance_pool
 </TabItem>
 <TabItem value="softreset_instance_pool">
 
-Performs the softreset (ACPI shutdown and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;&lt;br /&gt;Softreset gracefully reboots the instances by sending a shutdown command to the operating systems.&lt;br /&gt;After waiting 15 minutes for the OS to shut down, the instances are powered off and then powered back on.&lt;br /&gt;
+Performs the softreset (ACPI shutdown and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /><br />Softreset gracefully reboots the instances by sending a shutdown command to the operating systems.<br />After waiting 15 minutes for the OS to shut down, the instances are powered off and then powered back on.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.softreset_instance_pool 
@@ -853,7 +853,7 @@ EXEC oci.compute.instance_pools.softreset_instance_pool
 </TabItem>
 <TabItem value="softstop_instance_pool">
 
-Performs the softstop (ACPI shutdown and power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;&lt;br /&gt;Softstop gracefully reboots the instances by sending a shutdown command to the operating systems.&lt;br /&gt;After waiting 15 minutes for the OS to shutdown, the instances are powered off and then powered back on.&lt;br /&gt;
+Performs the softstop (ACPI shutdown and power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br /><br />Softstop gracefully reboots the instances by sending a shutdown command to the operating systems.<br />After waiting 15 minutes for the OS to shutdown, the instances are powered off and then powered back on.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.softstop_instance_pool 
@@ -866,7 +866,7 @@ EXEC oci.compute.instance_pools.softstop_instance_pool
 </TabItem>
 <TabItem value="start_instance_pool">
 
-Performs the start (power on) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;
+Performs the start (power on) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.start_instance_pool 
@@ -879,7 +879,7 @@ EXEC oci.compute.instance_pools.start_instance_pool
 </TabItem>
 <TabItem value="stop_instance_pool">
 
-Performs the stop (immediate power off) action on the specified instance pool,&lt;br /&gt;which performs the action on all the instances in the pool.&lt;br /&gt;
+Performs the stop (immediate power off) action on the specified instance pool,<br />which performs the action on all the instances in the pool.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.stop_instance_pool 
@@ -892,7 +892,7 @@ EXEC oci.compute.instance_pools.stop_instance_pool
 </TabItem>
 <TabItem value="termination_proceed_instance_pool_instance">
 
-Marks an instance in an instance pool to be ready for termination.&lt;br /&gt;
+Marks an instance in an instance pool to be ready for termination.<br />
 
 ```sql
 EXEC oci.compute.instance_pools.termination_proceed_instance_pool_instance 

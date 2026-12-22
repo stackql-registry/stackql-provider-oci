@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The configuration details of a certificate bundle.&lt;br /&gt;For more information on SSL certficate configuration, see&lt;br /&gt;&#91;Managing SSL Certificates&#93;(/Content/Balance/Tasks/managingcertificates.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+The configuration details of a certificate bundle.<br />For more information on SSL certficate configuration, see<br />&#91;Managing SSL Certificates&#93;(/Content/Balance/Tasks/managingcertificates.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>

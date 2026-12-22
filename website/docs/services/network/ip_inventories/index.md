@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-regionList"><code>regionList</code></a>, <a href="#parameter-compartmentList"><code>compartmentList</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the IP Inventory information in the selected compartments.&lt;br /&gt;</td>
+    <td>Lists the IP Inventory information in the selected compartments.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -96,7 +96,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list_ip_inventory">
 
-Lists the IP Inventory information in the selected compartments.&lt;br /&gt;
+Lists the IP Inventory information in the selected compartments.<br />
 
 ```sql
 EXEC oci.network.ip_inventories.list_ip_inventory 

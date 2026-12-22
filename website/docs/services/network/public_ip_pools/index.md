@@ -168,56 +168,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified `PublicIpPool` object. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Gets the specified `PublicIpPool` object. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the public IP pools in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;</td>
+    <td>Lists the public IP pools in the specified compartment.<br />You can filter the list using query parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a public IP pool.&lt;br /&gt;</td>
+    <td>Creates a public IP pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified public IP pool.&lt;br /&gt;</td>
+    <td>Updates the specified public IP pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified public IP pool.&lt;br /&gt;To delete a public IP pool it must not have any active IP address allocations.&lt;br /&gt;You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) when deleting an IP pool.&lt;br /&gt;</td>
+    <td>Deletes the specified public IP pool.<br />To delete a public IP pool it must not have any active IP address allocations.<br />You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) when deleting an IP pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_public_ip_pool_capacity"><CopyableCode code="add_public_ip_pool_capacity" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-cidrBlock"><code>cidrBlock</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds some or all of a CIDR block to a public IP pool.&lt;br /&gt;&lt;br /&gt;The CIDR block (or subrange) must not overlap with any other CIDR block already added to this or any other public IP pool.&lt;br /&gt;</td>
+    <td>Adds some or all of a CIDR block to a public IP pool.<br /><br />The CIDR block (or subrange) must not overlap with any other CIDR block already added to this or any other public IP pool.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a public IP pool to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a public IP pool to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_public_ip_pool_capacity"><CopyableCode code="remove_public_ip_pool_capacity" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-publicIpPoolId"><code>publicIpPoolId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-cidrBlock"><code>cidrBlock</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Removes a CIDR block from the referenced public IP pool.&lt;br /&gt;</td>
+    <td>Removes a CIDR block from the referenced public IP pool.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -309,7 +309,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified `PublicIpPool` object. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Gets the specified `PublicIpPool` object. You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -330,7 +330,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the public IP pools in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;
+Lists the public IP pools in the specified compartment.<br />You can filter the list using query parameters.<br />
 
 ```sql
 SELECT
@@ -368,7 +368,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a public IP pool.&lt;br /&gt;
+Creates a public IP pool.<br />
 
 ```sql
 INSERT INTO oci.network.public_ip_pools (
@@ -453,7 +453,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified public IP pool.&lt;br /&gt;
+Updates the specified public IP pool.<br />
 
 ```sql
 REPLACE oci.network.public_ip_pools
@@ -490,7 +490,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified public IP pool.&lt;br /&gt;To delete a public IP pool it must not have any active IP address allocations.&lt;br /&gt;You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) when deleting an IP pool.&lt;br /&gt;
+Deletes the specified public IP pool.<br />To delete a public IP pool it must not have any active IP address allocations.<br />You must specify the object's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) when deleting an IP pool.<br />
 
 ```sql
 DELETE FROM oci.network.public_ip_pools
@@ -516,7 +516,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_public_ip_pool_capacity">
 
-Adds some or all of a CIDR block to a public IP pool.&lt;br /&gt;&lt;br /&gt;The CIDR block (or subrange) must not overlap with any other CIDR block already added to this or any other public IP pool.&lt;br /&gt;
+Adds some or all of a CIDR block to a public IP pool.<br /><br />The CIDR block (or subrange) must not overlap with any other CIDR block already added to this or any other public IP pool.<br />
 
 ```sql
 EXEC oci.network.public_ip_pools.add_public_ip_pool_capacity 
@@ -534,7 +534,7 @@ EXEC oci.network.public_ip_pools.add_public_ip_pool_capacity
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a public IP pool to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a public IP pool to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.public_ip_pools.change_compartment 
@@ -551,7 +551,7 @@ EXEC oci.network.public_ip_pools.change_compartment
 </TabItem>
 <TabItem value="remove_public_ip_pool_capacity">
 
-Removes a CIDR block from the referenced public IP pool.&lt;br /&gt;
+Removes a CIDR block from the referenced public IP pool.<br />
 
 ```sql
 EXEC oci.network.public_ip_pools.remove_public_ip_pool_capacity 

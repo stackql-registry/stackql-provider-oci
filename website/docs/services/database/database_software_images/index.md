@@ -147,7 +147,7 @@ The Database Software Image.
 </TabItem>
 <TabItem value="list">
 
-The Database service supports the creation of database software images for use in creating and patching DB systems and databases.&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about access control and compartments, see &#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+The Database service supports the creation of database software images for use in creating and patching DB systems and databases.<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to an administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about access control and compartments, see &#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -280,14 +280,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-imageType"><code>imageType</code></a>, <a href="#parameter-imageShapeFamily"><code>imageShapeFamily</code></a>, <a href="#parameter-patchSetGreaterThanOrEqualTo"><code>patchSetGreaterThanOrEqualTo</code></a>, <a href="#parameter-isUpgradeSupported"><code>isUpgradeSupported</code></a></td>
-    <td>Gets a list of the database software images in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the database software images in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>create database software image in the specified compartment.&lt;br /&gt;</td>
+    <td>create database software image in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -308,7 +308,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseSoftwareImageId"><code>databaseSoftwareImageId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the Database Software Image and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Databse Software Images, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;</td>
+    <td>Move the Database Software Image and its dependent resources to the specified compartment.<br />For more information about moving Databse Software Images, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -450,7 +450,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the database software images in the specified compartment.&lt;br /&gt;
+Gets a list of the database software images in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -502,7 +502,7 @@ AND isUpgradeSupported = '{{ isUpgradeSupported }}'
 >
 <TabItem value="create">
 
-create database software image in the specified compartment.&lt;br /&gt;
+create database software image in the specified compartment.<br />
 
 ```sql
 INSERT INTO oci.database.database_software_images (
@@ -705,7 +705,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Move the Database Software Image and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Databse Software Images, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;
+Move the Database Software Image and its dependent resources to the specified compartment.<br />For more information about moving Databse Software Images, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br />
 
 ```sql
 EXEC oci.database.database_software_images.change_compartment 

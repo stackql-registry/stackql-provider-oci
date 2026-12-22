@@ -176,14 +176,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vnicId"><code>vnicId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the information for the specified virtual network interface card (VNIC).&lt;br /&gt;You can get the VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) from the&lt;br /&gt;&#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)&lt;br /&gt;operation.&lt;br /&gt;</td>
+    <td>Gets the information for the specified virtual network interface card (VNIC).<br />You can get the VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) from the<br />&#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)<br />operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vnicId"><code>vnicId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified VNIC.&lt;br /&gt;</td>
+    <td>Updates the specified VNIC.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -229,7 +229,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the information for the specified virtual network interface card (VNIC).&lt;br /&gt;You can get the VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) from the&lt;br /&gt;&#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)&lt;br /&gt;operation.&lt;br /&gt;
+Gets the information for the specified virtual network interface card (VNIC).<br />You can get the VNIC &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) from the<br />&#91;ListVnicAttachments&#93;(#/en/iaas/latest/VnicAttachment/ListVnicAttachments)<br />operation.<br />
 
 ```sql
 SELECT
@@ -272,7 +272,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="replace">
 
-Updates the specified VNIC.&lt;br /&gt;
+Updates the specified VNIC.<br />
 
 ```sql
 REPLACE oci.network.vnics

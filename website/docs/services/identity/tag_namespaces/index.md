@@ -112,7 +112,7 @@ The tagNamespace was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A container for defined tags.&lt;br /&gt;
+A container for defined tags.<br />
 
 <table>
 <thead>
@@ -203,63 +203,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified tag namespace's information.&lt;br /&gt;</td>
+    <td>Gets the specified tag namespace's information.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-includeSubcompartments"><code>includeSubcompartments</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the tag namespaces in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the tag namespaces in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new tag namespace in the specified compartment.&lt;br /&gt;&lt;br /&gt;You must specify the compartment ID in the request object (remember that the tenancy is simply the root&lt;br /&gt;compartment).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the namespace, which must be unique across all namespaces in your tenancy&lt;br /&gt;and cannot be changed. The name can contain any ASCII character except the space (_) or period (.).&lt;br /&gt;Names are case insensitive. That means, for example, "myNamespace" and "mynamespace" are not allowed&lt;br /&gt;in the same tenancy. Once you created a namespace, you cannot change the name.&lt;br /&gt;If you specify a name that's already in use in the tenancy, a 409 error is returned.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the namespace.&lt;br /&gt;It does not have to be unique, and you can change it with&lt;br /&gt;&#91;UpdateTagNamespace&#93;(#/en/identity/latest/TagNamespace/UpdateTagNamespace).&lt;br /&gt;</td>
+    <td>Creates a new tag namespace in the specified compartment.<br /><br />You must specify the compartment ID in the request object (remember that the tenancy is simply the root<br />compartment).<br /><br />You must also specify a *name* for the namespace, which must be unique across all namespaces in your tenancy<br />and cannot be changed. The name can contain any ASCII character except the space (_) or period (.).<br />Names are case insensitive. That means, for example, "myNamespace" and "mynamespace" are not allowed<br />in the same tenancy. Once you created a namespace, you cannot change the name.<br />If you specify a name that's already in use in the tenancy, a 409 error is returned.<br /><br />You must also specify a *description* for the namespace.<br />It does not have to be unique, and you can change it with<br />&#91;UpdateTagNamespace&#93;(#/en/identity/latest/TagNamespace/UpdateTagNamespace).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Updates the the specified tag namespace. You can't update the namespace name.&lt;br /&gt;&lt;br /&gt;Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a&lt;br /&gt;namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.&lt;br /&gt;To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,&lt;br /&gt;using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see&lt;br /&gt;&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).&lt;br /&gt;&lt;br /&gt;You can't add a namespace with the same name as a retired namespace in the same tenancy.&lt;br /&gt;</td>
+    <td>Updates the the specified tag namespace. You can't update the namespace name.<br /><br />Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a<br />namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.<br />To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,<br />using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see<br />&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).<br /><br />You can't add a namespace with the same name as a retired namespace in the same tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Deletes the specified tag namespace. Only an empty tag namespace can be deleted with this operation. To use this operation&lt;br /&gt;to delete a tag namespace that contains tag definitions, first delete all of its tag definitions.&lt;br /&gt;&lt;br /&gt;Use &#91;CascadeDeleteTagNamespace&#93;(#/en/identity/20160918/TagNamespace/CascadeDeleteTagNamespace) to delete a tag namespace along with all of&lt;br /&gt;the tag definitions contained within that namespace.&lt;br /&gt;&lt;br /&gt;Use &#91;DeleteTag&#93;(#/en/identity/latest/Tag/DeleteTag) to delete a tag definition.&lt;br /&gt;</td>
+    <td>Deletes the specified tag namespace. Only an empty tag namespace can be deleted with this operation. To use this operation<br />to delete a tag namespace that contains tag definitions, first delete all of its tag definitions.<br /><br />Use &#91;CascadeDeleteTagNamespace&#93;(#/en/identity/20160918/TagNamespace/CascadeDeleteTagNamespace) to delete a tag namespace along with all of<br />the tag definitions contained within that namespace.<br /><br />Use &#91;DeleteTag&#93;(#/en/identity/latest/Tag/DeleteTag) to delete a tag definition.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_tag_namespace_lock"><CopyableCode code="add_tag_namespace_lock" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Add a resource lock to a tag namespace.&lt;br /&gt;</td>
+    <td>Add a resource lock to a tag namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#cascade_delete_tag_namespace"><CopyableCode code="cascade_delete_tag_namespace" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Deletes the specified tag namespace. This operation triggers a process that removes all of the tags&lt;br /&gt;defined in the specified tag namespace from all resources in your tenancy and then deletes the tag namespace.&lt;br /&gt;&lt;br /&gt;After you start the delete operation:&lt;br /&gt;&lt;br /&gt;  * New tag key definitions cannot be created under the namespace.&lt;br /&gt;  * The state of the tag namespace changes to DELETING.&lt;br /&gt;  * Tag removal from the resources begins.&lt;br /&gt;&lt;br /&gt;This process can take up to 48 hours depending on the number of tag definitions in the namespace, the number of resources&lt;br /&gt;that are tagged, and the locations of the regions in which those resources reside.&lt;br /&gt;&lt;br /&gt;After all tags are removed, the state changes to DELETED. You cannot restore a deleted tag namespace. After the deleted tag namespace&lt;br /&gt;changes its state to DELETED, you can use the name of the deleted tag namespace again.&lt;br /&gt;&lt;br /&gt;After you start this operation, you cannot start either the &#91;DeleteTag&#93;(#/en/identity/20160918/Tag/DeleteTag) or the &#91;BulkDeleteTags&#93;(#/en/identity/20160918/Tag/BulkDeleteTags) operation until this process completes.&lt;br /&gt;&lt;br /&gt;To delete a tag namespace, you must first retire it. Use &#91;UpdateTagNamespace&#93;(#/en/identity/20160918/TagNamespace/UpdateTagNamespace)&lt;br /&gt;to retire a tag namespace.&lt;br /&gt;</td>
+    <td>Deletes the specified tag namespace. This operation triggers a process that removes all of the tags<br />defined in the specified tag namespace from all resources in your tenancy and then deletes the tag namespace.<br /><br />After you start the delete operation:<br /><br />  * New tag key definitions cannot be created under the namespace.<br />  * The state of the tag namespace changes to DELETING.<br />  * Tag removal from the resources begins.<br /><br />This process can take up to 48 hours depending on the number of tag definitions in the namespace, the number of resources<br />that are tagged, and the locations of the regions in which those resources reside.<br /><br />After all tags are removed, the state changes to DELETED. You cannot restore a deleted tag namespace. After the deleted tag namespace<br />changes its state to DELETED, you can use the name of the deleted tag namespace again.<br /><br />After you start this operation, you cannot start either the &#91;DeleteTag&#93;(#/en/identity/20160918/Tag/DeleteTag) or the &#91;BulkDeleteTags&#93;(#/en/identity/20160918/Tag/BulkDeleteTags) operation until this process completes.<br /><br />To delete a tag namespace, you must first retire it. Use &#91;UpdateTagNamespace&#93;(#/en/identity/20160918/TagNamespace/UpdateTagNamespace)<br />to retire a tag namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Moves the specified tag namespace to the specified compartment within the same tenancy.&lt;br /&gt;&lt;br /&gt;To move the tag namespace, you must have the manage tag-namespaces permission on both compartments.&lt;br /&gt;For more information about IAM policies, see &#91;Details for IAM&#93;(/Content/Identity/policyreference/iampolicyreference.htm).&lt;br /&gt;&lt;br /&gt;Moving a tag namespace moves all the tag key definitions contained in the tag namespace.&lt;br /&gt;</td>
+    <td>Moves the specified tag namespace to the specified compartment within the same tenancy.<br /><br />To move the tag namespace, you must have the manage tag-namespaces permission on both compartments.<br />For more information about IAM policies, see &#91;Details for IAM&#93;(/Content/Identity/policyreference/iampolicyreference.htm).<br /><br />Moving a tag namespace moves all the tag key definitions contained in the tag namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_tag_namespace_lock"><CopyableCode code="remove_tag_namespace_lock" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagNamespaceId"><code>tagNamespaceId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Remove a resource lock from a tag namespace.&lt;br /&gt;</td>
+    <td>Remove a resource lock from a tag namespace.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -346,7 +346,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified tag namespace's information.&lt;br /&gt;
+Gets the specified tag namespace's information.<br />
 
 ```sql
 SELECT
@@ -369,7 +369,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the tag namespaces in the specified compartment.&lt;br /&gt;
+Lists the tag namespaces in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -408,7 +408,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new tag namespace in the specified compartment.&lt;br /&gt;&lt;br /&gt;You must specify the compartment ID in the request object (remember that the tenancy is simply the root&lt;br /&gt;compartment).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the namespace, which must be unique across all namespaces in your tenancy&lt;br /&gt;and cannot be changed. The name can contain any ASCII character except the space (_) or period (.).&lt;br /&gt;Names are case insensitive. That means, for example, "myNamespace" and "mynamespace" are not allowed&lt;br /&gt;in the same tenancy. Once you created a namespace, you cannot change the name.&lt;br /&gt;If you specify a name that's already in use in the tenancy, a 409 error is returned.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the namespace.&lt;br /&gt;It does not have to be unique, and you can change it with&lt;br /&gt;&#91;UpdateTagNamespace&#93;(#/en/identity/latest/TagNamespace/UpdateTagNamespace).&lt;br /&gt;
+Creates a new tag namespace in the specified compartment.<br /><br />You must specify the compartment ID in the request object (remember that the tenancy is simply the root<br />compartment).<br /><br />You must also specify a *name* for the namespace, which must be unique across all namespaces in your tenancy<br />and cannot be changed. The name can contain any ASCII character except the space (_) or period (.).<br />Names are case insensitive. That means, for example, "myNamespace" and "mynamespace" are not allowed<br />in the same tenancy. Once you created a namespace, you cannot change the name.<br />If you specify a name that's already in use in the tenancy, a 409 error is returned.<br /><br />You must also specify a *description* for the namespace.<br />It does not have to be unique, and you can change it with<br />&#91;UpdateTagNamespace&#93;(#/en/identity/latest/TagNamespace/UpdateTagNamespace).<br />
 
 ```sql
 INSERT INTO oci.identity.tag_namespaces (
@@ -504,7 +504,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the the specified tag namespace. You can't update the namespace name.&lt;br /&gt;&lt;br /&gt;Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a&lt;br /&gt;namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.&lt;br /&gt;To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,&lt;br /&gt;using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see&lt;br /&gt;&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).&lt;br /&gt;&lt;br /&gt;You can't add a namespace with the same name as a retired namespace in the same tenancy.&lt;br /&gt;
+Updates the the specified tag namespace. You can't update the namespace name.<br /><br />Updating `isRetired` to 'true' retires the namespace and all the tag definitions in the namespace. Reactivating a<br />namespace (changing `isRetired` from 'true' to 'false') does not reactivate tag definitions.<br />To reactivate the tag definitions, you must reactivate each one individually *after* you reactivate the namespace,<br />using &#91;UpdateTag&#93;(#/en/identity/20160918/Tag/UpdateTag). For more information about retiring tag namespaces, see<br />&#91;Retiring Key Definitions and Namespace Definitions&#93;(/Content/Tagging/Tasks/managingtagsandtagnamespaces.htm#retiringkeys).<br /><br />You can't add a namespace with the same name as a retired namespace in the same tenancy.<br />
 
 ```sql
 REPLACE oci.identity.tag_namespaces
@@ -544,7 +544,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified tag namespace. Only an empty tag namespace can be deleted with this operation. To use this operation&lt;br /&gt;to delete a tag namespace that contains tag definitions, first delete all of its tag definitions.&lt;br /&gt;&lt;br /&gt;Use &#91;CascadeDeleteTagNamespace&#93;(#/en/identity/20160918/TagNamespace/CascadeDeleteTagNamespace) to delete a tag namespace along with all of&lt;br /&gt;the tag definitions contained within that namespace.&lt;br /&gt;&lt;br /&gt;Use &#91;DeleteTag&#93;(#/en/identity/latest/Tag/DeleteTag) to delete a tag definition.&lt;br /&gt;
+Deletes the specified tag namespace. Only an empty tag namespace can be deleted with this operation. To use this operation<br />to delete a tag namespace that contains tag definitions, first delete all of its tag definitions.<br /><br />Use &#91;CascadeDeleteTagNamespace&#93;(#/en/identity/20160918/TagNamespace/CascadeDeleteTagNamespace) to delete a tag namespace along with all of<br />the tag definitions contained within that namespace.<br /><br />Use &#91;DeleteTag&#93;(#/en/identity/latest/Tag/DeleteTag) to delete a tag definition.<br />
 
 ```sql
 DELETE FROM oci.identity.tag_namespaces
@@ -572,7 +572,7 @@ AND isLockOverride = '{{ isLockOverride }}'
 >
 <TabItem value="add_tag_namespace_lock">
 
-Add a resource lock to a tag namespace.&lt;br /&gt;
+Add a resource lock to a tag namespace.<br />
 
 ```sql
 EXEC oci.identity.tag_namespaces.add_tag_namespace_lock 
@@ -592,7 +592,7 @@ EXEC oci.identity.tag_namespaces.add_tag_namespace_lock
 </TabItem>
 <TabItem value="cascade_delete_tag_namespace">
 
-Deletes the specified tag namespace. This operation triggers a process that removes all of the tags&lt;br /&gt;defined in the specified tag namespace from all resources in your tenancy and then deletes the tag namespace.&lt;br /&gt;&lt;br /&gt;After you start the delete operation:&lt;br /&gt;&lt;br /&gt;  * New tag key definitions cannot be created under the namespace.&lt;br /&gt;  * The state of the tag namespace changes to DELETING.&lt;br /&gt;  * Tag removal from the resources begins.&lt;br /&gt;&lt;br /&gt;This process can take up to 48 hours depending on the number of tag definitions in the namespace, the number of resources&lt;br /&gt;that are tagged, and the locations of the regions in which those resources reside.&lt;br /&gt;&lt;br /&gt;After all tags are removed, the state changes to DELETED. You cannot restore a deleted tag namespace. After the deleted tag namespace&lt;br /&gt;changes its state to DELETED, you can use the name of the deleted tag namespace again.&lt;br /&gt;&lt;br /&gt;After you start this operation, you cannot start either the &#91;DeleteTag&#93;(#/en/identity/20160918/Tag/DeleteTag) or the &#91;BulkDeleteTags&#93;(#/en/identity/20160918/Tag/BulkDeleteTags) operation until this process completes.&lt;br /&gt;&lt;br /&gt;To delete a tag namespace, you must first retire it. Use &#91;UpdateTagNamespace&#93;(#/en/identity/20160918/TagNamespace/UpdateTagNamespace)&lt;br /&gt;to retire a tag namespace.&lt;br /&gt;
+Deletes the specified tag namespace. This operation triggers a process that removes all of the tags<br />defined in the specified tag namespace from all resources in your tenancy and then deletes the tag namespace.<br /><br />After you start the delete operation:<br /><br />  * New tag key definitions cannot be created under the namespace.<br />  * The state of the tag namespace changes to DELETING.<br />  * Tag removal from the resources begins.<br /><br />This process can take up to 48 hours depending on the number of tag definitions in the namespace, the number of resources<br />that are tagged, and the locations of the regions in which those resources reside.<br /><br />After all tags are removed, the state changes to DELETED. You cannot restore a deleted tag namespace. After the deleted tag namespace<br />changes its state to DELETED, you can use the name of the deleted tag namespace again.<br /><br />After you start this operation, you cannot start either the &#91;DeleteTag&#93;(#/en/identity/20160918/Tag/DeleteTag) or the &#91;BulkDeleteTags&#93;(#/en/identity/20160918/Tag/BulkDeleteTags) operation until this process completes.<br /><br />To delete a tag namespace, you must first retire it. Use &#91;UpdateTagNamespace&#93;(#/en/identity/20160918/TagNamespace/UpdateTagNamespace)<br />to retire a tag namespace.<br />
 
 ```sql
 EXEC oci.identity.tag_namespaces.cascade_delete_tag_namespace 
@@ -607,7 +607,7 @@ EXEC oci.identity.tag_namespaces.cascade_delete_tag_namespace
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves the specified tag namespace to the specified compartment within the same tenancy.&lt;br /&gt;&lt;br /&gt;To move the tag namespace, you must have the manage tag-namespaces permission on both compartments.&lt;br /&gt;For more information about IAM policies, see &#91;Details for IAM&#93;(/Content/Identity/policyreference/iampolicyreference.htm).&lt;br /&gt;&lt;br /&gt;Moving a tag namespace moves all the tag key definitions contained in the tag namespace.&lt;br /&gt;
+Moves the specified tag namespace to the specified compartment within the same tenancy.<br /><br />To move the tag namespace, you must have the manage tag-namespaces permission on both compartments.<br />For more information about IAM policies, see &#91;Details for IAM&#93;(/Content/Identity/policyreference/iampolicyreference.htm).<br /><br />Moving a tag namespace moves all the tag key definitions contained in the tag namespace.<br />
 
 ```sql
 EXEC oci.identity.tag_namespaces.change_compartment 
@@ -624,7 +624,7 @@ EXEC oci.identity.tag_namespaces.change_compartment
 </TabItem>
 <TabItem value="remove_tag_namespace_lock">
 
-Remove a resource lock from a tag namespace.&lt;br /&gt;
+Remove a resource lock from a tag namespace.<br />
 
 ```sql
 EXEC oci.identity.tag_namespaces.remove_tag_namespace_lock 

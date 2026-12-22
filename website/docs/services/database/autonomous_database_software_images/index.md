@@ -230,14 +230,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-imageShapeFamily"><code>imageShapeFamily</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Gets a list of the Autonomous AI Database Software Images in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the Autonomous AI Database Software Images in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sourceCdbId"><code>sourceCdbId</code></a>, <a href="#parameter-imageShapeFamily"><code>imageShapeFamily</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>create Autonomous AI Database Software Image in the specified compartment.&lt;br /&gt;</td>
+    <td>create Autonomous AI Database Software Image in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -258,7 +258,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseSoftwareImageId"><code>autonomousDatabaseSoftwareImageId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the Autonomous AI Database Software Image and its dependent resources to the specified compartment.&lt;br /&gt;</td>
+    <td>Move the Autonomous AI Database Software Image and its dependent resources to the specified compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -381,7 +381,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the Autonomous AI Database Software Images in the specified compartment.&lt;br /&gt;
+Gets a list of the Autonomous AI Database Software Images in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -426,7 +426,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="create">
 
-create Autonomous AI Database Software Image in the specified compartment.&lt;br /&gt;
+create Autonomous AI Database Software Image in the specified compartment.<br />
 
 ```sql
 INSERT INTO oci.database.autonomous_database_software_images (
@@ -592,7 +592,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Move the Autonomous AI Database Software Image and its dependent resources to the specified compartment.&lt;br /&gt;
+Move the Autonomous AI Database Software Image and its dependent resources to the specified compartment.<br />
 
 ```sql
 EXEC oci.database.autonomous_database_software_images.change_compartment 

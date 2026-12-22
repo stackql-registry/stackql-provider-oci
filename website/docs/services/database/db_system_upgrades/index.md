@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-It describes the various upgrade properties such as component, osversion, giversion for any VM DB system.&lt;br /&gt;
+It describes the various upgrade properties such as component, osversion, giversion for any VM DB system.<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the applicable upgrade components for a DB systems.&lt;br /&gt;</td>
+    <td>Lists the applicable upgrade components for a DB systems.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the applicable upgrade components for a DB systems.&lt;br /&gt;
+Lists the applicable upgrade components for a DB systems.<br />
 
 ```sql
 SELECT

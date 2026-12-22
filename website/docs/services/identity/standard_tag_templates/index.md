@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-standardTagNamespaceName"><code>standardTagNamespaceName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Retrieve the standard tag namespace template given the standard tag namespace name.&lt;br /&gt;</td>
+    <td>Retrieve the standard tag namespace template given the standard tag namespace name.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieve the standard tag namespace template given the standard tag namespace name.&lt;br /&gt;
+Retrieve the standard tag namespace template given the standard tag namespace name.<br />
 
 ```sql
 SELECT

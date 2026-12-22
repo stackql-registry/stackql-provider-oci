@@ -67,7 +67,7 @@ The path route set information is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-A named set of path route rules. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A named set of path route rules. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -127,21 +127,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-pathRoutes"><code>pathRoutes</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds a path route set to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;</td>
+    <td>Adds a path route set to a load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-pathRouteSetName"><code>pathRouteSetName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-pathRoutes"><code>pathRoutes</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;path route rules in a path route set.&lt;br /&gt;&lt;br /&gt;To add a new path route rule to a path route set, the `pathRoutes` in the&lt;br /&gt;&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include&lt;br /&gt;both the new path route rule to add and the existing path route rules to retain.&lt;br /&gt;</td>
+    <td>Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter<br />path route rules in a path route set.<br /><br />To add a new path route rule to a path route set, the `pathRoutes` in the<br />&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include<br />both the new path route rule to add and the existing path route rules to retain.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-pathRouteSetName"><code>pathRouteSetName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes a path route set from the specified load balancer.&lt;br /&gt;&lt;br /&gt;To delete a path route rule from a path route set, use the&lt;br /&gt;&#91;UpdatePathRouteSet&#93;(#/en/loadbalancer/20170115/PathRouteSet/UpdatePathRouteSet) operation.&lt;br /&gt;</td>
+    <td>Deletes a path route set from the specified load balancer.<br /><br />To delete a path route rule from a path route set, use the<br />&#91;UpdatePathRouteSet&#93;(#/en/loadbalancer/20170115/PathRouteSet/UpdatePathRouteSet) operation.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -241,7 +241,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Adds a path route set to a load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;
+Adds a path route set to a load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br />
 
 ```sql
 INSERT INTO oci.load_balancer.path_route_sets (
@@ -311,7 +311,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter&lt;br /&gt;path route rules in a path route set.&lt;br /&gt;&lt;br /&gt;To add a new path route rule to a path route set, the `pathRoutes` in the&lt;br /&gt;&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include&lt;br /&gt;both the new path route rule to add and the existing path route rules to retain.&lt;br /&gt;
+Overwrites an existing path route set on the specified load balancer. Use this operation to add, delete, or alter<br />path route rules in a path route set.<br /><br />To add a new path route rule to a path route set, the `pathRoutes` in the<br />&#91;UpdatePathRouteSetDetails&#93;(#/en/loadbalancer/20170115/requests/UpdatePathRouteSetDetails) object must include<br />both the new path route rule to add and the existing path route rules to retain.<br />
 
 ```sql
 REPLACE oci.load_balancer.path_route_sets
@@ -339,7 +339,7 @@ AND opc-retry-token = '{{ opc-retry-token}}';
 >
 <TabItem value="delete">
 
-Deletes a path route set from the specified load balancer.&lt;br /&gt;&lt;br /&gt;To delete a path route rule from a path route set, use the&lt;br /&gt;&#91;UpdatePathRouteSet&#93;(#/en/loadbalancer/20170115/PathRouteSet/UpdatePathRouteSet) operation.&lt;br /&gt;
+Deletes a path route set from the specified load balancer.<br /><br />To delete a path route rule from a path route set, use the<br />&#91;UpdatePathRouteSet&#93;(#/en/loadbalancer/20170115/PathRouteSet/UpdatePathRouteSet) operation.<br />
 
 ```sql
 DELETE FROM oci.load_balancer.path_route_sets

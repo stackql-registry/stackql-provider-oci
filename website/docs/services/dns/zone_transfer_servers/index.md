@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An OCI nameserver that transfers zone data with external nameservers.&lt;br /&gt;
+An OCI nameserver that transfers zone data with external nameservers.<br />
 
 <table>
 <thead>
@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets a list of IP addresses of OCI nameservers for inbound and outbound transfer of zones in the specified&lt;br /&gt;compartment (which must be the root compartment of a tenancy) that transfer zone data with external master or&lt;br /&gt;downstream nameservers.&lt;br /&gt;</td>
+    <td>Gets a list of IP addresses of OCI nameservers for inbound and outbound transfer of zones in the specified<br />compartment (which must be the root compartment of a tenancy) that transfer zone data with external master or<br />downstream nameservers.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -152,7 +152,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets a list of IP addresses of OCI nameservers for inbound and outbound transfer of zones in the specified&lt;br /&gt;compartment (which must be the root compartment of a tenancy) that transfer zone data with external master or&lt;br /&gt;downstream nameservers.&lt;br /&gt;
+Gets a list of IP addresses of OCI nameservers for inbound and outbound transfer of zones in the specified<br />compartment (which must be the root compartment of a tenancy) that transfer zone data with external master or<br />downstream nameservers.<br />
 
 ```sql
 SELECT

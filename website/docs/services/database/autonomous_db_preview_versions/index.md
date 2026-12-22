@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The Autonomous AI Database preview version. Note that preview version software is only available for &#91;Autonomous AI Database Serverless instances&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/serverless/).&lt;br /&gt;
+The Autonomous AI Database preview version. Note that preview version software is only available for &#91;Autonomous AI Database Serverless instances&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/serverless/).<br />
 
 <table>
 <thead>
@@ -101,7 +101,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Gets a list of supported Autonomous AI Database versions. Note that preview version software is only available for&lt;br /&gt;Autonomous AI Database Serverless (https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html) databases.&lt;br /&gt;</td>
+    <td>Gets a list of supported Autonomous AI Database versions. Note that preview version software is only available for<br />Autonomous AI Database Serverless (https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html) databases.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -167,7 +167,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets a list of supported Autonomous AI Database versions. Note that preview version software is only available for&lt;br /&gt;Autonomous AI Database Serverless (https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html) databases.&lt;br /&gt;
+Gets a list of supported Autonomous AI Database versions. Note that preview version software is only available for<br />Autonomous AI Database Serverless (https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html) databases.<br />
 
 ```sql
 SELECT

@@ -92,7 +92,7 @@ The MFA TOTP device.
 </TabItem>
 <TabItem value="list">
 
-As the name suggests, a `MfaTotpDeviceSummary` object contains information about a `MfaTotpDevice`.&lt;br /&gt;
+As the name suggests, a `MfaTotpDeviceSummary` object contains information about a `MfaTotpDevice`.<br />
 
 <table>
 <thead>
@@ -163,42 +163,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-mfaTotpDeviceId"><code>mfaTotpDeviceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Get the specified MFA TOTP device for the specified user.&lt;br /&gt;</td>
+    <td>Get the specified MFA TOTP device for the specified user.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the MFA TOTP devices for the specified user. The returned object contains the device's OCID, but not&lt;br /&gt;the seed. The seed is returned only upon creation or when the IAM service regenerates the MFA seed for the device.&lt;br /&gt;</td>
+    <td>Lists the MFA TOTP devices for the specified user. The returned object contains the device's OCID, but not<br />the seed. The seed is returned only upon creation or when the IAM service regenerates the MFA seed for the device.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new MFA TOTP device for the user. A user can have one MFA TOTP device.&lt;br /&gt;</td>
+    <td>Creates a new MFA TOTP device for the user. A user can have one MFA TOTP device.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-mfaTotpDeviceId"><code>mfaTotpDeviceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified MFA TOTP device for the specified user.&lt;br /&gt;</td>
+    <td>Deletes the specified MFA TOTP device for the specified user.<br /></td>
 </tr>
 <tr>
     <td><a href="#activate_mfa_totp_device"><CopyableCode code="activate_mfa_totp_device" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-mfaTotpDeviceId"><code>mfaTotpDeviceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Activates the specified MFA TOTP device for the user. Activation requires manual interaction with the Console.&lt;br /&gt;</td>
+    <td>Activates the specified MFA TOTP device for the user. Activation requires manual interaction with the Console.<br /></td>
 </tr>
 <tr>
     <td><a href="#generate_totp_seed"><CopyableCode code="generate_totp_seed" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-mfaTotpDeviceId"><code>mfaTotpDeviceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Generate seed for the MFA TOTP device.&lt;br /&gt;</td>
+    <td>Generate seed for the MFA TOTP device.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -275,7 +275,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get the specified MFA TOTP device for the specified user.&lt;br /&gt;
+Get the specified MFA TOTP device for the specified user.<br />
 
 ```sql
 SELECT
@@ -295,7 +295,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the MFA TOTP devices for the specified user. The returned object contains the device's OCID, but not&lt;br /&gt;the seed. The seed is returned only upon creation or when the IAM service regenerates the MFA seed for the device.&lt;br /&gt;
+Lists the MFA TOTP devices for the specified user. The returned object contains the device's OCID, but not<br />the seed. The seed is returned only upon creation or when the IAM service regenerates the MFA seed for the device.<br />
 
 ```sql
 SELECT
@@ -330,7 +330,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new MFA TOTP device for the user. A user can have one MFA TOTP device.&lt;br /&gt;
+Creates a new MFA TOTP device for the user. A user can have one MFA TOTP device.<br />
 
 ```sql
 INSERT INTO oci.identity.mfa_totp_devices (
@@ -385,7 +385,7 @@ userId
 >
 <TabItem value="delete">
 
-Deletes the specified MFA TOTP device for the specified user.&lt;br /&gt;
+Deletes the specified MFA TOTP device for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.mfa_totp_devices
@@ -410,7 +410,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="activate_mfa_totp_device">
 
-Activates the specified MFA TOTP device for the user. Activation requires manual interaction with the Console.&lt;br /&gt;
+Activates the specified MFA TOTP device for the user. Activation requires manual interaction with the Console.<br />
 
 ```sql
 EXEC oci.identity.mfa_totp_devices.activate_mfa_totp_device 
@@ -428,7 +428,7 @@ EXEC oci.identity.mfa_totp_devices.activate_mfa_totp_device
 </TabItem>
 <TabItem value="generate_totp_seed">
 
-Generate seed for the MFA TOTP device.&lt;br /&gt;
+Generate seed for the MFA TOTP device.<br />
 
 ```sql
 EXEC oci.identity.mfa_totp_devices.generate_totp_seed 

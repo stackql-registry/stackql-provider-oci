@@ -357,7 +357,7 @@ The Autonomous Container Database.
 </TabItem>
 <TabItem value="list">
 
-An Autonomous Container Database is a container database service that enables the customer to host one or more databases within the container database. A basic container database runs on a single Autonomous Exadata Infrastructure from an availability domain without the Extreme Availability features enabled.&lt;br /&gt;
+An Autonomous Container Database is a container database service that enables the customer to host one or more databases within the container database. A basic container database runs on a single Autonomous Exadata Infrastructure from an availability domain without the Extreme Availability features enabled.<br />
 
 <table>
 <thead>
@@ -700,14 +700,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-autonomousVmClusterId"><code>autonomousVmClusterId</code></a>, <a href="#parameter-infrastructureType"><code>infrastructureType</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-serviceLevelAgreementType"><code>serviceLevelAgreementType</code></a>, <a href="#parameter-cloudAutonomousVmClusterId"><code>cloudAutonomousVmClusterId</code></a></td>
-    <td>Gets a list of the Autonomous Container Databases in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the Autonomous Container Databases in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-patchModel"><code>patchModel</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates an Autonomous Container Database in the specified Autonomous Exadata Infrastructure.&lt;br /&gt;</td>
+    <td>Creates an Autonomous Container Database in the specified Autonomous Exadata Infrastructure.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -728,49 +728,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Add a standby Autonomous Container Database. For more information about Autonomous Data Guard,see&lt;br /&gt;&#91;Protect Critical Databases from Failures and Disasters Using Autonomous Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/GUID-C57B9A6E-7471-4CDC-8F10-B8386538E31C).&lt;br /&gt;</td>
+    <td>Add a standby Autonomous Container Database. For more information about Autonomous Data Guard,see<br />&#91;Protect Critical Databases from Failures and Disasters Using Autonomous Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/GUID-C57B9A6E-7471-4CDC-8F10-B8386538E31C).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the Autonomous Container Database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Autonomous Container Databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/raqyy/#articletitle.html).&lt;br /&gt;</td>
+    <td>Move the Autonomous Container Database and its dependent resources to the specified compartment.<br />For more information about moving Autonomous Container Databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/raqyy/#articletitle.html).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_dataguard_role"><CopyableCode code="change_dataguard_role" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-role"><code>role</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;ConvertStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/ConvertStandbyAutonomousContainerDatabase) operation to switch the Autonomous Container Database (ACD) role between Standby and Snapshot Standby.&lt;br /&gt;For more information about changing ACD Role, see&lt;br /&gt;&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;ConvertStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/ConvertStandbyAutonomousContainerDatabase) operation to switch the Autonomous Container Database (ACD) role between Standby and Snapshot Standby.<br />For more information about changing ACD Role, see<br />&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).<br /></td>
 </tr>
 <tr>
     <td><a href="#edit_autonomous_container_database_dataguard"><CopyableCode code="edit_autonomous_container_database_dataguard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Modify Autonomous Container Database Data Guard settings such as protection mode, automatic failover, and fast start failover lag limit. For more information, see&lt;br /&gt;&#91;Update Autonomous Container Database Dataguard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-3A936EC7-7A49-4FD2-9F39-8DB6B22011CE).&lt;br /&gt;</td>
+    <td>Modify Autonomous Container Database Data Guard settings such as protection mode, automatic failover, and fast start failover lag limit. For more information, see<br />&#91;Update Autonomous Container Database Dataguard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-3A936EC7-7A49-4FD2-9F39-8DB6B22011CE).<br /></td>
 </tr>
 <tr>
     <td><a href="#failover_autonomous_container_database_dataguard"><CopyableCode code="failover_autonomous_container_database_dataguard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Performs failover to a standby Autonomous Container Database (ACD) identified by the autonomousContainerDatabaseId parameter. This standby ACD will become the new primary ACD when the failover completes successfully. For more information, see&lt;br /&gt;&#91;Fail Over to the Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-C8FFA343-223C-4F41-9656-AEC356AD90A0). &lt;br /&gt;</td>
+    <td>Performs failover to a standby Autonomous Container Database (ACD) identified by the autonomousContainerDatabaseId parameter. This standby ACD will become the new primary ACD when the failover completes successfully. For more information, see<br />&#91;Fail Over to the Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-C8FFA343-223C-4F41-9656-AEC356AD90A0). <br /></td>
 </tr>
 <tr>
     <td><a href="#reinstate_autonomous_container_database_dataguard"><CopyableCode code="reinstate_autonomous_container_database_dataguard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Reinstates a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter to an active standby ACD. For more information, see&lt;br /&gt;&#91;Reinstate the Disabled Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-B5C6A90D-72E3-4F32-988D-8AECC0A2D947).&lt;br /&gt;</td>
+    <td>Reinstates a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter to an active standby ACD. For more information, see<br />&#91;Reinstate the Disabled Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-B5C6A90D-72E3-4F32-988D-8AECC0A2D947).<br /></td>
 </tr>
 <tr>
     <td><a href="#restart_autonomous_container_database"><CopyableCode code="restart_autonomous_container_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Rolling restarts the specified Autonomous Container Database.&lt;br /&gt;</td>
+    <td>Rolling restarts the specified Autonomous Container Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_autonomous_container_database_encryption_key"><CopyableCode code="rotate_autonomous_container_database_encryption_key" /></a></td>
@@ -784,14 +784,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-role"><code>role</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Convert the standby Autonomous Container Database (ACD) between physical standby and snapshot standby ACD. For more information about converting standby ACDs, see&lt;br /&gt;&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).&lt;br /&gt;</td>
+    <td>Convert the standby Autonomous Container Database (ACD) between physical standby and snapshot standby ACD. For more information about converting standby ACDs, see<br />&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).<br /></td>
 </tr>
 <tr>
     <td><a href="#switchover_autonomous_container_database_dataguard"><CopyableCode code="switchover_autonomous_container_database_dataguard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Switchover an Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD. This standby ACD will become the new primary ACD when the switchover completes successfully. For more information, see&lt;br /&gt;&#91;Switch Roles in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-A2AB31F6-D52D-493C-9BA7-D87A0F17078F). &lt;br /&gt;</td>
+    <td>Switchover an Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD. This standby ACD will become the new primary ACD when the switchover completes successfully. For more information, see<br />&#91;Switch Roles in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-A2AB31F6-D52D-493C-9BA7-D87A0F17078F). <br /></td>
 </tr>
 </tbody>
 </table>
@@ -985,7 +985,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the Autonomous Container Databases in the specified compartment.&lt;br /&gt;
+Gets a list of the Autonomous Container Databases in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -1081,7 +1081,7 @@ AND cloudAutonomousVmClusterId = '{{ cloudAutonomousVmClusterId }}'
 >
 <TabItem value="create">
 
-Creates an Autonomous Container Database in the specified Autonomous Exadata Infrastructure.&lt;br /&gt;
+Creates an Autonomous Container Database in the specified Autonomous Exadata Infrastructure.<br />
 
 ```sql
 INSERT INTO oci.database.autonomous_container_databases (
@@ -1607,7 +1607,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_standby_autonomous_container_database">
 
-Add a standby Autonomous Container Database. For more information about Autonomous Data Guard,see&lt;br /&gt;&#91;Protect Critical Databases from Failures and Disasters Using Autonomous Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/GUID-C57B9A6E-7471-4CDC-8F10-B8386538E31C).&lt;br /&gt;
+Add a standby Autonomous Container Database. For more information about Autonomous Data Guard,see<br />&#91;Protect Critical Databases from Failures and Disasters Using Autonomous Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/GUID-C57B9A6E-7471-4CDC-8F10-B8386538E31C).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.add_standby_autonomous_container_database 
@@ -1634,7 +1634,7 @@ EXEC oci.database.autonomous_container_databases.add_standby_autonomous_containe
 </TabItem>
 <TabItem value="change_compartment">
 
-Move the Autonomous Container Database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Autonomous Container Databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/raqyy/#articletitle.html).&lt;br /&gt;
+Move the Autonomous Container Database and its dependent resources to the specified compartment.<br />For more information about moving Autonomous Container Databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/raqyy/#articletitle.html).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.change_compartment 
@@ -1652,7 +1652,7 @@ EXEC oci.database.autonomous_container_databases.change_compartment
 </TabItem>
 <TabItem value="change_dataguard_role">
 
-**Deprecated.** Use the &#91;ConvertStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/ConvertStandbyAutonomousContainerDatabase) operation to switch the Autonomous Container Database (ACD) role between Standby and Snapshot Standby.&lt;br /&gt;For more information about changing ACD Role, see&lt;br /&gt;&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).&lt;br /&gt;
+**Deprecated.** Use the &#91;ConvertStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/ConvertStandbyAutonomousContainerDatabase) operation to switch the Autonomous Container Database (ACD) role between Standby and Snapshot Standby.<br />For more information about changing ACD Role, see<br />&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.change_dataguard_role 
@@ -1672,7 +1672,7 @@ EXEC oci.database.autonomous_container_databases.change_dataguard_role
 </TabItem>
 <TabItem value="edit_autonomous_container_database_dataguard">
 
-Modify Autonomous Container Database Data Guard settings such as protection mode, automatic failover, and fast start failover lag limit. For more information, see&lt;br /&gt;&#91;Update Autonomous Container Database Dataguard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-3A936EC7-7A49-4FD2-9F39-8DB6B22011CE).&lt;br /&gt;
+Modify Autonomous Container Database Data Guard settings such as protection mode, automatic failover, and fast start failover lag limit. For more information, see<br />&#91;Update Autonomous Container Database Dataguard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-3A936EC7-7A49-4FD2-9F39-8DB6B22011CE).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.edit_autonomous_container_database_dataguard 
@@ -1692,7 +1692,7 @@ EXEC oci.database.autonomous_container_databases.edit_autonomous_container_datab
 </TabItem>
 <TabItem value="failover_autonomous_container_database_dataguard">
 
-Performs failover to a standby Autonomous Container Database (ACD) identified by the autonomousContainerDatabaseId parameter. This standby ACD will become the new primary ACD when the failover completes successfully. For more information, see&lt;br /&gt;&#91;Fail Over to the Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-C8FFA343-223C-4F41-9656-AEC356AD90A0). &lt;br /&gt;
+Performs failover to a standby Autonomous Container Database (ACD) identified by the autonomousContainerDatabaseId parameter. This standby ACD will become the new primary ACD when the failover completes successfully. For more information, see<br />&#91;Fail Over to the Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-C8FFA343-223C-4F41-9656-AEC356AD90A0). <br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.failover_autonomous_container_database_dataguard 
@@ -1705,7 +1705,7 @@ EXEC oci.database.autonomous_container_databases.failover_autonomous_container_d
 </TabItem>
 <TabItem value="reinstate_autonomous_container_database_dataguard">
 
-Reinstates a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter to an active standby ACD. For more information, see&lt;br /&gt;&#91;Reinstate the Disabled Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-B5C6A90D-72E3-4F32-988D-8AECC0A2D947).&lt;br /&gt;
+Reinstates a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter to an active standby ACD. For more information, see<br />&#91;Reinstate the Disabled Standby in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-B5C6A90D-72E3-4F32-988D-8AECC0A2D947).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.reinstate_autonomous_container_database_dataguard 
@@ -1718,7 +1718,7 @@ EXEC oci.database.autonomous_container_databases.reinstate_autonomous_container_
 </TabItem>
 <TabItem value="restart_autonomous_container_database">
 
-Rolling restarts the specified Autonomous Container Database.&lt;br /&gt;
+Rolling restarts the specified Autonomous Container Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.restart_autonomous_container_database 
@@ -1753,7 +1753,7 @@ EXEC oci.database.autonomous_container_databases.rotate_autonomous_container_dat
 </TabItem>
 <TabItem value="convert_standby_autonomous_container_database">
 
-Convert the standby Autonomous Container Database (ACD) between physical standby and snapshot standby ACD. For more information about converting standby ACDs, see&lt;br /&gt;&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).&lt;br /&gt;
+Convert the standby Autonomous Container Database (ACD) between physical standby and snapshot standby ACD. For more information about converting standby ACDs, see<br />&#91;Convert Physical Standby to Snapshot Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-D3B503F1-0032-4B0D-9F00-ACAE8151AB80) and &#91;Convert Snapshot Standby to Physical Standby&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-E8D7E0EE-8244-467D-B33A-1BC6F969A0A4).<br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.convert_standby_autonomous_container_database 
@@ -1772,7 +1772,7 @@ EXEC oci.database.autonomous_container_databases.convert_standby_autonomous_cont
 </TabItem>
 <TabItem value="switchover_autonomous_container_database_dataguard">
 
-Switchover an Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD. This standby ACD will become the new primary ACD when the switchover completes successfully. For more information, see&lt;br /&gt;&#91;Switch Roles in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-A2AB31F6-D52D-493C-9BA7-D87A0F17078F). &lt;br /&gt;
+Switchover an Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD. This standby ACD will become the new primary ACD when the switchover completes successfully. For more information, see<br />&#91;Switch Roles in an Autonomous Data Guard Configuration&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbcl/index.html#ADBCL-GUID-A2AB31F6-D52D-493C-9BA7-D87A0F17078F). <br />
 
 ```sql
 EXEC oci.database.autonomous_container_databases.switchover_autonomous_container_database_dataguard 

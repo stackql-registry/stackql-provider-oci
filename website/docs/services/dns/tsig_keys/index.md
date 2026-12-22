@@ -193,42 +193,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-tsigKeyId"><code>tsigKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets information about the specified TSIG key.&lt;br /&gt;</td>
+    <td>Gets information about the specified TSIG key.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Gets a list of all TSIG keys in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of all TSIG keys in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-algorithm"><code>algorithm</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-secret"><code>secret</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Creates a new TSIG key in the specified compartment. There is no&lt;br /&gt;`opc-retry-token` header since TSIG key names must be globally unique.&lt;br /&gt;</td>
+    <td>Creates a new TSIG key in the specified compartment. There is no<br />`opc-retry-token` header since TSIG key names must be globally unique.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tsigKeyId"><code>tsigKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Updates the specified TSIG key.&lt;br /&gt;</td>
+    <td>Updates the specified TSIG key.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-tsigKeyId"><code>tsigKeyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Deletes the specified TSIG key.&lt;br /&gt;</td>
+    <td>Deletes the specified TSIG key.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tsigKeyId"><code>tsigKeyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a></td>
-    <td>Moves a TSIG key into a different compartment.&lt;br /&gt;</td>
+    <td>Moves a TSIG key into a different compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -345,7 +345,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified TSIG key.&lt;br /&gt;
+Gets information about the specified TSIG key.<br />
 
 ```sql
 SELECT
@@ -372,7 +372,7 @@ AND scope = '{{ scope }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all TSIG keys in the specified compartment.&lt;br /&gt;
+Gets a list of all TSIG keys in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -414,7 +414,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="create">
 
-Creates a new TSIG key in the specified compartment. There is no&lt;br /&gt;`opc-retry-token` header since TSIG key names must be globally unique.&lt;br /&gt;
+Creates a new TSIG key in the specified compartment. There is no<br />`opc-retry-token` header since TSIG key names must be globally unique.<br />
 
 ```sql
 INSERT INTO oci.dns.tsig_keys (
@@ -516,7 +516,7 @@ timeUpdated
 >
 <TabItem value="replace">
 
-Updates the specified TSIG key.&lt;br /&gt;
+Updates the specified TSIG key.<br />
 
 ```sql
 REPLACE oci.dns.tsig_keys
@@ -557,7 +557,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes the specified TSIG key.&lt;br /&gt;
+Deletes the specified TSIG key.<br />
 
 ```sql
 DELETE FROM oci.dns.tsig_keys
@@ -583,7 +583,7 @@ AND scope = '{{ scope }}'
 >
 <TabItem value="change_compartment">
 
-Moves a TSIG key into a different compartment.&lt;br /&gt;
+Moves a TSIG key into a different compartment.<br />
 
 ```sql
 EXEC oci.dns.tsig_keys.change_compartment 

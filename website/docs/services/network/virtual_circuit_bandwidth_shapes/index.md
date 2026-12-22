@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An individual bandwidth level for virtual circuits.&lt;br /&gt;
+An individual bandwidth level for virtual circuits.<br />
 
 <table>
 <thead>
@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>The operation lists available bandwidth levels for virtual circuits. For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).&lt;br /&gt;</td>
+    <td>The operation lists available bandwidth levels for virtual circuits. For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-The operation lists available bandwidth levels for virtual circuits. For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).&lt;br /&gt;
+The operation lists available bandwidth levels for virtual circuits. For the compartment ID, provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of your tenancy (the root compartment).<br />
 
 ```sql
 SELECT

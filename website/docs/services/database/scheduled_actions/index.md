@@ -137,7 +137,7 @@ The Scheduled Action details.
 </TabItem>
 <TabItem value="list">
 
-A list of the Scheduled Action resources in the specified compartment.&lt;br /&gt;
+A list of the Scheduled Action resources in the specified compartment.<br />
 
 <table>
 <thead>
@@ -253,35 +253,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-scheduledActionId"><code>scheduledActionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified Scheduled Action.&lt;br /&gt;</td>
+    <td>Gets information about the specified Scheduled Action.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-serviceType"><code>serviceType</code></a>, <a href="#parameter-schedulingPlanId"><code>schedulingPlanId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the Scheduled Action resources in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the Scheduled Action resources in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-actionOrder"><code>actionOrder</code></a>, <a href="#parameter-actionType"><code>actionType</code></a>, <a href="#parameter-schedulingWindowId"><code>schedulingWindowId</code></a>, <a href="#parameter-schedulingPlanId"><code>schedulingPlanId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a Scheduled Action resource.&lt;br /&gt;</td>
+    <td>Creates a Scheduled Action resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-scheduledActionId"><code>scheduledActionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Scheduled Action resource.&lt;br /&gt;</td>
+    <td>Updates the Scheduled Action resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-scheduledActionId"><code>scheduledActionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the scheduled action.&lt;br /&gt;</td>
+    <td>Deletes the scheduled action.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -388,7 +388,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified Scheduled Action.&lt;br /&gt;
+Gets information about the specified Scheduled Action.<br />
 
 ```sql
 SELECT
@@ -417,7 +417,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the Scheduled Action resources in the specified compartment.&lt;br /&gt;
+Lists the Scheduled Action resources in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -467,7 +467,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a Scheduled Action resource.&lt;br /&gt;
+Creates a Scheduled Action resource.<br />
 
 ```sql
 INSERT INTO oci.database.scheduled_actions (
@@ -595,7 +595,7 @@ timeUpdated
 >
 <TabItem value="replace">
 
-Updates the Scheduled Action resource.&lt;br /&gt;
+Updates the Scheduled Action resource.<br />
 
 ```sql
 REPLACE oci.database.scheduled_actions
@@ -639,7 +639,7 @@ timeUpdated;
 >
 <TabItem value="delete">
 
-Deletes the scheduled action.&lt;br /&gt;
+Deletes the scheduled action.<br />
 
 ```sql
 DELETE FROM oci.database.scheduled_actions

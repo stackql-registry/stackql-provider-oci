@@ -142,7 +142,7 @@ The boot volume backup was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A point-in-time copy of a boot volume that can then be used to create&lt;br /&gt;a new boot volume or recover a boot volume. For more information, see &#91;Overview&lt;br /&gt;of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy.&lt;br /&gt;If you're not authorized, talk to an administrator. If you're an administrator&lt;br /&gt;who needs to write policies to give users access, see &#91;Getting Started with&lt;br /&gt;Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A point-in-time copy of a boot volume that can then be used to create<br />a new boot volume or recover a boot volume. For more information, see &#91;Overview<br />of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)<br />To use any of the API operations, you must be authorized in an IAM policy.<br />If you're not authorized, talk to an administrator. If you're an administrator<br />who needs to write policies to give users access, see &#91;Getting Started with<br />Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -270,21 +270,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sourceBootVolumeBackupId"><code>sourceBootVolumeBackupId</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the boot volume backups in the specified compartment. You can filter the results by boot volume.&lt;br /&gt;</td>
+    <td>Lists the boot volume backups in the specified compartment. You can filter the results by boot volume.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new boot volume backup of the specified boot volume. For general information about boot volume backups,&lt;br /&gt;see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)&lt;br /&gt;&lt;br /&gt;When the request is received, the backup object is in a REQUEST_RECEIVED state.&lt;br /&gt;When the data is imaged, it goes into a CREATING state.&lt;br /&gt;After the backup is fully uploaded to the cloud, it goes into an AVAILABLE state.&lt;br /&gt;</td>
+    <td>Creates a new boot volume backup of the specified boot volume. For general information about boot volume backups,<br />see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)<br /><br />When the request is received, the backup object is in a REQUEST_RECEIVED state.<br />When the data is imaged, it goes into a CREATING state.<br />After the backup is fully uploaded to the cloud, it goes into an AVAILABLE state.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-bootVolumeBackupId"><code>bootVolumeBackupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the display name for the specified boot volume backup.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the display name for the specified boot volume backup.<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -298,14 +298,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-bootVolumeBackupId"><code>bootVolumeBackupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a boot volume backup into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a boot volume backup into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#copy_boot_volume_backup"><CopyableCode code="copy_boot_volume_backup" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-bootVolumeBackupId"><code>bootVolumeBackupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-destinationRegion"><code>destinationRegion</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a boot volume backup copy in specified region. For general information about volume backups,&lt;br /&gt;see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)&lt;br /&gt;</td>
+    <td>Creates a boot volume backup copy in specified region. For general information about volume backups,<br />see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)<br /></td>
 </tr>
 </tbody>
 </table>
@@ -436,7 +436,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the boot volume backups in the specified compartment. You can filter the results by boot volume.&lt;br /&gt;
+Lists the boot volume backups in the specified compartment. You can filter the results by boot volume.<br />
 
 ```sql
 SELECT
@@ -485,7 +485,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new boot volume backup of the specified boot volume. For general information about boot volume backups,&lt;br /&gt;see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)&lt;br /&gt;&lt;br /&gt;When the request is received, the backup object is in a REQUEST_RECEIVED state.&lt;br /&gt;When the data is imaged, it goes into a CREATING state.&lt;br /&gt;After the backup is fully uploaded to the cloud, it goes into an AVAILABLE state.&lt;br /&gt;
+Creates a new boot volume backup of the specified boot volume. For general information about boot volume backups,<br />see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)<br /><br />When the request is received, the backup object is in a REQUEST_RECEIVED state.<br />When the data is imaged, it goes into a CREATING state.<br />After the backup is fully uploaded to the cloud, it goes into an AVAILABLE state.<br />
 
 ```sql
 INSERT INTO oci.block_storage.boot_volume_backups (
@@ -589,7 +589,7 @@ uniqueSizeInGBs
 >
 <TabItem value="replace">
 
-Updates the display name for the specified boot volume backup.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Updates the display name for the specified boot volume backup.<br />Avoid entering confidential information.<br />
 
 ```sql
 REPLACE oci.block_storage.boot_volume_backups
@@ -659,7 +659,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a boot volume backup into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a boot volume backup into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.block_storage.boot_volume_backups.change_compartment 
@@ -675,7 +675,7 @@ EXEC oci.block_storage.boot_volume_backups.change_compartment
 </TabItem>
 <TabItem value="copy_boot_volume_backup">
 
-Creates a boot volume backup copy in specified region. For general information about volume backups,&lt;br /&gt;see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)&lt;br /&gt;
+Creates a boot volume backup copy in specified region. For general information about volume backups,<br />see &#91;Overview of Boot Volume Backups&#93;(/iaas/Content/Block/Concepts/bootvolumebackups.htm)<br />
 
 ```sql
 EXEC oci.block_storage.boot_volume_backups.copy_boot_volume_backup 

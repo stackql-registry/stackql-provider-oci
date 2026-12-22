@@ -190,14 +190,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-status"><code>status</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a></td>
-    <td>Lists the work requests in a compartment.&lt;br /&gt;</td>
+    <td>Lists the work requests in a compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Cancel a work request that has not started yet.&lt;br /&gt;</td>
+    <td>Cancel a work request that has not started yet.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -306,7 +306,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the work requests in a compartment.&lt;br /&gt;
+Lists the work requests in a compartment.<br />
 
 ```sql
 SELECT
@@ -345,7 +345,7 @@ AND sortBy = '{{ sortBy }}'
 >
 <TabItem value="delete">
 
-Cancel a work request that has not started yet.&lt;br /&gt;
+Cancel a work request that has not started yet.<br />
 
 ```sql
 DELETE FROM oci.logging.work_requests

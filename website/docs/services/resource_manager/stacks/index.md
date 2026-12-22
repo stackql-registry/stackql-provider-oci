@@ -65,12 +65,12 @@ Returns the Stack object.
 <tr>
     <td><CopyableCode code="configSource" /></td>
     <td><code>object</code></td>
-    <td>Information about the Terraform configuration.  (x-example: Sample 1: Zip file&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "ZIP_UPLOAD",&lt;br /&gt;  "zipFileBase64Encoded": "&lt;var&gt;&lt;zip_file_content_encoded_in_base64_format&gt;&lt;/var&gt;",&lt;br /&gt;  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;"&lt;br /&gt;&#125;&lt;br /&gt;&lt;br /&gt;Sample 2: GitHub&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "GIT_CONFIG_SOURCE",&lt;br /&gt;  "configurationSourceProviderId": "ocid1.ormconfigsourceprovider.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "repositoryUrl": "https:​//github.com/user/repo.git",&lt;br /&gt;  "branchName": "MyBranch",&lt;br /&gt;  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",&lt;br /&gt;&#125;&lt;br /&gt;&lt;br /&gt;Sample 3: Bucket&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "OBJECT_STORAGE_CONFIG_SOURCE",&lt;br /&gt;  "region": "us-phoenix-1",&lt;br /&gt;  "namespace": "&lt;var&gt;&lt;bucket_namespace&gt;&lt;/var&gt;",&lt;br /&gt;  "bucketName": "&lt;var&gt;&lt;bucket_name&gt;&lt;/var&gt;"&lt;br /&gt;&#125;&lt;br /&gt;&lt;br /&gt;Sample 4: Existing compartment (resource discovery)&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "COMPARTMENT_CONFIG_SOURCE",&lt;br /&gt;  "compartmentId": "ocid1.compartment.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "region": "us-phoenix-1"&lt;br /&gt;&#125;&lt;br /&gt;&lt;br /&gt;Sample 5: DevOps repository&lt;br /&gt;&lt;br /&gt;&#123;&lt;br /&gt;  "configSourceType": "DEVOPS_CONFIG_SOURCE",&lt;br /&gt;  "projectId": "ocid1.devopsproject.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "repositoryId": "ocid1.devopsrepository.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",&lt;br /&gt;  "branchName": "MyBranch",&lt;br /&gt;  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Information about the Terraform configuration.  (x-example: Sample 1: Zip file<br /><br />&#123;<br />  "configSourceType": "ZIP_UPLOAD",<br />  "zipFileBase64Encoded": "&lt;var&gt;&lt;zip_file_content_encoded_in_base64_format&gt;&lt;/var&gt;",<br />  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;"<br />&#125;<br /><br />Sample 2: GitHub<br /><br />&#123;<br />  "configSourceType": "GIT_CONFIG_SOURCE",<br />  "configurationSourceProviderId": "ocid1.ormconfigsourceprovider.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "repositoryUrl": "https:​//github.com/user/repo.git",<br />  "branchName": "MyBranch",<br />  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",<br />&#125;<br /><br />Sample 3: Bucket<br /><br />&#123;<br />  "configSourceType": "OBJECT_STORAGE_CONFIG_SOURCE",<br />  "region": "us-phoenix-1",<br />  "namespace": "&lt;var&gt;&lt;bucket_namespace&gt;&lt;/var&gt;",<br />  "bucketName": "&lt;var&gt;&lt;bucket_name&gt;&lt;/var&gt;"<br />&#125;<br /><br />Sample 4: Existing compartment (resource discovery)<br /><br />&#123;<br />  "configSourceType": "COMPARTMENT_CONFIG_SOURCE",<br />  "compartmentId": "ocid1.compartment.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "region": "us-phoenix-1"<br />&#125;<br /><br />Sample 5: DevOps repository<br /><br />&#123;<br />  "configSourceType": "DEVOPS_CONFIG_SOURCE",<br />  "projectId": "ocid1.devopsproject.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "repositoryId": "ocid1.devopsrepository.oc1..&lt;var&gt;&lt;unique_ID&gt;&lt;/var&gt;",<br />  "branchName": "MyBranch",<br />  "workingDirectory": "&lt;var&gt;&lt;file_path_to_directory&gt;&lt;/var&gt;",<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="customTerraformProvider" /></td>
     <td><code>object</code></td>
-    <td>Location information about custom Terraform providers for a stack. For more information, see &#91;Using Custom Providers with a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack-custom-providers.htm). Note: Older stacks must be explicitly updated to use Terraform Registry (`isThirdPartyProviderExperienceEnabled=true`). See &#91;UpdateStack&#93;(#/en/resourcemanager/latest/Stack/UpdateStack). For more information, see &#91;Using Terraform Registry with an Older Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack-tf-reg.htm).  (x-example: &#123;&lt;br /&gt;  "region": "us-phoenix-1",&lt;br /&gt;  "namespace": "&lt;var&gt;&lt;bucket_namespace&gt;&lt;/var&gt;",&lt;br /&gt;  "bucketName": "&lt;var&gt;&lt;bucket_name&gt;&lt;/var&gt;"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>Location information about custom Terraform providers for a stack. For more information, see &#91;Using Custom Providers with a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack-custom-providers.htm). Note: Older stacks must be explicitly updated to use Terraform Registry (`isThirdPartyProviderExperienceEnabled=true`). See &#91;UpdateStack&#93;(#/en/resourcemanager/latest/Stack/UpdateStack). For more information, see &#91;Using Terraform Registry with an Older Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack-tf-reg.htm).  (x-example: &#123;<br />  "region": "us-phoenix-1",<br />  "namespace": "&lt;var&gt;&lt;bucket_namespace&gt;&lt;/var&gt;",<br />  "bucketName": "&lt;var&gt;&lt;bucket_name&gt;&lt;/var&gt;"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="definedTags" /></td>
@@ -137,7 +137,7 @@ Returns the Stack object.
 </TabItem>
 <TabItem value="list">
 
-Summary information for a stack.&lt;br /&gt;
+Summary information for a stack.<br />
 
 <table>
 <thead>
@@ -223,56 +223,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Stack's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-stack.htm).&lt;br /&gt;</td>
+    <td>Gets the specified stack.<br />For more information, see<br />&#91;Getting a Stack's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-stack.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists stacks according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Stacks&#93;(/iaas/Content/ResourceManager/Tasks/list-stacks.htm).&lt;br /&gt;- If called using the compartment ID, returns all stacks in the specified compartment.&lt;br /&gt;- If called using the stack ID, returns the specified stack. (See also &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)&lt;br /&gt;</td>
+    <td>Lists stacks according to the specified filter.<br />For more information, see<br />&#91;Listing Stacks&#93;(/iaas/Content/ResourceManager/Tasks/list-stacks.htm).<br />- If called using the compartment ID, returns all stacks in the specified compartment.<br />- If called using the stack ID, returns the specified stack. (See also &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-configSource"><code>configSource</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a stack in the specified compartment.&lt;br /&gt;You can create a stack from a Terraform configuration.&lt;br /&gt;The Terraform configuration can be directly uploaded or referenced from a source code control system.&lt;br /&gt;You can also create a stack from an existing compartment, which generates a Terraform configuration.&lt;br /&gt;You can also upload the Terraform configuration from an Object Storage bucket.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/create-stack.htm).&lt;br /&gt;</td>
+    <td>Creates a stack in the specified compartment.<br />You can create a stack from a Terraform configuration.<br />The Terraform configuration can be directly uploaded or referenced from a source code control system.<br />You can also create a stack from an existing compartment, which generates a Terraform configuration.<br />You can also upload the Terraform configuration from an Object Storage bucket.<br />For more information, see<br />&#91;Creating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/create-stack.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified stack.&lt;br /&gt;Use `UpdateStack` when you update your Terraform configuration&lt;br /&gt;and want your changes to be reflected in the execution plan.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).&lt;br /&gt;</td>
+    <td>Updates the specified stack.<br />Use `UpdateStack` when you update your Terraform configuration<br />and want your changes to be reflected in the execution plan.<br />For more information, see<br />&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Stack&#93;(/iaas/Content/ResourceManager/Tasks/delete-stack.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified stack.<br />For more information, see<br />&#91;Deleting a Stack&#93;(/iaas/Content/ResourceManager/Tasks/delete-stack.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a stack (and its associated jobs) into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Stack&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-stack.htm).&lt;br /&gt;</td>
+    <td>Moves a stack (and its associated jobs) into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Stack&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-stack.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#detect_stack_drift"><CopyableCode code="detect_stack_drift" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Checks drift status for the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Detecting Drift&#93;(/iaas/Content/ResourceManager/Tasks/detect-drift.htm).&lt;br /&gt;</td>
+    <td>Checks drift status for the specified stack.<br />For more information, see<br />&#91;Detecting Drift&#93;(/iaas/Content/ResourceManager/Tasks/detect-drift.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list_stack_resource_drift_details"><CopyableCode code="list_stack_resource_drift_details" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-resourceDriftStatus"><code>resourceDriftStatus</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists drift status details for each resource defined in the specified stack.&lt;br /&gt;The drift status details for a given resource indicate differences, if any, between the actual state&lt;br /&gt;and the expected (defined) state for that resource.&lt;br /&gt;The drift status details correspond to the specified work request (`workRequestId`).&lt;br /&gt;If no work request is specified, then the drift status details correspond to the latest completed work request for the stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Drift Status&#93;(/iaas/Content/ResourceManager/Tasks/list-drift.htm).&lt;br /&gt;</td>
+    <td>Lists drift status details for each resource defined in the specified stack.<br />The drift status details for a given resource indicate differences, if any, between the actual state<br />and the expected (defined) state for that resource.<br />The drift status details correspond to the specified work request (`workRequestId`).<br />If no work request is specified, then the drift status details correspond to the latest completed work request for the stack.<br />For more information, see<br />&#91;Listing Drift Status&#93;(/iaas/Content/ResourceManager/Tasks/list-drift.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -379,7 +379,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Stack's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-stack.htm).&lt;br /&gt;
+Gets the specified stack.<br />For more information, see<br />&#91;Getting a Stack's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-stack.htm).<br />
 
 ```sql
 SELECT
@@ -408,7 +408,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists stacks according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Stacks&#93;(/iaas/Content/ResourceManager/Tasks/list-stacks.htm).&lt;br /&gt;- If called using the compartment ID, returns all stacks in the specified compartment.&lt;br /&gt;- If called using the stack ID, returns the specified stack. (See also &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)&lt;br /&gt;
+Lists stacks according to the specified filter.<br />For more information, see<br />&#91;Listing Stacks&#93;(/iaas/Content/ResourceManager/Tasks/list-stacks.htm).<br />- If called using the compartment ID, returns all stacks in the specified compartment.<br />- If called using the stack ID, returns the specified stack. (See also &#91;GetStack&#93;(#/en/resourcemanager/latest/Stack/GetStack).)<br />
 
 ```sql
 SELECT
@@ -450,7 +450,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a stack in the specified compartment.&lt;br /&gt;You can create a stack from a Terraform configuration.&lt;br /&gt;The Terraform configuration can be directly uploaded or referenced from a source code control system.&lt;br /&gt;You can also create a stack from an existing compartment, which generates a Terraform configuration.&lt;br /&gt;You can also upload the Terraform configuration from an Object Storage bucket.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/create-stack.htm).&lt;br /&gt;
+Creates a stack in the specified compartment.<br />You can create a stack from a Terraform configuration.<br />The Terraform configuration can be directly uploaded or referenced from a source code control system.<br />You can also create a stack from an existing compartment, which generates a Terraform configuration.<br />You can also upload the Terraform configuration from an Object Storage bucket.<br />For more information, see<br />&#91;Creating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/create-stack.htm).<br />
 
 ```sql
 INSERT INTO oci.resource_manager.stacks (
@@ -584,7 +584,7 @@ variables
 >
 <TabItem value="replace">
 
-Updates the specified stack.&lt;br /&gt;Use `UpdateStack` when you update your Terraform configuration&lt;br /&gt;and want your changes to be reflected in the execution plan.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).&lt;br /&gt;
+Updates the specified stack.<br />Use `UpdateStack` when you update your Terraform configuration<br />and want your changes to be reflected in the execution plan.<br />For more information, see<br />&#91;Updating a Stack&#93;(/iaas/Content/ResourceManager/Tasks/update-stack.htm).<br />
 
 ```sql
 REPLACE oci.resource_manager.stacks
@@ -635,7 +635,7 @@ variables;
 >
 <TabItem value="delete">
 
-Deletes the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Stack&#93;(/iaas/Content/ResourceManager/Tasks/delete-stack.htm).&lt;br /&gt;
+Deletes the specified stack.<br />For more information, see<br />&#91;Deleting a Stack&#93;(/iaas/Content/ResourceManager/Tasks/delete-stack.htm).<br />
 
 ```sql
 DELETE FROM oci.resource_manager.stacks
@@ -661,7 +661,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a stack (and its associated jobs) into a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Stack&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-stack.htm).&lt;br /&gt;
+Moves a stack (and its associated jobs) into a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Stack&#93;(/iaas/Content/ResourceManager/Tasks/change-compartment-stack.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.stacks.change_compartment 
@@ -679,7 +679,7 @@ EXEC oci.resource_manager.stacks.change_compartment
 </TabItem>
 <TabItem value="detect_stack_drift">
 
-Checks drift status for the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Detecting Drift&#93;(/iaas/Content/ResourceManager/Tasks/detect-drift.htm).&lt;br /&gt;
+Checks drift status for the specified stack.<br />For more information, see<br />&#91;Detecting Drift&#93;(/iaas/Content/ResourceManager/Tasks/detect-drift.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.stacks.detect_stack_drift 
@@ -698,7 +698,7 @@ EXEC oci.resource_manager.stacks.detect_stack_drift
 </TabItem>
 <TabItem value="list_stack_resource_drift_details">
 
-Lists drift status details for each resource defined in the specified stack.&lt;br /&gt;The drift status details for a given resource indicate differences, if any, between the actual state&lt;br /&gt;and the expected (defined) state for that resource.&lt;br /&gt;The drift status details correspond to the specified work request (`workRequestId`).&lt;br /&gt;If no work request is specified, then the drift status details correspond to the latest completed work request for the stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Drift Status&#93;(/iaas/Content/ResourceManager/Tasks/list-drift.htm).&lt;br /&gt;
+Lists drift status details for each resource defined in the specified stack.<br />The drift status details for a given resource indicate differences, if any, between the actual state<br />and the expected (defined) state for that resource.<br />The drift status details correspond to the specified work request (`workRequestId`).<br />If no work request is specified, then the drift status details correspond to the latest completed work request for the stack.<br />For more information, see<br />&#91;Listing Drift Status&#93;(/iaas/Content/ResourceManager/Tasks/list-drift.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.stacks.list_stack_resource_drift_details 

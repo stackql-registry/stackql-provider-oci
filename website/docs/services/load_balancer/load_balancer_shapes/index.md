@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-shapeName"><code>shapeName</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Update the shape of a load balancer. The new shape can be larger or smaller compared to existing shape of the&lt;br /&gt;LB. The service will try to perform this operation in the least disruptive way to existing connections, but&lt;br /&gt;there is a possibility that they might be lost during the LB resizing process. The new shape becomes effective&lt;br /&gt;as soon as the related work request completes successfully, i.e. when reshaping to a larger shape, the LB will&lt;br /&gt;start accepting larger bandwidth and when reshaping to a smaller one, the LB will be accepting smaller&lt;br /&gt;bandwidth.&lt;br /&gt;</td>
+    <td>Update the shape of a load balancer. The new shape can be larger or smaller compared to existing shape of the<br />LB. The service will try to perform this operation in the least disruptive way to existing connections, but<br />there is a possibility that they might be lost during the LB resizing process. The new shape becomes effective<br />as soon as the related work request completes successfully, i.e. when reshaping to a larger shape, the LB will<br />start accepting larger bandwidth and when reshaping to a smaller one, the LB will be accepting smaller<br />bandwidth.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -106,7 +106,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="replace">
 
-Update the shape of a load balancer. The new shape can be larger or smaller compared to existing shape of the&lt;br /&gt;LB. The service will try to perform this operation in the least disruptive way to existing connections, but&lt;br /&gt;there is a possibility that they might be lost during the LB resizing process. The new shape becomes effective&lt;br /&gt;as soon as the related work request completes successfully, i.e. when reshaping to a larger shape, the LB will&lt;br /&gt;start accepting larger bandwidth and when reshaping to a smaller one, the LB will be accepting smaller&lt;br /&gt;bandwidth.&lt;br /&gt;
+Update the shape of a load balancer. The new shape can be larger or smaller compared to existing shape of the<br />LB. The service will try to perform this operation in the least disruptive way to existing connections, but<br />there is a possibility that they might be lost during the LB resizing process. The new shape becomes effective<br />as soon as the related work request completes successfully, i.e. when reshaping to a larger shape, the LB will<br />start accepting larger bandwidth and when reshaping to a smaller one, the LB will be accepting smaller<br />bandwidth.<br />
 
 ```sql
 REPLACE oci.load_balancer.load_balancer_shapes

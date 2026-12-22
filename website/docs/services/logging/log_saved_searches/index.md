@@ -200,21 +200,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-logSavedSearchId"><code>logSavedSearchId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists LogSavedSearches for this compartment.&lt;br /&gt;</td>
+    <td>Lists LogSavedSearches for this compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-query"><code>query</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new LogSavedSearch.&lt;br /&gt;</td>
+    <td>Creates a new LogSavedSearch.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-logSavedSearchId"><code>logSavedSearchId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates an  existing LogSavedSearch.&lt;br /&gt;</td>
+    <td>Updates an  existing LogSavedSearch.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -228,7 +228,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-logSavedSearchId"><code>logSavedSearchId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a saved search into a different compartment within the same tenancy. For information about moving&lt;br /&gt;resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a saved search into a different compartment within the same tenancy. For information about moving<br />resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -343,7 +343,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists LogSavedSearches for this compartment.&lt;br /&gt;
+Lists LogSavedSearches for this compartment.<br />
 
 ```sql
 SELECT
@@ -384,7 +384,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new LogSavedSearch.&lt;br /&gt;
+Creates a new LogSavedSearch.<br />
 
 ```sql
 INSERT INTO oci.logging.log_saved_searches (
@@ -483,7 +483,7 @@ timeLastModified
 >
 <TabItem value="replace">
 
-Updates an  existing LogSavedSearch.&lt;br /&gt;
+Updates an  existing LogSavedSearch.<br />
 
 ```sql
 REPLACE oci.logging.log_saved_searches
@@ -548,7 +548,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a saved search into a different compartment within the same tenancy. For information about moving&lt;br /&gt;resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a saved search into a different compartment within the same tenancy. For information about moving<br />resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.logging.log_saved_searches.change_compartment 

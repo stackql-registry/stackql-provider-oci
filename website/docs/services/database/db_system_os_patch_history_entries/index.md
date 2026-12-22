@@ -173,14 +173,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-osPatchHistoryEntryId"><code>osPatchHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the details of the specified OS patch action for the specified DB system.&lt;br /&gt;</td>
+    <td>Gets the details of the specified OS patch action for the specified DB system.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-action"><code>action</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the history of the OS patch actions performed on the specified DB system.&lt;br /&gt;</td>
+    <td>Gets the history of the OS patch actions performed on the specified DB system.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -262,7 +262,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the details of the specified OS patch action for the specified DB system.&lt;br /&gt;
+Gets the details of the specified OS patch action for the specified DB system.<br />
 
 ```sql
 SELECT
@@ -284,7 +284,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets the history of the OS patch actions performed on the specified DB system.&lt;br /&gt;
+Gets the history of the OS patch actions performed on the specified DB system.<br />
 
 ```sql
 SELECT

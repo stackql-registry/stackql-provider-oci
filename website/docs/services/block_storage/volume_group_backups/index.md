@@ -147,7 +147,7 @@ The volume group backup was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A point-in-time copy of a volume group that can then be used to create a new volume group&lt;br /&gt;or restore a volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+A point-in-time copy of a volume group that can then be used to create a new volume group<br />or restore a volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -280,14 +280,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the volume group backups in the specified compartment. You can filter the results by volume group.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Lists the volume group backups in the specified compartment. You can filter the results by volume group.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-volumeGroupId"><code>volumeGroupId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new backup volume group of the specified volume group.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Creates a new backup volume group of the specified volume group.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -301,21 +301,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-volumeGroupBackupId"><code>volumeGroupBackupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a volume group backup. This operation deletes all the backups in&lt;br /&gt;the volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;</td>
+    <td>Deletes a volume group backup. This operation deletes all the backups in<br />the volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-volumeGroupBackupId"><code>volumeGroupBackupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a volume group backup into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a volume group backup into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#copy_volume_group_backup"><CopyableCode code="copy_volume_group_backup" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-volumeGroupBackupId"><code>volumeGroupBackupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-destinationRegion"><code>destinationRegion</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a volume group backup copy in specified region. For general information about volume group backups,&lt;br /&gt;see &#91;Overview of Block Volume Backups&#93;(/iaas/Content/Block/Concepts/blockvolumebackups.htm).&lt;br /&gt;</td>
+    <td>Creates a volume group backup copy in specified region. For general information about volume group backups,<br />see &#91;Overview of Block Volume Backups&#93;(/iaas/Content/Block/Concepts/blockvolumebackups.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -437,7 +437,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the volume group backups in the specified compartment. You can filter the results by volume group.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Lists the volume group backups in the specified compartment. You can filter the results by volume group.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 SELECT
@@ -485,7 +485,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new backup volume group of the specified volume group.&lt;br /&gt;For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Creates a new backup volume group of the specified volume group.<br />For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 INSERT INTO oci.block_storage.volume_group_backups (
@@ -635,7 +635,7 @@ volumeGroupId;
 >
 <TabItem value="delete">
 
-Deletes a volume group backup. This operation deletes all the backups in&lt;br /&gt;the volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).&lt;br /&gt;
+Deletes a volume group backup. This operation deletes all the backups in<br />the volume group. For more information, see &#91;Volume Groups&#93;(/iaas/Content/Block/Concepts/volumegroups.htm).<br />
 
 ```sql
 DELETE FROM oci.block_storage.volume_group_backups
@@ -659,7 +659,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a volume group backup into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments,&lt;br /&gt;see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a volume group backup into a different compartment within the same tenancy.<br />For information about moving resources between compartments,<br />see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.block_storage.volume_group_backups.change_compartment 
@@ -675,7 +675,7 @@ EXEC oci.block_storage.volume_group_backups.change_compartment
 </TabItem>
 <TabItem value="copy_volume_group_backup">
 
-Creates a volume group backup copy in specified region. For general information about volume group backups,&lt;br /&gt;see &#91;Overview of Block Volume Backups&#93;(/iaas/Content/Block/Concepts/blockvolumebackups.htm).&lt;br /&gt;
+Creates a volume group backup copy in specified region. For general information about volume group backups,<br />see &#91;Overview of Block Volume Backups&#93;(/iaas/Content/Block/Concepts/blockvolumebackups.htm).<br />
 
 ```sql
 EXEC oci.block_storage.volume_group_backups.copy_volume_group_backup 

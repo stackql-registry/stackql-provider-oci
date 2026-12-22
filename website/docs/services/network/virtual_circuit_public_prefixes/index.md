@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A public IP prefix and its details. With a public virtual circuit, the customer&lt;br /&gt;specifies the customer-owned public IP prefixes to advertise across the connection.&lt;br /&gt;For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;
+A public IP prefix and its details. With a public virtual circuit, the customer<br />specifies the customer-owned public IP prefixes to advertise across the connection.<br />For more information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br />
 
 <table>
 <thead>
@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-verificationState"><code>verificationState</code></a></td>
-    <td>Lists the public IP prefixes and their details for the specified&lt;br /&gt;public virtual circuit.&lt;br /&gt;</td>
+    <td>Lists the public IP prefixes and their details for the specified<br />public virtual circuit.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the public IP prefixes and their details for the specified&lt;br /&gt;public virtual circuit.&lt;br /&gt;
+Lists the public IP prefixes and their details for the specified<br />public virtual circuit.<br />
 
 ```sql
 SELECT

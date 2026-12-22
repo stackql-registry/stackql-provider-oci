@@ -137,7 +137,7 @@ The identity domain was retrieved.
 </TabItem>
 <TabItem value="list">
 
-(For tenancies that support identity domains) As the name suggests, a `DomainSummary` object contains information about a `Domain`.&lt;br /&gt;
+(For tenancies that support identity domains) As the name suggests, a `DomainSummary` object contains information about a `Domain`.<br />
 
 <table>
 <thead>
@@ -253,70 +253,70 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>(For tenancies that support identity domains) Gets the specified identity domain's information.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Gets the specified identity domain's information.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-url"><code>url</code></a>, <a href="#parameter-homeRegionUrl"><code>homeRegionUrl</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-licenseType"><code>licenseType</code></a>, <a href="#parameter-isHiddenOnLogin"><code>isHiddenOnLogin</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>(For tenancies that support identity domains) Lists all identity domains within a tenancy.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Lists all identity domains within a tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-homeRegion"><code>homeRegion</code></a>, <a href="#parameter-licenseType"><code>licenseType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>(For tenancies that support identity domains) Creates a new identity domain in the tenancy with the identity domain home in `homeRegion`.&lt;br /&gt;After you send your request, the temporary `lifecycleState` of this identity domain is set to CREATING and `lifecycleDetails` to UPDATING.&lt;br /&gt;When creation of the identity domain completes, this identity domain's `lifecycleState` is set to ACTIVE and `lifecycleDetails` to null.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;&lt;br /&gt;After creating an `identity domain`, first make sure its `lifecycleState` changes from CREATING to ACTIVE before you use it.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Creates a new identity domain in the tenancy with the identity domain home in `homeRegion`.<br />After you send your request, the temporary `lifecycleState` of this identity domain is set to CREATING and `lifecycleDetails` to UPDATING.<br />When creation of the identity domain completes, this identity domain's `lifecycleState` is set to ACTIVE and `lifecycleDetails` to null.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /><br />After creating an `identity domain`, first make sure its `lifecycleState` changes from CREATING to ACTIVE before you use it.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>(For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>(For tenancies that support identity domains) Deletes an identity domain. The identity domain must have no active apps present in&lt;br /&gt;the underlying IDCS stripe. You must also deactivate the identity domain, rendering the `lifecycleState` of the identity domain INACTIVE.&lt;br /&gt;Furthermore, as the authenticated user performing the operation, you cannot be a member of the identity domain you are deleting.&lt;br /&gt;Lastly, you cannot delete the default identity domain. A tenancy must always have at least the default identity domain.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Deletes an identity domain. The identity domain must have no active apps present in<br />the underlying IDCS stripe. You must also deactivate the identity domain, rendering the `lifecycleState` of the identity domain INACTIVE.<br />Furthermore, as the authenticated user performing the operation, you cannot be a member of the identity domain you are deleting.<br />Lastly, you cannot delete the default identity domain. A tenancy must always have at least the default identity domain.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#activate_domain"><CopyableCode code="activate_domain" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>(For tenancies that support identity domains) Activates a deactivated identity domain. You can only activate identity domains that your user account is not a part of.&lt;br /&gt;&lt;br /&gt;After you send the request, the `lifecycleDetails` of the identity domain is set to ACTIVATING. When the operation completes, the&lt;br /&gt;`lifecycleDetails` is set to null and the `lifecycleState` of the identity domain is set to ACTIVE.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Activates a deactivated identity domain. You can only activate identity domains that your user account is not a part of.<br /><br />After you send the request, the `lifecycleDetails` of the identity domain is set to ACTIVATING. When the operation completes, the<br />`lifecycleDetails` is set to null and the `lifecycleState` of the identity domain is set to ACTIVE.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>(For tenancies that support identity domains) Moves the identity domain to a different compartment in the tenancy.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Moves the identity domain to a different compartment in the tenancy.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_domain_license_type"><CopyableCode code="change_domain_license_type" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>(For tenancies that support identity domains) Changes the license type of the given identity domain. The identity domain's&lt;br /&gt;`lifecycleState` must be set to ACTIVE and the requested `licenseType` must be allowed. To retrieve the allowed `licenseType` for&lt;br /&gt;the identity domain, use &#91;ListAllowedDomainLicenseTypes&#93;(#/en/identity/20160918/Domain/ListAllowedDomainLicenseTypes).&lt;br /&gt;&lt;br /&gt;After you send your request, the `lifecycleDetails` of this identity domain is set to UPDATING. When the update of the identity&lt;br /&gt;domain completes, then the `lifecycleDetails` is set to null.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Changes the license type of the given identity domain. The identity domain's<br />`lifecycleState` must be set to ACTIVE and the requested `licenseType` must be allowed. To retrieve the allowed `licenseType` for<br />the identity domain, use &#91;ListAllowedDomainLicenseTypes&#93;(#/en/identity/20160918/Domain/ListAllowedDomainLicenseTypes).<br /><br />After you send your request, the `lifecycleDetails` of this identity domain is set to UPDATING. When the update of the identity<br />domain completes, then the `lifecycleDetails` is set to null.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#deactivate_domain"><CopyableCode code="deactivate_domain" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-isForceDeactivate"><code>isForceDeactivate</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>(For tenancies that support identity domains) Deactivates the specified identity domain. Identity domains must be in an ACTIVE&lt;br /&gt;`lifecycleState` and have no active apps present in the domain or underlying Identity Cloud Service stripe. You cannot deactivate&lt;br /&gt;the default identity domain.&lt;br /&gt;&lt;br /&gt;After you send your request, the `lifecycleDetails` of this identity domain is set to DEACTIVATING. When the operation completes,&lt;br /&gt;then the `lifecycleDetails` is set to null and the `lifecycleState` is set to INACTIVE.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Deactivates the specified identity domain. Identity domains must be in an ACTIVE<br />`lifecycleState` and have no active apps present in the domain or underlying Identity Cloud Service stripe. You cannot deactivate<br />the default identity domain.<br /><br />After you send your request, the `lifecycleDetails` of this identity domain is set to DEACTIVATING. When the operation completes,<br />then the `lifecycleDetails` is set to null and the `lifecycleState` is set to INACTIVE.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_replication_to_region"><CopyableCode code="enable_replication_to_region" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-domainId"><code>domainId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>(For tenancies that support identity domains) Replicates the identity domain to a new region (provided that the region is the&lt;br /&gt;tenancy home region or other region that the tenancy subscribes to). You can only replicate identity domains that are in an ACTIVE&lt;br /&gt;`lifecycleState` and not currently updating or already replicating. You also can only trigger the replication of secondary identity domains.&lt;br /&gt;The default identity domain is automatically replicated to all regions that the tenancy subscribes to.&lt;br /&gt;&lt;br /&gt;After you send the request, the `state` of the identity domain in the replica region is set to ENABLING_REPLICATION. When the operation&lt;br /&gt;completes, the `state` is set to REPLICATION_ENABLED.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;</td>
+    <td>(For tenancies that support identity domains) Replicates the identity domain to a new region (provided that the region is the<br />tenancy home region or other region that the tenancy subscribes to). You can only replicate identity domains that are in an ACTIVE<br />`lifecycleState` and not currently updating or already replicating. You also can only trigger the replication of secondary identity domains.<br />The default identity domain is automatically replicated to all regions that the tenancy subscribes to.<br /><br />After you send the request, the `state` of the identity domain in the replica region is set to ENABLING_REPLICATION. When the operation<br />completes, the `state` is set to REPLICATION_ENABLED.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -443,7 +443,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-(For tenancies that support identity domains) Gets the specified identity domain's information.&lt;br /&gt;
+(For tenancies that support identity domains) Gets the specified identity domain's information.<br />
 
 ```sql
 SELECT
@@ -472,7 +472,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-(For tenancies that support identity domains) Lists all identity domains within a tenancy.&lt;br /&gt;
+(For tenancies that support identity domains) Lists all identity domains within a tenancy.<br />
 
 ```sql
 SELECT
@@ -525,7 +525,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-(For tenancies that support identity domains) Creates a new identity domain in the tenancy with the identity domain home in `homeRegion`.&lt;br /&gt;After you send your request, the temporary `lifecycleState` of this identity domain is set to CREATING and `lifecycleDetails` to UPDATING.&lt;br /&gt;When creation of the identity domain completes, this identity domain's `lifecycleState` is set to ACTIVE and `lifecycleDetails` to null.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;&lt;br /&gt;After creating an `identity domain`, first make sure its `lifecycleState` changes from CREATING to ACTIVE before you use it.&lt;br /&gt;
+(For tenancies that support identity domains) Creates a new identity domain in the tenancy with the identity domain home in `homeRegion`.<br />After you send your request, the temporary `lifecycleState` of this identity domain is set to CREATING and `lifecycleDetails` to UPDATING.<br />When creation of the identity domain completes, this identity domain's `lifecycleState` is set to ACTIVE and `lifecycleDetails` to null.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br /><br />After creating an `identity domain`, first make sure its `lifecycleState` changes from CREATING to ACTIVE before you use it.<br />
 
 ```sql
 INSERT INTO oci.identity.domains (
@@ -663,7 +663,7 @@ SELECT
 >
 <TabItem value="replace">
 
-(For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Updates identity domain information and the associated Identity Cloud Service (IDCS) stripe.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 REPLACE oci.identity.domains
@@ -693,7 +693,7 @@ AND opc-request-id = '{{ opc-request-id}}';
 >
 <TabItem value="delete">
 
-(For tenancies that support identity domains) Deletes an identity domain. The identity domain must have no active apps present in&lt;br /&gt;the underlying IDCS stripe. You must also deactivate the identity domain, rendering the `lifecycleState` of the identity domain INACTIVE.&lt;br /&gt;Furthermore, as the authenticated user performing the operation, you cannot be a member of the identity domain you are deleting.&lt;br /&gt;Lastly, you cannot delete the default identity domain. A tenancy must always have at least the default identity domain.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Deletes an identity domain. The identity domain must have no active apps present in<br />the underlying IDCS stripe. You must also deactivate the identity domain, rendering the `lifecycleState` of the identity domain INACTIVE.<br />Furthermore, as the authenticated user performing the operation, you cannot be a member of the identity domain you are deleting.<br />Lastly, you cannot delete the default identity domain. A tenancy must always have at least the default identity domain.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 DELETE FROM oci.identity.domains
@@ -721,7 +721,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="activate_domain">
 
-(For tenancies that support identity domains) Activates a deactivated identity domain. You can only activate identity domains that your user account is not a part of.&lt;br /&gt;&lt;br /&gt;After you send the request, the `lifecycleDetails` of the identity domain is set to ACTIVATING. When the operation completes, the&lt;br /&gt;`lifecycleDetails` is set to null and the `lifecycleState` of the identity domain is set to ACTIVE.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Activates a deactivated identity domain. You can only activate identity domains that your user account is not a part of.<br /><br />After you send the request, the `lifecycleDetails` of the identity domain is set to ACTIVATING. When the operation completes, the<br />`lifecycleDetails` is set to null and the `lifecycleState` of the identity domain is set to ACTIVE.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 EXEC oci.identity.domains.activate_domain 
@@ -735,7 +735,7 @@ EXEC oci.identity.domains.activate_domain
 </TabItem>
 <TabItem value="change_compartment">
 
-(For tenancies that support identity domains) Moves the identity domain to a different compartment in the tenancy.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Moves the identity domain to a different compartment in the tenancy.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 EXEC oci.identity.domains.change_compartment 
@@ -753,7 +753,7 @@ EXEC oci.identity.domains.change_compartment
 </TabItem>
 <TabItem value="change_domain_license_type">
 
-(For tenancies that support identity domains) Changes the license type of the given identity domain. The identity domain's&lt;br /&gt;`lifecycleState` must be set to ACTIVE and the requested `licenseType` must be allowed. To retrieve the allowed `licenseType` for&lt;br /&gt;the identity domain, use &#91;ListAllowedDomainLicenseTypes&#93;(#/en/identity/20160918/Domain/ListAllowedDomainLicenseTypes).&lt;br /&gt;&lt;br /&gt;After you send your request, the `lifecycleDetails` of this identity domain is set to UPDATING. When the update of the identity&lt;br /&gt;domain completes, then the `lifecycleDetails` is set to null.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Changes the license type of the given identity domain. The identity domain's<br />`lifecycleState` must be set to ACTIVE and the requested `licenseType` must be allowed. To retrieve the allowed `licenseType` for<br />the identity domain, use &#91;ListAllowedDomainLicenseTypes&#93;(#/en/identity/20160918/Domain/ListAllowedDomainLicenseTypes).<br /><br />After you send your request, the `lifecycleDetails` of this identity domain is set to UPDATING. When the update of the identity<br />domain completes, then the `lifecycleDetails` is set to null.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 EXEC oci.identity.domains.change_domain_license_type 
@@ -771,7 +771,7 @@ EXEC oci.identity.domains.change_domain_license_type
 </TabItem>
 <TabItem value="deactivate_domain">
 
-(For tenancies that support identity domains) Deactivates the specified identity domain. Identity domains must be in an ACTIVE&lt;br /&gt;`lifecycleState` and have no active apps present in the domain or underlying Identity Cloud Service stripe. You cannot deactivate&lt;br /&gt;the default identity domain.&lt;br /&gt;&lt;br /&gt;After you send your request, the `lifecycleDetails` of this identity domain is set to DEACTIVATING. When the operation completes,&lt;br /&gt;then the `lifecycleDetails` is set to null and the `lifecycleState` is set to INACTIVE.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Deactivates the specified identity domain. Identity domains must be in an ACTIVE<br />`lifecycleState` and have no active apps present in the domain or underlying Identity Cloud Service stripe. You cannot deactivate<br />the default identity domain.<br /><br />After you send your request, the `lifecycleDetails` of this identity domain is set to DEACTIVATING. When the operation completes,<br />then the `lifecycleDetails` is set to null and the `lifecycleState` is set to INACTIVE.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 EXEC oci.identity.domains.deactivate_domain 
@@ -786,7 +786,7 @@ EXEC oci.identity.domains.deactivate_domain
 </TabItem>
 <TabItem value="enable_replication_to_region">
 
-(For tenancies that support identity domains) Replicates the identity domain to a new region (provided that the region is the&lt;br /&gt;tenancy home region or other region that the tenancy subscribes to). You can only replicate identity domains that are in an ACTIVE&lt;br /&gt;`lifecycleState` and not currently updating or already replicating. You also can only trigger the replication of secondary identity domains.&lt;br /&gt;The default identity domain is automatically replicated to all regions that the tenancy subscribes to.&lt;br /&gt;&lt;br /&gt;After you send the request, the `state` of the identity domain in the replica region is set to ENABLING_REPLICATION. When the operation&lt;br /&gt;completes, the `state` is set to REPLICATION_ENABLED.&lt;br /&gt;&lt;br /&gt;To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves&lt;br /&gt;the operation's status.&lt;br /&gt;
+(For tenancies that support identity domains) Replicates the identity domain to a new region (provided that the region is the<br />tenancy home region or other region that the tenancy subscribes to). You can only replicate identity domains that are in an ACTIVE<br />`lifecycleState` and not currently updating or already replicating. You also can only trigger the replication of secondary identity domains.<br />The default identity domain is automatically replicated to all regions that the tenancy subscribes to.<br /><br />After you send the request, the `state` of the identity domain in the replica region is set to ENABLING_REPLICATION. When the operation<br />completes, the `state` is set to REPLICATION_ENABLED.<br /><br />To track the progress of the request, submitting an HTTP GET on the /iamWorkRequests/&#123;iamWorkRequestsId&#125; endpoint retrieves<br />the operation's status.<br />
 
 ```sql
 EXEC oci.identity.domains.enable_replication_to_region 

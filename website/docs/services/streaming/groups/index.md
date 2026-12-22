@@ -91,14 +91,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-groupName"><code>groupName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the current state of a consumer group.&lt;br /&gt;</td>
+    <td>Returns the current state of a consumer group.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-groupName"><code>groupName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.&lt;br /&gt;</td>
+    <td>Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -149,7 +149,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the current state of a consumer group.&lt;br /&gt;
+Returns the current state of a consumer group.<br />
 
 ```sql
 SELECT
@@ -177,7 +177,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="replace">
 
-Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.&lt;br /&gt;
+Forcefully changes the current location of a group as a whole; reseting processing location of all consumers to a particular location in the stream.<br />
 
 ```sql
 REPLACE oci.streaming.groups

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The shape of the DB system. The shape determines resources to allocate to the DB system - CPU cores and memory for VM shapes; CPU cores, memory and storage for non-VM (or bare metal) shapes.&lt;br /&gt;&lt;br /&gt;For Exadata fixed and flexible shapes, detailed specifications can be found in https:​//docs.oracle.com/en/engineered-systems/exadata-cloud-service/ecscm/exa-service-desc.html#GUID-9E090174-5C57-4EB1-9243-B470F9F10D6B&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator.&lt;br /&gt;If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+The shape of the DB system. The shape determines resources to allocate to the DB system - CPU cores and memory for VM shapes; CPU cores, memory and storage for non-VM (or bare metal) shapes.<br /><br />For Exadata fixed and flexible shapes, detailed specifications can be found in https:​//docs.oracle.com/en/engineered-systems/exadata-cloud-service/ecscm/exa-service-desc.html#GUID-9E090174-5C57-4EB1-9243-B470F9F10D6B<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator.<br />If you're an administrator who needs to write policies to give users access,<br />see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>

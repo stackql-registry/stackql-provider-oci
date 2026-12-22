@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists the resource types that support bulk tag editing.&lt;br /&gt;</td>
+    <td>Lists the resource types that support bulk tag editing.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the resource types that support bulk tag editing.&lt;br /&gt;
+Lists the resource types that support bulk tag editing.<br />
 
 ```sql
 SELECT

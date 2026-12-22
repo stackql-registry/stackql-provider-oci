@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Return a list of errors for a given work request.&lt;br /&gt;</td>
+    <td>Return a list of errors for a given work request.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +147,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Return a list of errors for a given work request.&lt;br /&gt;
+Return a list of errors for a given work request.<br />
 
 ```sql
 SELECT

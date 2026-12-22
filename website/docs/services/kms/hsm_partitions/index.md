@@ -158,14 +158,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-hsmPartitionId"><code>hsmPartitionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Retrieves HSM partition details for the specified HSM cluster.&lt;br /&gt;</td>
+    <td>Retrieves HSM partition details for the specified HSM cluster.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-hsmClusterId"><code>hsmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists all HSM partitions within the specified HSM Cluster resource.&lt;br /&gt;</td>
+    <td>Lists all HSM partitions within the specified HSM Cluster resource.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -247,7 +247,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves HSM partition details for the specified HSM cluster.&lt;br /&gt;
+Retrieves HSM partition details for the specified HSM cluster.<br />
 
 ```sql
 SELECT
@@ -268,7 +268,7 @@ AND opc-retry-token = '{{ opc-retry-token }}'
 </TabItem>
 <TabItem value="list">
 
-Lists all HSM partitions within the specified HSM Cluster resource.&lt;br /&gt;
+Lists all HSM partitions within the specified HSM Cluster resource.<br />
 
 ```sql
 SELECT

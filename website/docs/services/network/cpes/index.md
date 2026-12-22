@@ -102,7 +102,7 @@ The CPE was retrieved.
 </TabItem>
 <TabItem value="list">
 
-An object you create when setting up a Site-to-Site VPN between your on-premises network&lt;br /&gt;and VCN. The `Cpe` is a virtual representation of your customer-premises equipment,&lt;br /&gt;which is the actual router on-premises at your site at your end of the Site-to-Site VPN IPSec connection.&lt;br /&gt;For more information,&lt;br /&gt;see &#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+An object you create when setting up a Site-to-Site VPN between your on-premises network<br />and VCN. The `Cpe` is a virtual representation of your customer-premises equipment,<br />which is the actual router on-premises at your site at your end of the Site-to-Site VPN IPSec connection.<br />For more information,<br />see &#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -190,35 +190,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the customer-premises equipment objects (CPEs) in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the customer-premises equipment objects (CPEs) in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-ipAddress"><code>ipAddress</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new virtual customer-premises equipment (CPE) object in the specified compartment. For&lt;br /&gt;more information, see &#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the CPE to reside. Notice that the CPE doesn't have to be in the same compartment as the IPSec&lt;br /&gt;connection or other Networking Service components. If you're not sure which compartment to&lt;br /&gt;use, put the CPE in the same compartment as the DRG. For more information about&lt;br /&gt;compartments and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must provide the public IP address of your on-premises router. See&lt;br /&gt;&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the CPE, otherwise a default is provided. It does not have to&lt;br /&gt;be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new virtual customer-premises equipment (CPE) object in the specified compartment. For<br />more information, see &#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the CPE to reside. Notice that the CPE doesn't have to be in the same compartment as the IPSec<br />connection or other Networking Service components. If you're not sure which compartment to<br />use, put the CPE in the same compartment as the DRG. For more information about<br />compartments and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You must provide the public IP address of your on-premises router. See<br />&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).<br /><br />You may optionally specify a *display name* for the CPE, otherwise a default is provided. It does not have to<br />be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cpeId"><code>cpeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified CPE's display name or tags.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the specified CPE's display name or tags.<br />Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-cpeId"><code>cpeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified CPE object. The CPE must not be connected to a DRG. This is an asynchronous&lt;br /&gt;operation. The CPE's `lifecycleState` will change to TERMINATING temporarily until the CPE is completely&lt;br /&gt;removed.&lt;br /&gt;</td>
+    <td>Deletes the specified CPE object. The CPE must not be connected to a DRG. This is an asynchronous<br />operation. The CPE's `lifecycleState` will change to TERMINATING temporarily until the CPE is completely<br />removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cpeId"><code>cpeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a CPE object into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a CPE object into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -311,7 +311,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the customer-premises equipment objects (CPEs) in the specified compartment.&lt;br /&gt;
+Lists the customer-premises equipment objects (CPEs) in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -346,7 +346,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new virtual customer-premises equipment (CPE) object in the specified compartment. For&lt;br /&gt;more information, see &#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the CPE to reside. Notice that the CPE doesn't have to be in the same compartment as the IPSec&lt;br /&gt;connection or other Networking Service components. If you're not sure which compartment to&lt;br /&gt;use, put the CPE in the same compartment as the DRG. For more information about&lt;br /&gt;compartments and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must provide the public IP address of your on-premises router. See&lt;br /&gt;&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the CPE, otherwise a default is provided. It does not have to&lt;br /&gt;be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new virtual customer-premises equipment (CPE) object in the specified compartment. For<br />more information, see &#91;Site-to-Site VPN Overview&#93;(/iaas/Content/Network/Tasks/overviewIPsec.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the CPE to reside. Notice that the CPE doesn't have to be in the same compartment as the IPSec<br />connection or other Networking Service components. If you're not sure which compartment to<br />use, put the CPE in the same compartment as the DRG. For more information about<br />compartments and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You must provide the public IP address of your on-premises router. See<br />&#91;CPE Configuration&#93;(/iaas/Content/Network/Tasks/configuringCPE.htm).<br /><br />You may optionally specify a *display name* for the CPE, otherwise a default is provided. It does not have to<br />be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.cpes (
@@ -455,7 +455,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified CPE's display name or tags.&lt;br /&gt;Avoid entering confidential information.&lt;br /&gt;
+Updates the specified CPE's display name or tags.<br />Avoid entering confidential information.<br />
 
 ```sql
 REPLACE oci.network.cpes
@@ -493,7 +493,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified CPE object. The CPE must not be connected to a DRG. This is an asynchronous&lt;br /&gt;operation. The CPE's `lifecycleState` will change to TERMINATING temporarily until the CPE is completely&lt;br /&gt;removed.&lt;br /&gt;
+Deletes the specified CPE object. The CPE must not be connected to a DRG. This is an asynchronous<br />operation. The CPE's `lifecycleState` will change to TERMINATING temporarily until the CPE is completely<br />removed.<br />
 
 ```sql
 DELETE FROM oci.network.cpes
@@ -516,7 +516,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a CPE object into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a CPE object into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.cpes.change_compartment 

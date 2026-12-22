@@ -182,7 +182,7 @@ The Autonomous AI Database backup.
 </TabItem>
 <TabItem value="list">
 
-An Autonomous AI Database backup.&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;    &lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An Autonomous AI Database backup.<br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />    <br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -350,21 +350,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-backupDestinationId"><code>backupDestinationId</code></a>, <a href="#parameter-keyStoreId"><code>keyStoreId</code></a>, <a href="#parameter-infrastructureType"><code>infrastructureType</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of Autonomous AI Database backups based on either the `autonomousDatabaseId` or `compartmentId` specified as a query parameter.&lt;br /&gt;</td>
+    <td>Gets a list of Autonomous AI Database backups based on either the `autonomousDatabaseId` or `compartmentId` specified as a query parameter.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new Autonomous AI Database backup for the specified database based on the provided request parameters.&lt;br /&gt;</td>
+    <td>Creates a new Autonomous AI Database backup for the specified database based on the provided request parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousDatabaseBackupId"><code>autonomousDatabaseBackupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the Autonomous AI Database backup of the specified database based on the request parameters.&lt;br /&gt;</td>
+    <td>Updates the Autonomous AI Database backup of the specified database based on the request parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -526,7 +526,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of Autonomous AI Database backups based on either the `autonomousDatabaseId` or `compartmentId` specified as a query parameter.&lt;br /&gt;
+Gets a list of Autonomous AI Database backups based on either the `autonomousDatabaseId` or `compartmentId` specified as a query parameter.<br />
 
 ```sql
 SELECT
@@ -587,7 +587,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new Autonomous AI Database backup for the specified database based on the provided request parameters.&lt;br /&gt;
+Creates a new Autonomous AI Database backup for the specified database based on the provided request parameters.<br />
 
 ```sql
 INSERT INTO oci.database.autonomous_database_backups (
@@ -700,7 +700,7 @@ vaultId
 >
 <TabItem value="replace">
 
-Updates the Autonomous AI Database backup of the specified database based on the request parameters.&lt;br /&gt;
+Updates the Autonomous AI Database backup of the specified database based on the request parameters.<br />
 
 ```sql
 REPLACE oci.database.autonomous_database_backups

@@ -147,7 +147,7 @@ The Autonomous Container Database with Autonomous Data Guard enabled association
 </TabItem>
 <TabItem value="list">
 
-The properties that define Autonomous Data Guard association between two different Autonomous Container Databases.&lt;br /&gt;
+The properties that define Autonomous Data Guard association between two different Autonomous Container Databases.<br />
 
 <table>
 <thead>
@@ -273,56 +273,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>**Deprecated.** Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get the details of an Autonomous Container Database (ACD) enabled with Autonomous Data Guard associated with the specified ACD.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get the details of an Autonomous Container Database (ACD) enabled with Autonomous Data Guard associated with the specified ACD.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>**Deprecated.** Use the &#91;ListAutonomousContainerDatabases&#93;(#/en/database/latest/AutonomousContainerDatabase/ListAutonomousContainerDatabases) operation to get a list of the Autonomous Container Databases (ACDs)with Autonomous Data Guard-enabled associated with the specified ACD.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;ListAutonomousContainerDatabases&#93;(#/en/database/latest/AutonomousContainerDatabase/ListAutonomousContainerDatabases) operation to get a list of the Autonomous Container Databases (ACDs)with Autonomous Data Guard-enabled associated with the specified ACD.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-peerAutonomousContainerDatabaseDisplayName"><code>peerAutonomousContainerDatabaseDisplayName</code></a>, <a href="#parameter-protectionMode"><code>protectionMode</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated.** Use the &#91;AddStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/AddStandbyAutonomousContainerDatabase) operation to create a new Autonomous Data Guard association. An Autonomous Data Guard association represents the replication relationship between the&lt;br /&gt;specified Autonomous Container database and a peer Autonomous Container database. For more information, see &#91;Using Oracle Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/#articletitle.html).        &lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;AddStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/AddStandbyAutonomousContainerDatabase) operation to create a new Autonomous Data Guard association. An Autonomous Data Guard association represents the replication relationship between the<br />specified Autonomous Container database and a peer Autonomous Container database. For more information, see &#91;Using Oracle Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/#articletitle.html).        <br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>**Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.<br /></td>
 </tr>
 <tr>
     <td><a href="#failover_autonomous_container_database_dataguard_association"><CopyableCode code="failover_autonomous_container_database_dataguard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;FailoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/FailoverAutonomousContainerDatabaseDataguard) operation to fail over the standby Autonomous Container Database (ACD) to the primary ACD after the existing primary ACD fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover can result in data loss, depending on the protection mode in effect at the time the primary Autonomous Container Database fails.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;FailoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/FailoverAutonomousContainerDatabaseDataguard) operation to fail over the standby Autonomous Container Database (ACD) to the primary ACD after the existing primary ACD fails or becomes unreachable.<br /><br />A failover can result in data loss, depending on the protection mode in effect at the time the primary Autonomous Container Database fails.<br /></td>
 </tr>
 <tr>
     <td><a href="#migrate_autonomous_container_database_dataguard_association"><CopyableCode code="migrate_autonomous_container_database_dataguard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Migrate Autonomous Container Database, identified by the autonomousContainerDatabaseId parameter.&lt;br /&gt;</td>
+    <td>Migrate Autonomous Container Database, identified by the autonomousContainerDatabaseId parameter.<br /></td>
 </tr>
 <tr>
     <td><a href="#reinstate_autonomous_container_database_dataguard_association"><CopyableCode code="reinstate_autonomous_container_database_dataguard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;ReinstateAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/ReinstateAutonomousContainerDatabaseDataguard) operation to reinstate a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;ReinstateAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/ReinstateAutonomousContainerDatabaseDataguard) operation to reinstate a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD.<br /></td>
 </tr>
 <tr>
     <td><a href="#switchover_autonomous_container_database_dataguard_association"><CopyableCode code="switchover_autonomous_container_database_dataguard_association" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-autonomousContainerDatabaseDataguardAssociationId"><code>autonomousContainerDatabaseDataguardAssociationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;SwitchoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/SwitchoverAutonomousContainerDatabaseDataguard) operation to switches over the primary Autonomous Container Database (ACD) of an Autonomous Data Guard peer association to standby role. The standby ACD associated with autonomousContainerDatabaseDataguardAssociationId assumes the primary ACD role.&lt;br /&gt;&lt;br /&gt;A switchover incurs no data loss.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;SwitchoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/SwitchoverAutonomousContainerDatabaseDataguard) operation to switches over the primary Autonomous Container Database (ACD) of an Autonomous Data Guard peer association to standby role. The standby ACD associated with autonomousContainerDatabaseDataguardAssociationId assumes the primary ACD role.<br /><br />A switchover incurs no data loss.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -394,7 +394,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-**Deprecated.** Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get the details of an Autonomous Container Database (ACD) enabled with Autonomous Data Guard associated with the specified ACD.&lt;br /&gt;
+**Deprecated.** Use the &#91;GetAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/GetAutonomousContainerDatabase) operation to get the details of an Autonomous Container Database (ACD) enabled with Autonomous Data Guard associated with the specified ACD.<br />
 
 ```sql
 SELECT
@@ -425,7 +425,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-**Deprecated.** Use the &#91;ListAutonomousContainerDatabases&#93;(#/en/database/latest/AutonomousContainerDatabase/ListAutonomousContainerDatabases) operation to get a list of the Autonomous Container Databases (ACDs)with Autonomous Data Guard-enabled associated with the specified ACD.&lt;br /&gt;
+**Deprecated.** Use the &#91;ListAutonomousContainerDatabases&#93;(#/en/database/latest/AutonomousContainerDatabase/ListAutonomousContainerDatabases) operation to get a list of the Autonomous Container Databases (ACDs)with Autonomous Data Guard-enabled associated with the specified ACD.<br />
 
 ```sql
 SELECT
@@ -469,7 +469,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-**Deprecated.** Use the &#91;AddStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/AddStandbyAutonomousContainerDatabase) operation to create a new Autonomous Data Guard association. An Autonomous Data Guard association represents the replication relationship between the&lt;br /&gt;specified Autonomous Container database and a peer Autonomous Container database. For more information, see &#91;Using Oracle Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/#articletitle.html).        &lt;br /&gt;
+**Deprecated.** Use the &#91;AddStandbyAutonomousContainerDatabase&#93;(#/en/database/latest/AutonomousContainerDatabase/AddStandbyAutonomousContainerDatabase) operation to create a new Autonomous Data Guard association. An Autonomous Data Guard association represents the replication relationship between the<br />specified Autonomous Container database and a peer Autonomous Container database. For more information, see &#91;Using Oracle Data Guard&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/dedicated/adbau/#articletitle.html).        <br />
 
 ```sql
 INSERT INTO oci.database.autonomous_container_database_dataguard_associations (
@@ -611,7 +611,7 @@ transportLag
 >
 <TabItem value="replace">
 
-**Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.&lt;br /&gt;
+**Deprecated.** Use the &#91;EditAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/EditAutonomousContainerDatabaseDataguard) operation to update an Autonomous Data Guard association.<br />
 
 ```sql
 REPLACE oci.database.autonomous_container_database_dataguard_associations
@@ -662,7 +662,7 @@ transportLag;
 >
 <TabItem value="failover_autonomous_container_database_dataguard_association">
 
-**Deprecated.** Use the &#91;FailoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/FailoverAutonomousContainerDatabaseDataguard) operation to fail over the standby Autonomous Container Database (ACD) to the primary ACD after the existing primary ACD fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover can result in data loss, depending on the protection mode in effect at the time the primary Autonomous Container Database fails.&lt;br /&gt;
+**Deprecated.** Use the &#91;FailoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/FailoverAutonomousContainerDatabaseDataguard) operation to fail over the standby Autonomous Container Database (ACD) to the primary ACD after the existing primary ACD fails or becomes unreachable.<br /><br />A failover can result in data loss, depending on the protection mode in effect at the time the primary Autonomous Container Database fails.<br />
 
 ```sql
 EXEC oci.database.autonomous_container_database_dataguard_associations.failover_autonomous_container_database_dataguard_association 
@@ -675,7 +675,7 @@ EXEC oci.database.autonomous_container_database_dataguard_associations.failover_
 </TabItem>
 <TabItem value="migrate_autonomous_container_database_dataguard_association">
 
-Migrate Autonomous Container Database, identified by the autonomousContainerDatabaseId parameter.&lt;br /&gt;
+Migrate Autonomous Container Database, identified by the autonomousContainerDatabaseId parameter.<br />
 
 ```sql
 EXEC oci.database.autonomous_container_database_dataguard_associations.migrate_autonomous_container_database_dataguard_association 
@@ -689,7 +689,7 @@ EXEC oci.database.autonomous_container_database_dataguard_associations.migrate_a
 </TabItem>
 <TabItem value="reinstate_autonomous_container_database_dataguard_association">
 
-**Deprecated.** Use the &#91;ReinstateAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/ReinstateAutonomousContainerDatabaseDataguard) operation to reinstate a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD.&lt;br /&gt;
+**Deprecated.** Use the &#91;ReinstateAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/ReinstateAutonomousContainerDatabaseDataguard) operation to reinstate a disabled standby Autonomous Container Database (ACD), identified by the autonomousContainerDatabaseId parameter, to an active standby ACD.<br />
 
 ```sql
 EXEC oci.database.autonomous_container_database_dataguard_associations.reinstate_autonomous_container_database_dataguard_association 
@@ -702,7 +702,7 @@ EXEC oci.database.autonomous_container_database_dataguard_associations.reinstate
 </TabItem>
 <TabItem value="switchover_autonomous_container_database_dataguard_association">
 
-**Deprecated.** Use the &#91;SwitchoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/SwitchoverAutonomousContainerDatabaseDataguard) operation to switches over the primary Autonomous Container Database (ACD) of an Autonomous Data Guard peer association to standby role. The standby ACD associated with autonomousContainerDatabaseDataguardAssociationId assumes the primary ACD role.&lt;br /&gt;&lt;br /&gt;A switchover incurs no data loss.&lt;br /&gt;
+**Deprecated.** Use the &#91;SwitchoverAutonomousContainerDatabaseDataguard&#93;(#/en/database/latest/AutonomousContainerDatabase/SwitchoverAutonomousContainerDatabaseDataguard) operation to switches over the primary Autonomous Container Database (ACD) of an Autonomous Data Guard peer association to standby role. The standby ACD associated with autonomousContainerDatabaseDataguardAssociationId assumes the primary ACD role.<br /><br />A switchover incurs no data loss.<br />
 
 ```sql
 EXEC oci.database.autonomous_container_database_dataguard_associations.switchover_autonomous_container_database_dataguard_association 

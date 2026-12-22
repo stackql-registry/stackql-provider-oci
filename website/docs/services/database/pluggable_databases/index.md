@@ -132,7 +132,7 @@ The pluggable database.
 </TabItem>
 <TabItem value="list">
 
-A pluggable database (PDB) is portable collection of schemas, schema objects, and non-schema objects that appears to an Oracle client as a non-container database. To use a PDB, it needs to be plugged into a CDB.&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to a tenancy administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A pluggable database (PDB) is portable collection of schemas, schema objects, and non-schema objects that appears to an Oracle client as a non-container database. To use a PDB, it needs to be plugged into a CDB.<br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized, talk to a tenancy administrator. If you are an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -250,14 +250,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-pdbName"><code>pdbName</code></a></td>
-    <td>Gets a list of the pluggable databases in a database or compartment. You must provide either a `databaseId` or `compartmentId` value.&lt;br /&gt;</td>
+    <td>Gets a list of the pluggable databases in a database or compartment. You must provide either a `databaseId` or `compartmentId` value.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-pdbName"><code>pdbName</code></a>, <a href="#parameter-containerDatabaseId"><code>containerDatabaseId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates and starts a pluggable database in the specified container database.&lt;br /&gt;Pluggable Database can be created using different operations (e.g. LocalClone, RemoteClone, Relocate ) with this API.&lt;br /&gt;Use the &#91;StartPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StartPluggableDatabase) and &#91;StopPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StopPluggableDatabase) APIs to start and stop the pluggable database.&lt;br /&gt;</td>
+    <td>Creates and starts a pluggable database in the specified container database.<br />Pluggable Database can be created using different operations (e.g. LocalClone, RemoteClone, Relocate ) with this API.<br />Use the &#91;StartPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StartPluggableDatabase) and &#91;StopPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StopPluggableDatabase) APIs to start and stop the pluggable database.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -278,28 +278,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-pluggableDatabaseId"><code>pluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Converts a Refreshable clone to Regular pluggable database (PDB).&lt;br /&gt;Pluggable Database will be in `READ_WRITE` openmode after conversion.&lt;br /&gt;</td>
+    <td>Converts a Refreshable clone to Regular pluggable database (PDB).<br />Pluggable Database will be in `READ_WRITE` openmode after conversion.<br /></td>
 </tr>
 <tr>
     <td><a href="#local_clone_pluggable_database"><CopyableCode code="local_clone_pluggable_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-pluggableDatabaseId"><code>pluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-clonedPdbName"><code>clonedPdbName</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database LocalClone Operation.&lt;br /&gt;Clones and starts a pluggable database (PDB) in the same database (CDB) as the source PDB. The source PDB must be in the `READ_WRITE` openMode to perform the clone operation.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database LocalClone Operation.<br />Clones and starts a pluggable database (PDB) in the same database (CDB) as the source PDB. The source PDB must be in the `READ_WRITE` openMode to perform the clone operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#refresh_pluggable_database"><CopyableCode code="refresh_pluggable_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-pluggableDatabaseId"><code>pluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Refreshes a pluggable database (PDB) Refreshable clone.&lt;br /&gt;</td>
+    <td>Refreshes a pluggable database (PDB) Refreshable clone.<br /></td>
 </tr>
 <tr>
     <td><a href="#remote_clone_pluggable_database"><CopyableCode code="remote_clone_pluggable_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-pluggableDatabaseId"><code>pluggableDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-clonedPdbName"><code>clonedPdbName</code></a>, <a href="#parameter-targetContainerDatabaseId"><code>targetContainerDatabaseId</code></a>, <a href="#parameter-sourceContainerDbAdminPassword"><code>sourceContainerDbAdminPassword</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database RemoteClone Operation.&lt;br /&gt;Clones a pluggable database (PDB) to a different database from the source PDB. The cloned PDB will be started upon completion of the clone operation. The source PDB must be in the `READ_WRITE` openMode when performing the clone.&lt;br /&gt;For Exadata Cloud@Customer instances, the source pluggable database (PDB) must be on the same Exadata Infrastructure as the target container database (CDB) to create a remote clone.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database RemoteClone Operation.<br />Clones a pluggable database (PDB) to a different database from the source PDB. The cloned PDB will be started upon completion of the clone operation. The source PDB must be in the `READ_WRITE` openMode when performing the clone.<br />For Exadata Cloud@Customer instances, the source pluggable database (PDB) must be on the same Exadata Infrastructure as the target container database (CDB) to create a remote clone.<br /></td>
 </tr>
 <tr>
     <td><a href="#start_pluggable_database"><CopyableCode code="start_pluggable_database" /></a></td>
@@ -437,7 +437,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the pluggable databases in a database or compartment. You must provide either a `databaseId` or `compartmentId` value.&lt;br /&gt;
+Gets a list of the pluggable databases in a database or compartment. You must provide either a `databaseId` or `compartmentId` value.<br />
 
 ```sql
 SELECT
@@ -483,7 +483,7 @@ AND pdbName = '{{ pdbName }}'
 >
 <TabItem value="create">
 
-Creates and starts a pluggable database in the specified container database.&lt;br /&gt;Pluggable Database can be created using different operations (e.g. LocalClone, RemoteClone, Relocate ) with this API.&lt;br /&gt;Use the &#91;StartPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StartPluggableDatabase) and &#91;StopPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StopPluggableDatabase) APIs to start and stop the pluggable database.&lt;br /&gt;
+Creates and starts a pluggable database in the specified container database.<br />Pluggable Database can be created using different operations (e.g. LocalClone, RemoteClone, Relocate ) with this API.<br />Use the &#91;StartPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StartPluggableDatabase) and &#91;StopPluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/StopPluggableDatabase) APIs to start and stop the pluggable database.<br />
 
 ```sql
 INSERT INTO oci.database.pluggable_databases (
@@ -698,7 +698,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="convert_to_regular_pluggable_database">
 
-Converts a Refreshable clone to Regular pluggable database (PDB).&lt;br /&gt;Pluggable Database will be in `READ_WRITE` openmode after conversion.&lt;br /&gt;
+Converts a Refreshable clone to Regular pluggable database (PDB).<br />Pluggable Database will be in `READ_WRITE` openmode after conversion.<br />
 
 ```sql
 EXEC oci.database.pluggable_databases.convert_to_regular_pluggable_database 
@@ -718,7 +718,7 @@ EXEC oci.database.pluggable_databases.convert_to_regular_pluggable_database
 </TabItem>
 <TabItem value="local_clone_pluggable_database">
 
-**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database LocalClone Operation.&lt;br /&gt;Clones and starts a pluggable database (PDB) in the same database (CDB) as the source PDB. The source PDB must be in the `READ_WRITE` openMode to perform the clone operation.&lt;br /&gt;
+**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database LocalClone Operation.<br />Clones and starts a pluggable database (PDB) in the same database (CDB) as the source PDB. The source PDB must be in the `READ_WRITE` openMode to perform the clone operation.<br />
 
 ```sql
 EXEC oci.database.pluggable_databases.local_clone_pluggable_database 
@@ -739,7 +739,7 @@ EXEC oci.database.pluggable_databases.local_clone_pluggable_database
 </TabItem>
 <TabItem value="refresh_pluggable_database">
 
-Refreshes a pluggable database (PDB) Refreshable clone.&lt;br /&gt;
+Refreshes a pluggable database (PDB) Refreshable clone.<br />
 
 ```sql
 EXEC oci.database.pluggable_databases.refresh_pluggable_database 
@@ -753,7 +753,7 @@ EXEC oci.database.pluggable_databases.refresh_pluggable_database
 </TabItem>
 <TabItem value="remote_clone_pluggable_database">
 
-**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database RemoteClone Operation.&lt;br /&gt;Clones a pluggable database (PDB) to a different database from the source PDB. The cloned PDB will be started upon completion of the clone operation. The source PDB must be in the `READ_WRITE` openMode when performing the clone.&lt;br /&gt;For Exadata Cloud@Customer instances, the source pluggable database (PDB) must be on the same Exadata Infrastructure as the target container database (CDB) to create a remote clone.&lt;br /&gt;
+**Deprecated.** Use &#91;CreatePluggableDatabase&#93;(#/en/database/latest/PluggableDatabase/CreatePluggableDatabase) for Pluggable Database RemoteClone Operation.<br />Clones a pluggable database (PDB) to a different database from the source PDB. The cloned PDB will be started upon completion of the clone operation. The source PDB must be in the `READ_WRITE` openMode when performing the clone.<br />For Exadata Cloud@Customer instances, the source pluggable database (PDB) must be on the same Exadata Infrastructure as the target container database (CDB) to create a remote clone.<br />
 
 ```sql
 EXEC oci.database.pluggable_databases.remote_clone_pluggable_database 

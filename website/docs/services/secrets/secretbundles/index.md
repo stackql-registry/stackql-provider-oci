@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-secretName"><code>secretName</code></a>, <a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-versionNumber"><code>versionNumber</code></a>, <a href="#parameter-secretVersionName"><code>secretVersionName</code></a>, <a href="#parameter-stage"><code>stage</code></a></td>
-    <td>Gets a secret bundle by secret name and vault ID, and secret version that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.&lt;br /&gt;If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` is returned.&lt;br /&gt;</td>
+    <td>Gets a secret bundle by secret name and vault ID, and secret version that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.<br />If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` is returned.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -121,7 +121,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get_secret_bundle_by_name">
 
-Gets a secret bundle by secret name and vault ID, and secret version that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.&lt;br /&gt;If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` is returned.&lt;br /&gt;
+Gets a secret bundle by secret name and vault ID, and secret version that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.<br />If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` is returned.<br />
 
 ```sql
 EXEC oci.secrets.secretbundles.get_secret_bundle_by_name 

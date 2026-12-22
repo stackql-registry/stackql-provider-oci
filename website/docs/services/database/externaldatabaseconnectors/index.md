@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-externalDatabaseConnectorId"><code>externalDatabaseConnectorId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Check the status of the external database connection specified in this connector.&lt;br /&gt;This operation will refresh the connectionStatus and timeConnectionStatusLastUpdated fields.&lt;br /&gt;</td>
+    <td>Check the status of the external database connection specified in this connector.<br />This operation will refresh the connectionStatus and timeConnectionStatusLastUpdated fields.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -111,7 +111,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="check_external_database_connector_connection_status">
 
-Check the status of the external database connection specified in this connector.&lt;br /&gt;This operation will refresh the connectionStatus and timeConnectionStatusLastUpdated fields.&lt;br /&gt;
+Check the status of the external database connection specified in this connector.<br />This operation will refresh the connectionStatus and timeConnectionStatusLastUpdated fields.<br />
 
 ```sql
 EXEC oci.database.externaldatabaseconnectors.check_external_database_connector_connection_status 

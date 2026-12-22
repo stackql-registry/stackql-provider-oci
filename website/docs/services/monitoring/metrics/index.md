@@ -55,14 +55,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-compartmentIdInSubtree"><code>compartmentIdInSubtree</code></a></td>
-    <td>Returns metric definitions that match the criteria specified in the request. Compartment OCID required.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Metric Definitions&#93;(/iaas/Content/Monitoring/Tasks/list-metric.htm).&lt;br /&gt;For information about metrics, see&lt;br /&gt;&#91;Metrics Overview&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#MetricsOverview).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;Transactions Per Second (TPS) per-tenancy limit for this operation: 10.&lt;br /&gt;</td>
+    <td>Returns metric definitions that match the criteria specified in the request. Compartment OCID required.<br />For more information, see<br />&#91;Listing Metric Definitions&#93;(/iaas/Content/Monitoring/Tasks/list-metric.htm).<br />For information about metrics, see<br />&#91;Metrics Overview&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#MetricsOverview).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />Transactions Per Second (TPS) per-tenancy limit for this operation: 10.<br /></td>
 </tr>
 <tr>
     <td><a href="#summarize_metrics_data"><CopyableCode code="summarize_metrics_data" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-namespace"><code>namespace</code></a>, <a href="#parameter-query"><code>query</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentIdInSubtree"><code>compartmentIdInSubtree</code></a></td>
-    <td>Returns aggregated data that match the criteria specified in the request. Compartment OCID required.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Querying Metric Data&#93;(/iaas/Content/Monitoring/Tasks/query-metric-landing.htm)&lt;br /&gt;and&lt;br /&gt;&#91;Creating a Query&#93;(/iaas/Content/Monitoring/Tasks/query-metric.htm).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;Transactions Per Second (TPS) per-tenancy limit for this operation: 10.&lt;br /&gt;</td>
+    <td>Returns aggregated data that match the criteria specified in the request. Compartment OCID required.<br />For more information, see<br />&#91;Querying Metric Data&#93;(/iaas/Content/Monitoring/Tasks/query-metric-landing.htm)<br />and<br />&#91;Creating a Query&#93;(/iaas/Content/Monitoring/Tasks/query-metric.htm).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />Transactions Per Second (TPS) per-tenancy limit for this operation: 10.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -124,7 +124,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list_metrics">
 
-Returns metric definitions that match the criteria specified in the request. Compartment OCID required.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Metric Definitions&#93;(/iaas/Content/Monitoring/Tasks/list-metric.htm).&lt;br /&gt;For information about metrics, see&lt;br /&gt;&#91;Metrics Overview&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#MetricsOverview).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;Transactions Per Second (TPS) per-tenancy limit for this operation: 10.&lt;br /&gt;
+Returns metric definitions that match the criteria specified in the request. Compartment OCID required.<br />For more information, see<br />&#91;Listing Metric Definitions&#93;(/iaas/Content/Monitoring/Tasks/list-metric.htm).<br />For information about metrics, see<br />&#91;Metrics Overview&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#MetricsOverview).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />Transactions Per Second (TPS) per-tenancy limit for this operation: 10.<br />
 
 ```sql
 EXEC oci.monitoring.metrics.list_metrics 
@@ -149,7 +149,7 @@ EXEC oci.monitoring.metrics.list_metrics
 </TabItem>
 <TabItem value="summarize_metrics_data">
 
-Returns aggregated data that match the criteria specified in the request. Compartment OCID required.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Querying Metric Data&#93;(/iaas/Content/Monitoring/Tasks/query-metric-landing.htm)&lt;br /&gt;and&lt;br /&gt;&#91;Creating a Query&#93;(/iaas/Content/Monitoring/Tasks/query-metric.htm).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;Transactions Per Second (TPS) per-tenancy limit for this operation: 10.&lt;br /&gt;
+Returns aggregated data that match the criteria specified in the request. Compartment OCID required.<br />For more information, see<br />&#91;Querying Metric Data&#93;(/iaas/Content/Monitoring/Tasks/query-metric-landing.htm)<br />and<br />&#91;Creating a Query&#93;(/iaas/Content/Monitoring/Tasks/query-metric.htm).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />Transactions Per Second (TPS) per-tenancy limit for this operation: 10.<br />
 
 ```sql
 EXEC oci.monitoring.metrics.summarize_metrics_data 

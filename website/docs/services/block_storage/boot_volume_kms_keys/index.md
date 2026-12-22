@@ -81,21 +81,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Gets the Vault service encryption key assigned to the specified boot volume.&lt;br /&gt;</td>
+    <td>Gets the Vault service encryption key assigned to the specified boot volume.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified volume with a new Vault service master encryption key.&lt;br /&gt;</td>
+    <td>Updates the specified volume with a new Vault service master encryption key.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removes the specified boot volume's assigned Vault Service encryption key.&lt;br /&gt;</td>
+    <td>Removes the specified boot volume's assigned Vault Service encryption key.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -141,7 +141,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the Vault service encryption key assigned to the specified boot volume.&lt;br /&gt;
+Gets the Vault service encryption key assigned to the specified boot volume.<br />
 
 ```sql
 SELECT
@@ -166,7 +166,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="replace">
 
-Updates the specified volume with a new Vault service master encryption key.&lt;br /&gt;
+Updates the specified volume with a new Vault service master encryption key.<br />
 
 ```sql
 REPLACE oci.block_storage.boot_volume_kms_keys
@@ -193,7 +193,7 @@ kmsKeyId;
 >
 <TabItem value="delete">
 
-Removes the specified boot volume's assigned Vault Service encryption key.&lt;br /&gt;
+Removes the specified boot volume's assigned Vault Service encryption key.<br />
 
 ```sql
 DELETE FROM oci.block_storage.boot_volume_kms_keys

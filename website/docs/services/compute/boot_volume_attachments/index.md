@@ -112,7 +112,7 @@ The boot volume attachment was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Represents an attachment between a boot volume and an instance.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you&lt;br /&gt;supply string values using the API.&lt;br /&gt;
+Represents an attachment between a boot volume and an instance.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you<br />supply string values using the API.<br />
 
 <table>
 <thead>
@@ -210,21 +210,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a></td>
-    <td>Lists the boot volume attachments in the specified compartment. You can filter the&lt;br /&gt;list by specifying an instance OCID, boot volume OCID, or both.&lt;br /&gt;</td>
+    <td>Lists the boot volume attachments in the specified compartment. You can filter the<br />list by specifying an instance OCID, boot volume OCID, or both.<br /></td>
 </tr>
 <tr>
     <td><a href="#attach"><CopyableCode code="attach" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-bootVolumeId"><code>bootVolumeId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Attaches the specified boot volume to the specified instance.&lt;br /&gt;</td>
+    <td>Attaches the specified boot volume to the specified instance.<br /></td>
 </tr>
 <tr>
     <td><a href="#detach"><CopyableCode code="detach" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-bootVolumeAttachmentId"><code>bootVolumeAttachmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Detaches a boot volume from an instance. You must specify the OCID of the boot volume attachment.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily&lt;br /&gt;until the attachment is completely removed.&lt;br /&gt;</td>
+    <td>Detaches a boot volume from an instance. You must specify the OCID of the boot volume attachment.<br /><br />This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily<br />until the attachment is completely removed.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -329,7 +329,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the boot volume attachments in the specified compartment. You can filter the&lt;br /&gt;list by specifying an instance OCID, boot volume OCID, or both.&lt;br /&gt;
+Lists the boot volume attachments in the specified compartment. You can filter the<br />list by specifying an instance OCID, boot volume OCID, or both.<br />
 
 ```sql
 SELECT
@@ -369,7 +369,7 @@ AND bootVolumeId = '{{ bootVolumeId }}'
 >
 <TabItem value="attach">
 
-Attaches the specified boot volume to the specified instance.&lt;br /&gt;
+Attaches the specified boot volume to the specified instance.<br />
 
 ```sql
 INSERT INTO oci.compute.boot_volume_attachments (
@@ -450,7 +450,7 @@ timeUpdated
 >
 <TabItem value="detach">
 
-Detaches a boot volume from an instance. You must specify the OCID of the boot volume attachment.&lt;br /&gt;&lt;br /&gt;This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily&lt;br /&gt;until the attachment is completely removed.&lt;br /&gt;
+Detaches a boot volume from an instance. You must specify the OCID of the boot volume attachment.<br /><br />This is an asynchronous operation. The attachment's `lifecycleState` will change to DETACHING temporarily<br />until the attachment is completely removed.<br />
 
 ```sql
 DELETE FROM oci.compute.boot_volume_attachments

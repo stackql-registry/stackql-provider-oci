@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Representation of storage performance summary per shapeType .&lt;br /&gt;
+Representation of storage performance summary per shapeType .<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-storageManagement"><code>storageManagement</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-shapeType"><code>shapeType</code></a>, <a href="#parameter-databaseEdition"><code>databaseEdition</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of possible expected storage performance parameters of a VMDB System based on Configuration.&lt;br /&gt;</td>
+    <td>Gets a list of possible expected storage performance parameters of a VMDB System based on Configuration.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +147,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets a list of possible expected storage performance parameters of a VMDB System based on Configuration.&lt;br /&gt;
+Gets a list of possible expected storage performance parameters of a VMDB System based on Configuration.<br />
 
 ```sql
 SELECT

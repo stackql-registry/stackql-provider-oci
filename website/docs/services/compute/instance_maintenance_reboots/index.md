@@ -81,7 +81,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instanceId"><code>instanceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the maximum possible date that a maintenance reboot can be extended. For more information, see&lt;br /&gt;&#91;Infrastructure Maintenance&#93;(/iaas/Content/Compute/References/infrastructure-maintenance.htm).&lt;br /&gt;</td>
+    <td>Gets the maximum possible date that a maintenance reboot can be extended. For more information, see<br />&#91;Infrastructure Maintenance&#93;(/iaas/Content/Compute/References/infrastructure-maintenance.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the maximum possible date that a maintenance reboot can be extended. For more information, see&lt;br /&gt;&#91;Infrastructure Maintenance&#93;(/iaas/Content/Compute/References/infrastructure-maintenance.htm).&lt;br /&gt;
+Gets the maximum possible date that a maintenance reboot can be extended. For more information, see<br />&#91;Infrastructure Maintenance&#93;(/iaas/Content/Compute/References/infrastructure-maintenance.htm).<br />
 
 ```sql
 SELECT

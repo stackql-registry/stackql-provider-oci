@@ -67,7 +67,7 @@ The hostname information is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-A hostname resource associated with a load balancer for use by one or more listeners.&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A hostname resource associated with a load balancer for use by one or more listeners.<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -127,21 +127,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-hostname"><code>hostname</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Adds a hostname resource to the specified load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;</td>
+    <td>Adds a hostname resource to the specified load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Overwrites an existing hostname resource on the specified load balancer. Use this operation to change a&lt;br /&gt;virtual hostname.&lt;br /&gt;</td>
+    <td>Overwrites an existing hostname resource on the specified load balancer. Use this operation to change a<br />virtual hostname.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes a hostname resource from the specified load balancer.&lt;br /&gt;</td>
+    <td>Deletes a hostname resource from the specified load balancer.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -241,7 +241,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Adds a hostname resource to the specified load balancer. For more information, see&lt;br /&gt;&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).&lt;br /&gt;
+Adds a hostname resource to the specified load balancer. For more information, see<br />&#91;Managing Request Routing&#93;(/Content/Balance/Tasks/managingrequest.htm).<br />
 
 ```sql
 INSERT INTO oci.load_balancer.hostnames (
@@ -309,7 +309,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Overwrites an existing hostname resource on the specified load balancer. Use this operation to change a&lt;br /&gt;virtual hostname.&lt;br /&gt;
+Overwrites an existing hostname resource on the specified load balancer. Use this operation to change a<br />virtual hostname.<br />
 
 ```sql
 REPLACE oci.load_balancer.hostnames
@@ -336,7 +336,7 @@ AND opc-retry-token = '{{ opc-retry-token}}';
 >
 <TabItem value="delete">
 
-Deletes a hostname resource from the specified load balancer.&lt;br /&gt;
+Deletes a hostname resource from the specified load balancer.<br />
 
 ```sql
 DELETE FROM oci.load_balancer.hostnames

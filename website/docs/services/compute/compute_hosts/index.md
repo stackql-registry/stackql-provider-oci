@@ -343,14 +343,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeHostId"><code>computeHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified compute host&lt;br /&gt;</td>
+    <td>Gets information about the specified compute host<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-networkResourceId"><code>networkResourceId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-computeHostLifecycleState"><code>computeHostLifecycleState</code></a>, <a href="#parameter-computeHostHealth"><code>computeHostHealth</code></a>, <a href="#parameter-computeHostGroupId"><code>computeHostGroupId</code></a>, <a href="#parameter-computeHostInSubtree"><code>computeHostInSubtree</code></a></td>
-    <td>Generates a list of summary host details&lt;br /&gt;</td>
+    <td>Generates a list of summary host details<br /></td>
 </tr>
 <tr>
     <td><a href="#attach"><CopyableCode code="attach" /></a></td>
@@ -364,7 +364,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeHostId"><code>computeHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Customer can update the some fields for ComputeHost record&lt;br /&gt;</td>
+    <td>Customer can update the some fields for ComputeHost record<br /></td>
 </tr>
 <tr>
     <td><a href="#apply_host_configuration"><CopyableCode code="apply_host_configuration" /></a></td>
@@ -378,7 +378,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeHostId"><code>computeHostId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute host into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute host into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#check_host_configuration"><CopyableCode code="check_host_configuration" /></a></td>
@@ -509,7 +509,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified compute host&lt;br /&gt;
+Gets information about the specified compute host<br />
 
 ```sql
 SELECT
@@ -550,7 +550,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Generates a list of summary host details&lt;br /&gt;
+Generates a list of summary host details<br />
 
 ```sql
 SELECT
@@ -701,7 +701,7 @@ timeUpdated
 >
 <TabItem value="replace">
 
-Customer can update the some fields for ComputeHost record&lt;br /&gt;
+Customer can update the some fields for ComputeHost record<br />
 
 ```sql
 REPLACE oci.compute.compute_hosts
@@ -747,7 +747,7 @@ EXEC oci.compute.compute_hosts.apply_host_configuration
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a compute host into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute host into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_hosts.change_compartment 

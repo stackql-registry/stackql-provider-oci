@@ -228,7 +228,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-logId"><code>logId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the log object configuration for the log object OCID.&lt;br /&gt;</td>
+    <td>Gets the log object configuration for the log object OCID.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
@@ -242,14 +242,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-logType"><code>logType</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a log within the specified log group. This call fails if a log group has already been created&lt;br /&gt;with the same displayName or (service, resource, category) triplet.&lt;br /&gt;</td>
+    <td>Creates a log within the specified log group. This call fails if a log group has already been created<br />with the same displayName or (service, resource, category) triplet.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-logId"><code>logId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the existing log object with the associated configuration. This call&lt;br /&gt;      fails if the log object does not exist.&lt;br /&gt;</td>
+    <td>Updates the existing log object with the associated configuration. This call<br />      fails if the log object does not exist.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -263,7 +263,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-logId"><code>logId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a log into a different log group within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.&lt;br /&gt;</td>
+    <td>Moves a log into a different log group within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -370,7 +370,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the log object configuration for the log object OCID.&lt;br /&gt;
+Gets the log object configuration for the log object OCID.<br />
 
 ```sql
 SELECT
@@ -445,7 +445,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a log within the specified log group. This call fails if a log group has already been created&lt;br /&gt;with the same displayName or (service, resource, category) triplet.&lt;br /&gt;
+Creates a log within the specified log group. This call fails if a log group has already been created<br />with the same displayName or (service, resource, category) triplet.<br />
 
 ```sql
 INSERT INTO oci.logging.logs (
@@ -552,7 +552,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Updates the existing log object with the associated configuration. This call&lt;br /&gt;      fails if the log object does not exist.&lt;br /&gt;
+Updates the existing log object with the associated configuration. This call<br />      fails if the log object does not exist.<br />
 
 ```sql
 REPLACE oci.logging.logs
@@ -609,7 +609,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_log_log_group">
 
-Moves a log into a different log group within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.&lt;br /&gt;
+Moves a log into a different log group within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.<br />
 
 ```sql
 EXEC oci.logging.logs.change_log_log_group 

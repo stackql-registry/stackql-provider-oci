@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-consoleHistoryId"><code>consoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Retrieves the specified database node console history contents upto a megabyte.&lt;br /&gt;</td>
+    <td>Retrieves the specified database node console history contents upto a megabyte.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves the specified database node console history contents upto a megabyte.&lt;br /&gt;
+Retrieves the specified database node console history contents upto a megabyte.<br />
 
 ```sql
 SELECT

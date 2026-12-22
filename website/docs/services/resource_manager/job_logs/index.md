@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-levelGreaterThanOrEqualTo"><code>levelGreaterThanOrEqualTo</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-timestampGreaterThanOrEqualTo"><code>timestampGreaterThanOrEqualTo</code></a>, <a href="#parameter-timestampLessThanOrEqualTo"><code>timestampLessThanOrEqualTo</code></a></td>
-    <td>Returns console log entries for the specified job in JSON format.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Logs for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs.htm).&lt;br /&gt;</td>
+    <td>Returns console log entries for the specified job in JSON format.<br />For more information, see<br />&#91;Getting Logs for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -177,7 +177,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns console log entries for the specified job in JSON format.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting Logs for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs.htm).&lt;br /&gt;
+Returns console log entries for the specified job in JSON format.<br />For more information, see<br />&#91;Getting Logs for a Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-logs.htm).<br />
 
 ```sql
 SELECT

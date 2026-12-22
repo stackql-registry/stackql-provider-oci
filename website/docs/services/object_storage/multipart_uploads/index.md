@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-Multipart uploads provide efficient and resilient uploads, especially for large objects. Multipart uploads also accommodate&lt;br /&gt;objects that are too large for a single upload operation. With multipart uploads, individual parts of an object can be&lt;br /&gt;uploaded in parallel to reduce the amount of time you spend uploading. Multipart uploads can also minimize the impact&lt;br /&gt;of network failures by letting you retry a failed part upload instead of requiring you to retry an entire object upload.&lt;br /&gt;See &#91;Using Multipart Uploads&#93;(/Content/Object/Tasks/usingmultipartuploads.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Multipart uploads provide efficient and resilient uploads, especially for large objects. Multipart uploads also accommodate<br />objects that are too large for a single upload operation. With multipart uploads, individual parts of an object can be<br />uploaded in parallel to reduce the amount of time you spend uploading. Multipart uploads can also minimize the impact<br />of network failures by letting you retry a failed part upload instead of requiring you to retry an entire object upload.<br />See &#91;Using Multipart Uploads&#93;(/Content/Object/Tasks/usingmultipartuploads.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -106,14 +106,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Lists all of the in-progress multipart uploads for the given bucket in the given Object Storage namespace.&lt;br /&gt;</td>
+    <td>Lists all of the in-progress multipart uploads for the given bucket in the given Object Storage namespace.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-object"><code>object</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-if-none-match"><code>if-none-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-opc-sse-customer-algorithm"><code>opc-sse-customer-algorithm</code></a>, <a href="#parameter-opc-sse-customer-key"><code>opc-sse-customer-key</code></a>, <a href="#parameter-opc-sse-customer-key-sha256"><code>opc-sse-customer-key-sha256</code></a>, <a href="#parameter-opc-sse-kms-key-id"><code>opc-sse-kms-key-id</code></a></td>
-    <td>Starts a new multipart upload to a specific object in the given bucket in the given namespace.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;</td>
+    <td>Starts a new multipart upload to a specific object in the given bucket in the given namespace.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -204,7 +204,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists all of the in-progress multipart uploads for the given bucket in the given Object Storage namespace.&lt;br /&gt;
+Lists all of the in-progress multipart uploads for the given bucket in the given Object Storage namespace.<br />
 
 ```sql
 SELECT
@@ -238,7 +238,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 >
 <TabItem value="create">
 
-Starts a new multipart upload to a specific object in the given bucket in the given namespace.&lt;br /&gt;&lt;br /&gt;See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)&lt;br /&gt;for object naming requirements.&lt;br /&gt;
+Starts a new multipart upload to a specific object in the given bucket in the given namespace.<br /><br />See &#91;Object Names&#93;(/Content/Object/Tasks/managingobjects.htm#namerequirements)<br />for object naming requirements.<br />
 
 ```sql
 INSERT INTO oci.object_storage.multipart_uploads (

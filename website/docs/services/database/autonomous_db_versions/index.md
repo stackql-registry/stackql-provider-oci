@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The supported Autonomous AI Database version.&lt;br /&gt;
+The supported Autonomous AI Database version.<br />
 
 <table>
 <thead>

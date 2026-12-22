@@ -147,7 +147,7 @@ The Database Home.
 </TabItem>
 <TabItem value="list">
 
-A directory where Oracle Database software is installed. A bare metal or Exadata DB system can have multiple Database Homes&lt;br /&gt;and each Database Home can run a different supported version of Oracle Database. A virtual machine DB system can have only one Database Home.&lt;br /&gt;For more information, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm) and &#91;Exadata DB Systems&#93;(/Content/Database/Concepts/exaoverview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an&lt;br /&gt;administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+A directory where Oracle Database software is installed. A bare metal or Exadata DB system can have multiple Database Homes<br />and each Database Home can run a different supported version of Oracle Database. A virtual machine DB system can have only one Database Home.<br />For more information, see &#91;Bare Metal and Virtual Machine DB Systems&#93;(/Content/Database/Concepts/overview.htm) and &#91;Exadata DB Systems&#93;(/Content/Database/Concepts/exaoverview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an<br />administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -280,14 +280,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-dbSystemId"><code>dbSystemId</code></a>, <a href="#parameter-vmClusterId"><code>vmClusterId</code></a>, <a href="#parameter-backupId"><code>backupId</code></a>, <a href="#parameter-dbVersion"><code>dbVersion</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Lists the Database Homes in the specified DB system and compartment. A Database Home is a directory where Oracle Database software is installed.&lt;br /&gt;</td>
+    <td>Lists the Database Homes in the specified DB system and compartment. A Database Home is a directory where Oracle Database software is installed.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new Database Home in the specified database system based on the request parameters you provide. Applies to bare metal DB systems, Exadata systems, and Exadata Cloud@Customer systems.&lt;br /&gt;</td>
+    <td>Creates a new Database Home in the specified database system based on the request parameters you provide. Applies to bare metal DB systems, Exadata systems, and Exadata Cloud@Customer systems.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -301,7 +301,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dbHomeId"><code>dbHomeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-performFinalBackup"><code>performFinalBackup</code></a></td>
-    <td>Deletes a Database Home. Applies to bare metal DB systems, Exadata Cloud Service, and Exadata Cloud@Customer systems.&lt;br /&gt;&lt;br /&gt;Oracle recommends that you use the `performFinalBackup` parameter to back up any data on a bare metal DB system before you delete a Database Home. On an Exadata Cloud@Customer system or an Exadata Cloud Service system, you can delete a Database Home only when there are no databases in it and therefore you cannot use the `performFinalBackup` parameter to back up data.&lt;br /&gt;</td>
+    <td>Deletes a Database Home. Applies to bare metal DB systems, Exadata Cloud Service, and Exadata Cloud@Customer systems.<br /><br />Oracle recommends that you use the `performFinalBackup` parameter to back up any data on a bare metal DB system before you delete a Database Home. On an Exadata Cloud@Customer system or an Exadata Cloud Service system, you can delete a Database Home only when there are no databases in it and therefore you cannot use the `performFinalBackup` parameter to back up data.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -443,7 +443,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the Database Homes in the specified DB system and compartment. A Database Home is a directory where Oracle Database software is installed.&lt;br /&gt;
+Lists the Database Homes in the specified DB system and compartment. A Database Home is a directory where Oracle Database software is installed.<br />
 
 ```sql
 SELECT
@@ -495,7 +495,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="create">
 
-Creates a new Database Home in the specified database system based on the request parameters you provide. Applies to bare metal DB systems, Exadata systems, and Exadata Cloud@Customer systems.&lt;br /&gt;
+Creates a new Database Home in the specified database system based on the request parameters you provide. Applies to bare metal DB systems, Exadata systems, and Exadata Cloud@Customer systems.<br />
 
 ```sql
 INSERT INTO oci.database.db_homes (
@@ -655,7 +655,7 @@ vmClusterId;
 >
 <TabItem value="delete">
 
-Deletes a Database Home. Applies to bare metal DB systems, Exadata Cloud Service, and Exadata Cloud@Customer systems.&lt;br /&gt;&lt;br /&gt;Oracle recommends that you use the `performFinalBackup` parameter to back up any data on a bare metal DB system before you delete a Database Home. On an Exadata Cloud@Customer system or an Exadata Cloud Service system, you can delete a Database Home only when there are no databases in it and therefore you cannot use the `performFinalBackup` parameter to back up data.&lt;br /&gt;
+Deletes a Database Home. Applies to bare metal DB systems, Exadata Cloud Service, and Exadata Cloud@Customer systems.<br /><br />Oracle recommends that you use the `performFinalBackup` parameter to back up any data on a bare metal DB system before you delete a Database Home. On an Exadata Cloud@Customer system or an Exadata Cloud Service system, you can delete a Database Home only when there are no databases in it and therefore you cannot use the `performFinalBackup` parameter to back up data.<br />
 
 ```sql
 DELETE FROM oci.database.db_homes

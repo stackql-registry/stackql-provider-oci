@@ -230,14 +230,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-dbConnectionBundleType"><code>dbConnectionBundleType</code></a>, <a href="#parameter-associatedResourceId"><code>associatedResourceId</code></a></td>
-    <td>Lists all database connection bundles that match the query parameters.&lt;br /&gt;</td>
+    <td>Lists all database connection bundles that match the query parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#download_db_connection_bundle"><CopyableCode code="download_db_connection_bundle" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-dbConnectionBundleId"><code>dbConnectionBundleId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-password"><code>password</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Downloads the specified database connection bundle content.&lt;br /&gt;The bundle is returned as a binary file containing the connection details.&lt;br /&gt;</td>
+    <td>Downloads the specified database connection bundle content.<br />The bundle is returned as a binary file containing the connection details.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -365,7 +365,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists all database connection bundles that match the query parameters.&lt;br /&gt;
+Lists all database connection bundles that match the query parameters.<br />
 
 ```sql
 SELECT
@@ -410,7 +410,7 @@ AND associatedResourceId = '{{ associatedResourceId }}'
 >
 <TabItem value="download_db_connection_bundle">
 
-Downloads the specified database connection bundle content.&lt;br /&gt;The bundle is returned as a binary file containing the connection details.&lt;br /&gt;
+Downloads the specified database connection bundle content.<br />The bundle is returned as a binary file containing the connection details.<br />
 
 ```sql
 EXEC oci.database.db_connection_bundles.download_db_connection_bundle 

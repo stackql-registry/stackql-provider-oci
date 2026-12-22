@@ -81,14 +81,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the set of CPE configuration answers for the tunnel, which the customer provided in&lt;br /&gt;&#91;UpdateTunnelCpeDeviceConfig&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/UpdateTunnelCpeDeviceConfig).&lt;br /&gt;To get the full set of content for the tunnel (any answers merged with the template of other&lt;br /&gt;information specific to the CPE device type), use&lt;br /&gt;&#91;GetTunnelCpeDeviceConfigContent&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/GetTunnelCpeDeviceConfigContent).&lt;br /&gt;</td>
+    <td>Gets the set of CPE configuration answers for the tunnel, which the customer provided in<br />&#91;UpdateTunnelCpeDeviceConfig&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/UpdateTunnelCpeDeviceConfig).<br />To get the full set of content for the tunnel (any answers merged with the template of other<br />information specific to the CPE device type), use<br />&#91;GetTunnelCpeDeviceConfigContent&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/GetTunnelCpeDeviceConfigContent).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates or updates the set of CPE configuration answers for the specified tunnel.&lt;br /&gt;The answers correlate to the questions that are specific to the CPE device type (see the&lt;br /&gt;`parameters` attribute of &#91;CpeDeviceShapeDetail&#93;(#/en/iaas/latest/CpeDeviceShapeDetail/)).&lt;br /&gt;</td>
+    <td>Creates or updates the set of CPE configuration answers for the specified tunnel.<br />The answers correlate to the questions that are specific to the CPE device type (see the<br />`parameters` attribute of &#91;CpeDeviceShapeDetail&#93;(#/en/iaas/latest/CpeDeviceShapeDetail/)).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -149,7 +149,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the set of CPE configuration answers for the tunnel, which the customer provided in&lt;br /&gt;&#91;UpdateTunnelCpeDeviceConfig&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/UpdateTunnelCpeDeviceConfig).&lt;br /&gt;To get the full set of content for the tunnel (any answers merged with the template of other&lt;br /&gt;information specific to the CPE device type), use&lt;br /&gt;&#91;GetTunnelCpeDeviceConfigContent&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/GetTunnelCpeDeviceConfigContent).&lt;br /&gt;
+Gets the set of CPE configuration answers for the tunnel, which the customer provided in<br />&#91;UpdateTunnelCpeDeviceConfig&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/UpdateTunnelCpeDeviceConfig).<br />To get the full set of content for the tunnel (any answers merged with the template of other<br />information specific to the CPE device type), use<br />&#91;GetTunnelCpeDeviceConfigContent&#93;(#/en/iaas/latest/TunnelCpeDeviceConfig/GetTunnelCpeDeviceConfigContent).<br />
 
 ```sql
 SELECT
@@ -175,7 +175,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="replace">
 
-Creates or updates the set of CPE configuration answers for the specified tunnel.&lt;br /&gt;The answers correlate to the questions that are specific to the CPE device type (see the&lt;br /&gt;`parameters` attribute of &#91;CpeDeviceShapeDetail&#93;(#/en/iaas/latest/CpeDeviceShapeDetail/)).&lt;br /&gt;
+Creates or updates the set of CPE configuration answers for the specified tunnel.<br />The answers correlate to the questions that are specific to the CPE device type (see the<br />`parameters` attribute of &#91;CpeDeviceShapeDetail&#93;(#/en/iaas/latest/CpeDeviceShapeDetail/)).<br />
 
 ```sql
 REPLACE oci.network.tunnel_cpe_device_configs

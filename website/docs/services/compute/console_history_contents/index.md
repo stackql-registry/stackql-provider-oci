@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-instanceConsoleHistoryId"><code>instanceConsoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-offset"><code>offset</code></a>, <a href="#parameter-length"><code>length</code></a></td>
-    <td>Gets the actual console history data (not the metadata).&lt;br /&gt;See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)&lt;br /&gt;for details about using the console history operations.&lt;br /&gt;</td>
+    <td>Gets the actual console history data (not the metadata).<br />See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)<br />for details about using the console history operations.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the actual console history data (not the metadata).&lt;br /&gt;See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)&lt;br /&gt;for details about using the console history operations.&lt;br /&gt;
+Gets the actual console history data (not the metadata).<br />See &#91;CaptureConsoleHistory&#93;(#/en/iaas/latest/ConsoleHistory/CaptureConsoleHistory)<br />for details about using the console history operations.<br />
 
 ```sql
 SELECT

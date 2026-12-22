@@ -81,14 +81,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-None-Match"><code>If-None-Match</code></a>, <a href="#parameter-If-Modified-Since"><code>If-Modified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-zoneVersion"><code>zoneVersion</code></a>, <a href="#parameter-domain"><code>domain</code></a>, <a href="#parameter-domainContains"><code>domainContains</code></a>, <a href="#parameter-rtype"><code>rtype</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a></td>
-    <td>Gets all records in the specified zone.&lt;br /&gt;&lt;br /&gt;The results are sorted by `domain` in alphabetical order by default. For more information about records,&lt;br /&gt;see &#91;Resource Record (RR) TYPEs&#93;(https:​//www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4).&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter&lt;br /&gt;then the viewId query parameter is required.&lt;br /&gt;</td>
+    <td>Gets all records in the specified zone.<br /><br />The results are sorted by `domain` in alphabetical order by default. For more information about records,<br />see &#91;Resource Record (RR) TYPEs&#93;(https:​//www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4).<br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter<br />then the viewId query parameter is required.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-zoneNameOrId"><code>zoneNameOrId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-If-Match"><code>If-Match</code></a>, <a href="#parameter-If-Unmodified-Since"><code>If-Unmodified-Since</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-viewId"><code>viewId</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Replaces records in the specified zone with the records specified in the request body.&lt;br /&gt;&lt;br /&gt;If a specified record does not exist, it will be created. If the record exists, then it will be updated&lt;br /&gt;to represent the record in the body of the request. If a record in the zone does not exist in the&lt;br /&gt;request body, the record will be removed from the zone. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;</td>
+    <td>Replaces records in the specified zone with the records specified in the request body.<br /><br />If a specified record does not exist, it will be created. If the record exists, then it will be updated<br />to represent the record in the body of the request. If a record in the zone does not exist in the<br />request body, the record will be removed from the zone. When the zone name is provided as a path<br />parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -209,7 +209,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets all records in the specified zone.&lt;br /&gt;&lt;br /&gt;The results are sorted by `domain` in alphabetical order by default. For more information about records,&lt;br /&gt;see &#91;Resource Record (RR) TYPEs&#93;(https:​//www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4).&lt;br /&gt;When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter&lt;br /&gt;then the viewId query parameter is required.&lt;br /&gt;
+Gets all records in the specified zone.<br /><br />The results are sorted by `domain` in alphabetical order by default. For more information about records,<br />see &#91;Resource Record (RR) TYPEs&#93;(https:​//www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4).<br />When the zone name is provided as a path parameter and `PRIVATE` is used for the scope query parameter<br />then the viewId query parameter is required.<br />
 
 ```sql
 SELECT
@@ -247,7 +247,7 @@ AND viewId = '{{ viewId }}'
 >
 <TabItem value="replace">
 
-Replaces records in the specified zone with the records specified in the request body.&lt;br /&gt;&lt;br /&gt;If a specified record does not exist, it will be created. If the record exists, then it will be updated&lt;br /&gt;to represent the record in the body of the request. If a record in the zone does not exist in the&lt;br /&gt;request body, the record will be removed from the zone. When the zone name is provided as a path&lt;br /&gt;parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is&lt;br /&gt;required.&lt;br /&gt;
+Replaces records in the specified zone with the records specified in the request body.<br /><br />If a specified record does not exist, it will be created. If the record exists, then it will be updated<br />to represent the record in the body of the request. If a record in the zone does not exist in the<br />request body, the record will be removed from the zone. When the zone name is provided as a path<br />parameter and `PRIVATE` is used for the scope query parameter then the viewId query parameter is<br />required.<br />
 
 ```sql
 REPLACE oci.dns.zone_records

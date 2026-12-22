@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-alarmId"><code>alarmId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-alarmHistorytype"><code>alarmHistorytype</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-timestampGreaterThanOrEqualTo"><code>timestampGreaterThanOrEqualTo</code></a>, <a href="#parameter-timestampLessThan"><code>timestampLessThan</code></a></td>
-    <td>Get the history of the specified alarm.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting History of an Alarm&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-history.htm).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;</td>
+    <td>Get the history of the specified alarm.<br />For more information, see<br />&#91;Getting History of an Alarm&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-history.htm).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -162,7 +162,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get the history of the specified alarm.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting History of an Alarm&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-history.htm).&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;
+Get the history of the specified alarm.<br />For more information, see<br />&#91;Getting History of an Alarm&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-history.htm).<br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br />
 
 ```sql
 SELECT

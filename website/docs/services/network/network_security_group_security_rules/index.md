@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A security rule is one of the items in a &#91;NetworkSecurityGroup&#93;(#/en/iaas/latest/NetworkSecurityGroup/).&lt;br /&gt;It is a virtual firewall rule for the VNICs in the network security group. A rule can be for&lt;br /&gt;either inbound (`direction`= INGRESS) or outbound (`direction`= EGRESS) IP packets.&lt;br /&gt;
+A security rule is one of the items in a &#91;NetworkSecurityGroup&#93;(#/en/iaas/latest/NetworkSecurityGroup/).<br />It is a virtual firewall rule for the VNICs in the network security group. A rule can be for<br />either inbound (`direction`= INGRESS) or outbound (`direction`= EGRESS) IP packets.<br />
 
 <table>
 <thead>
@@ -146,14 +146,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-direction"><code>direction</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the security rules in the specified network security group.&lt;br /&gt;</td>
+    <td>Lists the security rules in the specified network security group.<br /></td>
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Updates one or more security rules in the specified network security group.&lt;br /&gt;</td>
+    <td>Updates one or more security rules in the specified network security group.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -219,7 +219,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the security rules in the specified network security group.&lt;br /&gt;
+Lists the security rules in the specified network security group.<br />
 
 ```sql
 SELECT
@@ -261,7 +261,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="update">
 
-Updates one or more security rules in the specified network security group.&lt;br /&gt;
+Updates one or more security rules in the specified network security group.<br />
 
 ```sql
 UPDATE oci.network.network_security_group_security_rules

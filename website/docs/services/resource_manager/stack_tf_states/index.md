@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-stackId"><code>stackId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the Terraform state for the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Stack State File&#93;(/iaas/Content/ResourceManager/Tasks/get-stack-tf-state.htm).&lt;br /&gt;</td>
+    <td>Returns the Terraform state for the specified stack.<br />For more information, see<br />&#91;Getting a Stack State File&#93;(/iaas/Content/ResourceManager/Tasks/get-stack-tf-state.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -122,7 +122,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the Terraform state for the specified stack.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Stack State File&#93;(/iaas/Content/ResourceManager/Tasks/get-stack-tf-state.htm).&lt;br /&gt;
+Returns the Terraform state for the specified stack.<br />For more information, see<br />&#91;Getting a Stack State File&#93;(/iaas/Content/ResourceManager/Tasks/get-stack-tf-state.htm).<br />
 
 ```sql
 SELECT

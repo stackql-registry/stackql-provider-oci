@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-objectName"><code>objectName</code></a>, <a href="#parameter-storageTier"><code>storageTier</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Changes the storage tier of the object specified by the objectName parameter.&lt;br /&gt;</td>
+    <td>Changes the storage tier of the object specified by the objectName parameter.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -106,7 +106,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="update">
 
-Changes the storage tier of the object specified by the objectName parameter.&lt;br /&gt;
+Changes the storage tier of the object specified by the objectName parameter.<br />
 
 ```sql
 UPDATE oci.object_storage.object_storage_tiers

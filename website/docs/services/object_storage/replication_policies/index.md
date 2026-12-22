@@ -173,28 +173,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-replicationId"><code>replicationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Get the replication policy.&lt;br /&gt;</td>
+    <td>Get the replication policy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>List the replication policies associated with a bucket.&lt;br /&gt;</td>
+    <td>List the replication policies associated with a bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-destinationRegionName"><code>destinationRegionName</code></a>, <a href="#parameter-destinationBucketName"><code>destinationBucketName</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Creates a replication policy for the specified bucket.&lt;br /&gt;</td>
+    <td>Creates a replication policy for the specified bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-replicationId"><code>replicationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Deletes the replication policy associated with the source bucket.&lt;br /&gt;</td>
+    <td>Deletes the replication policy associated with the source bucket.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -261,7 +261,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get the replication policy.&lt;br /&gt;
+Get the replication policy.<br />
 
 ```sql
 SELECT
@@ -284,7 +284,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-List the replication policies associated with a bucket.&lt;br /&gt;
+List the replication policies associated with a bucket.<br />
 
 ```sql
 SELECT
@@ -320,7 +320,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="create">
 
-Creates a replication policy for the specified bucket.&lt;br /&gt;
+Creates a replication policy for the specified bucket.<br />
 
 ```sql
 INSERT INTO oci.object_storage.replication_policies (
@@ -399,7 +399,7 @@ timeLastSync
 >
 <TabItem value="delete">
 
-Deletes the replication policy associated with the source bucket.&lt;br /&gt;
+Deletes the replication policy associated with the source bucket.<br />
 
 ```sql
 DELETE FROM oci.object_storage.replication_policies

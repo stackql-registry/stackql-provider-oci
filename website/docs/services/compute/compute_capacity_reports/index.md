@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-shapeAvailabilities"><code>shapeAvailabilities</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Generates a report of the host capacity within an availability domain that is available for you&lt;br /&gt;to create compute instances. Host capacity is the physical infrastructure that resources such as compute&lt;br /&gt;instances run on.&lt;br /&gt;&lt;br /&gt;Use the capacity report to determine whether sufficient capacity is available for a shape before&lt;br /&gt;you create an instance or change the shape of an instance.&lt;br /&gt;</td>
+    <td>Generates a report of the host capacity within an availability domain that is available for you<br />to create compute instances. Host capacity is the physical infrastructure that resources such as compute<br />instances run on.<br /><br />Use the capacity report to determine whether sufficient capacity is available for a shape before<br />you create an instance or change the shape of an instance.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -102,7 +102,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="create">
 
-Generates a report of the host capacity within an availability domain that is available for you&lt;br /&gt;to create compute instances. Host capacity is the physical infrastructure that resources such as compute&lt;br /&gt;instances run on.&lt;br /&gt;&lt;br /&gt;Use the capacity report to determine whether sufficient capacity is available for a shape before&lt;br /&gt;you create an instance or change the shape of an instance.&lt;br /&gt;
+Generates a report of the host capacity within an availability domain that is available for you<br />to create compute instances. Host capacity is the physical infrastructure that resources such as compute<br />instances run on.<br /><br />Use the capacity report to determine whether sufficient capacity is available for a shape before<br />you create an instance or change the shape of an instance.<br />
 
 ```sql
 INSERT INTO oci.compute.compute_capacity_reports (

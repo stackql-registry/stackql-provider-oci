@@ -55,35 +55,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update an existing Data Guard member. A Data Guard member represents the replication relationship between the&lt;br /&gt;specified database and a standby database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).&lt;br /&gt;</td>
+    <td>Update an existing Data Guard member. A Data Guard member represents the replication relationship between the<br />specified database and a standby database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#convert_to_standalone"><CopyableCode code="convert_to_standalone" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Disassociate the standby database identified by the `databaseId` parameter from existing Data Guard group. &lt;br /&gt;&lt;br /&gt;Convert the standby to a standalone database.        &lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;</td>
+    <td>Disassociate the standby database identified by the `databaseId` parameter from existing Data Guard group. <br /><br />Convert the standby to a standalone database.        <br /><br />This operation should be performed on respective standby database.<br /></td>
 </tr>
 <tr>
     <td><a href="#failover_data_guard"><CopyableCode code="failover_data_guard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs a failover to transition the standby database identified by the `databaseId` path parameter into the&lt;br /&gt;primary role after the existing primary database fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover might result in data loss depending on the protection mode in effect at the time of the primary&lt;br /&gt;database failure.&lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;</td>
+    <td>Performs a failover to transition the standby database identified by the `databaseId` path parameter into the<br />primary role after the existing primary database fails or becomes unreachable.<br /><br />A failover might result in data loss depending on the protection mode in effect at the time of the primary<br />database failure.<br /><br />This operation should be performed on respective standby database.<br /></td>
 </tr>
 <tr>
     <td><a href="#reinstate_data_guard"><CopyableCode code="reinstate_data_guard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a>, <a href="#parameter-sourceDatabaseId"><code>sourceDatabaseId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.        &lt;br /&gt;&lt;br /&gt;This operation should be performed on disabled standby database.&lt;br /&gt;</td>
+    <td>Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.        <br /><br />This operation should be performed on disabled standby database.<br /></td>
 </tr>
 <tr>
     <td><a href="#switch_over_data_guard"><CopyableCode code="switch_over_data_guard" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-databaseAdminPassword"><code>databaseAdminPassword</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Performs a switchover to transition primary database of this Data Guard association into a standby role. The&lt;br /&gt;standby database associated with the `dataGuardAssociationId` assumes the primary database role.&lt;br /&gt;&lt;br /&gt;A switchover guarantees no data loss.&lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;</td>
+    <td>Performs a switchover to transition primary database of this Data Guard association into a standby role. The<br />standby database associated with the `dataGuardAssociationId` assumes the primary database role.<br /><br />A switchover guarantees no data loss.<br /><br />This operation should be performed on respective standby database.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="update">
 
-Update an existing Data Guard member. A Data Guard member represents the replication relationship between the&lt;br /&gt;specified database and a standby database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).&lt;br /&gt;
+Update an existing Data Guard member. A Data Guard member represents the replication relationship between the<br />specified database and a standby database. For more information, see &#91;Using Oracle Data Guard&#93;(/Content/Database/Tasks/usingdataguard.htm).<br />
 
 ```sql
 UPDATE oci.database.data_guards
@@ -208,7 +208,7 @@ vmClusterId;
 >
 <TabItem value="convert_to_standalone">
 
-Disassociate the standby database identified by the `databaseId` parameter from existing Data Guard group. &lt;br /&gt;&lt;br /&gt;Convert the standby to a standalone database.        &lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;
+Disassociate the standby database identified by the `databaseId` parameter from existing Data Guard group. <br /><br />Convert the standby to a standalone database.        <br /><br />This operation should be performed on respective standby database.<br />
 
 ```sql
 EXEC oci.database.data_guards.convert_to_standalone 
@@ -226,7 +226,7 @@ EXEC oci.database.data_guards.convert_to_standalone
 </TabItem>
 <TabItem value="failover_data_guard">
 
-Performs a failover to transition the standby database identified by the `databaseId` path parameter into the&lt;br /&gt;primary role after the existing primary database fails or becomes unreachable.&lt;br /&gt;&lt;br /&gt;A failover might result in data loss depending on the protection mode in effect at the time of the primary&lt;br /&gt;database failure.&lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;
+Performs a failover to transition the standby database identified by the `databaseId` path parameter into the<br />primary role after the existing primary database fails or becomes unreachable.<br /><br />A failover might result in data loss depending on the protection mode in effect at the time of the primary<br />database failure.<br /><br />This operation should be performed on respective standby database.<br />
 
 ```sql
 EXEC oci.database.data_guards.failover_data_guard 
@@ -244,7 +244,7 @@ EXEC oci.database.data_guards.failover_data_guard
 </TabItem>
 <TabItem value="reinstate_data_guard">
 
-Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.        &lt;br /&gt;&lt;br /&gt;This operation should be performed on disabled standby database.&lt;br /&gt;
+Reinstates the database identified by the `databaseId` parameter into the standby role in a Data Guard association.        <br /><br />This operation should be performed on disabled standby database.<br />
 
 ```sql
 EXEC oci.database.data_guards.reinstate_data_guard 
@@ -263,7 +263,7 @@ EXEC oci.database.data_guards.reinstate_data_guard
 </TabItem>
 <TabItem value="switch_over_data_guard">
 
-Performs a switchover to transition primary database of this Data Guard association into a standby role. The&lt;br /&gt;standby database associated with the `dataGuardAssociationId` assumes the primary database role.&lt;br /&gt;&lt;br /&gt;A switchover guarantees no data loss.&lt;br /&gt;&lt;br /&gt;This operation should be performed on respective standby database.&lt;br /&gt;
+Performs a switchover to transition primary database of this Data Guard association into a standby role. The<br />standby database associated with the `dataGuardAssociationId` assumes the primary database role.<br /><br />A switchover guarantees no data loss.<br /><br />This operation should be performed on respective standby database.<br />
 
 ```sql
 EXEC oci.database.data_guards.switch_over_data_guard 

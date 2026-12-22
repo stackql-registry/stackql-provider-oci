@@ -183,35 +183,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-consoleHistoryId"><code>consoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets information about the specified database node console history.&lt;br /&gt;</td>
+    <td>Gets information about the specified database node console history.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>Lists the console histories for the specified database node.&lt;br /&gt;</td>
+    <td>Lists the console histories for the specified database node.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Captures the most recent serial console data (up to a megabyte) for the specified database node.&lt;br /&gt;</td>
+    <td>Captures the most recent serial console data (up to a megabyte) for the specified database node.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-consoleHistoryId"><code>consoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified database node console history.&lt;br /&gt;</td>
+    <td>Updates the specified database node console history.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dbNodeId"><code>dbNodeId</code></a>, <a href="#parameter-consoleHistoryId"><code>consoleHistoryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified database node console history.&lt;br /&gt;</td>
+    <td>Deletes the specified database node console history.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -303,7 +303,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets information about the specified database node console history.&lt;br /&gt;
+Gets information about the specified database node console history.<br />
 
 ```sql
 SELECT
@@ -326,7 +326,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the console histories for the specified database node.&lt;br /&gt;
+Lists the console histories for the specified database node.<br />
 
 ```sql
 SELECT
@@ -366,7 +366,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="create">
 
-Captures the most recent serial console data (up to a megabyte) for the specified database node.&lt;br /&gt;
+Captures the most recent serial console data (up to a megabyte) for the specified database node.<br />
 
 ```sql
 INSERT INTO oci.database.console_histories (
@@ -449,7 +449,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified database node console history.&lt;br /&gt;
+Updates the specified database node console history.<br />
 
 ```sql
 REPLACE oci.database.console_histories
@@ -488,7 +488,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified database node console history.&lt;br /&gt;
+Deletes the specified database node console history.<br />
 
 ```sql
 DELETE FROM oci.database.console_histories

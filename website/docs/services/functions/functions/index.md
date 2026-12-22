@@ -167,7 +167,7 @@ Succesfully retrieved function.
 </TabItem>
 <TabItem value="list">
 
-Summary of a function.&lt;br /&gt;
+Summary of a function.<br />
 
 <table>
 <thead>

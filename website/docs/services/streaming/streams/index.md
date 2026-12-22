@@ -208,35 +208,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-streamPoolId"><code>streamPoolId</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the streams in the given compartment id.&lt;br /&gt;If the compartment id is specified, it will list streams in the compartment, regardless of their stream pool.&lt;br /&gt;If the stream pool id is specified, the action will be scoped to that stream pool.&lt;br /&gt;The compartment id and stream pool id cannot be specified at the same time.&lt;br /&gt;</td>
+    <td>Lists the streams in the given compartment id.<br />If the compartment id is specified, it will list streams in the compartment, regardless of their stream pool.<br />If the stream pool id is specified, the action will be scoped to that stream pool.<br />The compartment id and stream pool id cannot be specified at the same time.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-partitions"><code>partitions</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Starts the provisioning of a new stream.&lt;br /&gt;The stream will be created in the given compartment id or stream pool id, depending on which parameter is specified.&lt;br /&gt;Compartment id and stream pool id cannot be specified at the same time.&lt;br /&gt;To track the progress of the provisioning, you can periodically call &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream).&lt;br /&gt;In the response, the `lifecycleState` parameter of the &#91;Stream&#93;(#/en/streaming/20180418/Stream/) object tells you its current state.&lt;br /&gt;</td>
+    <td>Starts the provisioning of a new stream.<br />The stream will be created in the given compartment id or stream pool id, depending on which parameter is specified.<br />Compartment id and stream pool id cannot be specified at the same time.<br />To track the progress of the provisioning, you can periodically call &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream).<br />In the response, the `lifecycleState` parameter of the &#91;Stream&#93;(#/en/streaming/20180418/Stream/) object tells you its current state.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the stream. Only specified values will be updated.&lt;br /&gt;</td>
+    <td>Updates the stream. Only specified values will be updated.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes a stream and its content. Stream contents are deleted immediately. The service retains records of the stream itself for 90 days after deletion.&lt;br /&gt;The `lifecycleState` parameter of the `Stream` object changes to `DELETING` and the stream becomes inaccessible for read or write operations.&lt;br /&gt;To verify that a stream has been deleted, make a &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream) request. If the call returns the stream's&lt;br /&gt;lifecycle state as `DELETED`, then the stream has been deleted. If the call returns a "404 Not Found" error, that means all records of the&lt;br /&gt;stream have been deleted.&lt;br /&gt;</td>
+    <td>Deletes a stream and its content. Stream contents are deleted immediately. The service retains records of the stream itself for 90 days after deletion.<br />The `lifecycleState` parameter of the `Stream` object changes to `DELETING` and the stream becomes inaccessible for read or write operations.<br />To verify that a stream has been deleted, make a &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream) request. If the call returns the stream's<br />lifecycle state as `DELETED`, then the stream has been deleted. If the call returns a "404 Not Found" error, that means all records of the<br />stream have been deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-streamId"><code>streamId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a resource into a different compartment.&lt;br /&gt;When provided, If-Match is checked against ETag values of the resource.&lt;br /&gt;The stream will also be moved into the default stream pool in the destination compartment.&lt;br /&gt;</td>
+    <td>Moves a resource into a different compartment.<br />When provided, If-Match is checked against ETag values of the resource.<br />The stream will also be moved into the default stream pool in the destination compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -358,7 +358,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the streams in the given compartment id.&lt;br /&gt;If the compartment id is specified, it will list streams in the compartment, regardless of their stream pool.&lt;br /&gt;If the stream pool id is specified, the action will be scoped to that stream pool.&lt;br /&gt;The compartment id and stream pool id cannot be specified at the same time.&lt;br /&gt;
+Lists the streams in the given compartment id.<br />If the compartment id is specified, it will list streams in the compartment, regardless of their stream pool.<br />If the stream pool id is specified, the action will be scoped to that stream pool.<br />The compartment id and stream pool id cannot be specified at the same time.<br />
 
 ```sql
 SELECT
@@ -401,7 +401,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Starts the provisioning of a new stream.&lt;br /&gt;The stream will be created in the given compartment id or stream pool id, depending on which parameter is specified.&lt;br /&gt;Compartment id and stream pool id cannot be specified at the same time.&lt;br /&gt;To track the progress of the provisioning, you can periodically call &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream).&lt;br /&gt;In the response, the `lifecycleState` parameter of the &#91;Stream&#93;(#/en/streaming/20180418/Stream/) object tells you its current state.&lt;br /&gt;
+Starts the provisioning of a new stream.<br />The stream will be created in the given compartment id or stream pool id, depending on which parameter is specified.<br />Compartment id and stream pool id cannot be specified at the same time.<br />To track the progress of the provisioning, you can periodically call &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream).<br />In the response, the `lifecycleState` parameter of the &#91;Stream&#93;(#/en/streaming/20180418/Stream/) object tells you its current state.<br />
 
 ```sql
 INSERT INTO oci.streaming.streams (
@@ -502,7 +502,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the stream. Only specified values will be updated.&lt;br /&gt;
+Updates the stream. Only specified values will be updated.<br />
 
 ```sql
 REPLACE oci.streaming.streams
@@ -543,7 +543,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes a stream and its content. Stream contents are deleted immediately. The service retains records of the stream itself for 90 days after deletion.&lt;br /&gt;The `lifecycleState` parameter of the `Stream` object changes to `DELETING` and the stream becomes inaccessible for read or write operations.&lt;br /&gt;To verify that a stream has been deleted, make a &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream) request. If the call returns the stream's&lt;br /&gt;lifecycle state as `DELETED`, then the stream has been deleted. If the call returns a "404 Not Found" error, that means all records of the&lt;br /&gt;stream have been deleted.&lt;br /&gt;
+Deletes a stream and its content. Stream contents are deleted immediately. The service retains records of the stream itself for 90 days after deletion.<br />The `lifecycleState` parameter of the `Stream` object changes to `DELETING` and the stream becomes inaccessible for read or write operations.<br />To verify that a stream has been deleted, make a &#91;GetStream&#93;(#/en/streaming/20180418/Stream/GetStream) request. If the call returns the stream's<br />lifecycle state as `DELETED`, then the stream has been deleted. If the call returns a "404 Not Found" error, that means all records of the<br />stream have been deleted.<br />
 
 ```sql
 DELETE FROM oci.streaming.streams
@@ -567,7 +567,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a resource into a different compartment.&lt;br /&gt;When provided, If-Match is checked against ETag values of the resource.&lt;br /&gt;The stream will also be moved into the default stream pool in the destination compartment.&lt;br /&gt;
+Moves a resource into a different compartment.<br />When provided, If-Match is checked against ETag values of the resource.<br />The stream will also be moved into the default stream pool in the destination compartment.<br />
 
 ```sql
 EXEC oci.streaming.streams.change_compartment 

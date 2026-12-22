@@ -107,7 +107,7 @@ The tag default was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Summary information for the specified tag default.&lt;br /&gt;
+Summary information for the specified tag default.<br />
 
 <table>
 <thead>
@@ -193,56 +193,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Retrieves the specified tag default.&lt;br /&gt;</td>
+    <td>Retrieves the specified tag default.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-tagDefinitionId"><code>tagDefinitionId</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the tag defaults for tag definitions in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the tag defaults for tag definitions in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-tagDefinitionId"><code>tagDefinitionId</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new tag default in the specified compartment for the specified tag definition.&lt;br /&gt;&lt;br /&gt;If you specify that a value is required, a value is set during resource creation (either by&lt;br /&gt;the user creating the resource or another tag defualt). If no value is set, resource creation&lt;br /&gt;is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;</td>
+    <td>Creates a new tag default in the specified compartment for the specified tag definition.<br /><br />If you specify that a value is required, a value is set during resource creation (either by<br />the user creating the resource or another tag defualt). If no value is set, resource creation<br />is blocked.<br /><br />* If the `isRequired` flag is set to "true", the value is set during resource creation.<br />* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td><a href="#parameter-isLockOverride"><code>isLockOverride</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified tag default. If you specify that a value is required, a value is set&lt;br /&gt;during resource creation (either by the user creating the resource or another tag defualt).&lt;br /&gt;If no value is set, resource creation is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;</td>
+    <td>Updates the specified tag default. If you specify that a value is required, a value is set<br />during resource creation (either by the user creating the resource or another tag defualt).<br />If no value is set, resource creation is blocked.<br /><br />* If the `isRequired` flag is set to "true", the value is set during resource creation.<br />* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isLockOverride"><code>isLockOverride</code></a></td>
-    <td>Deletes the the specified tag default.&lt;br /&gt;</td>
+    <td>Deletes the the specified tag default.<br /></td>
 </tr>
 <tr>
     <td><a href="#assemble_effective_tag_set"><CopyableCode code="assemble_effective_tag_set" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Assembles tag defaults in the specified compartment and any parent compartments to determine&lt;br /&gt;the tags to apply. Tag defaults from parent compartments do not override tag defaults&lt;br /&gt;referencing the same tag in a compartment lower down the hierarchy. This set of tag defaults&lt;br /&gt;includes all tag defaults from the current compartment back to the root compartment.&lt;br /&gt;</td>
+    <td>Assembles tag defaults in the specified compartment and any parent compartments to determine<br />the tags to apply. Tag defaults from parent compartments do not override tag defaults<br />referencing the same tag in a compartment lower down the hierarchy. This set of tag defaults<br />includes all tag defaults from the current compartment back to the root compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_tag_default_lock"><CopyableCode code="add_tag_default_lock" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Add a resource lock to a tag default.&lt;br /&gt;</td>
+    <td>Add a resource lock to a tag default.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_tag_default_lock"><CopyableCode code="remove_tag_default_lock" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-tagDefaultId"><code>tagDefaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Remove a resource lock from a tag default.&lt;br /&gt;</td>
+    <td>Remove a resource lock from a tag default.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -339,7 +339,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves the specified tag default.&lt;br /&gt;
+Retrieves the specified tag default.<br />
 
 ```sql
 SELECT
@@ -361,7 +361,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the tag defaults for tag definitions in the specified compartment.&lt;br /&gt;
+Lists the tag defaults for tag definitions in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -400,7 +400,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new tag default in the specified compartment for the specified tag definition.&lt;br /&gt;&lt;br /&gt;If you specify that a value is required, a value is set during resource creation (either by&lt;br /&gt;the user creating the resource or another tag defualt). If no value is set, resource creation&lt;br /&gt;is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;
+Creates a new tag default in the specified compartment for the specified tag definition.<br /><br />If you specify that a value is required, a value is set during resource creation (either by<br />the user creating the resource or another tag defualt). If no value is set, resource creation<br />is blocked.<br /><br />* If the `isRequired` flag is set to "true", the value is set during resource creation.<br />* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.<br />
 
 ```sql
 INSERT INTO oci.identity.tag_defaults (
@@ -496,7 +496,7 @@ value
 >
 <TabItem value="replace">
 
-Updates the specified tag default. If you specify that a value is required, a value is set&lt;br /&gt;during resource creation (either by the user creating the resource or another tag defualt).&lt;br /&gt;If no value is set, resource creation is blocked.&lt;br /&gt;&lt;br /&gt;* If the `isRequired` flag is set to "true", the value is set during resource creation.&lt;br /&gt;* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.&lt;br /&gt;
+Updates the specified tag default. If you specify that a value is required, a value is set<br />during resource creation (either by the user creating the resource or another tag defualt).<br />If no value is set, resource creation is blocked.<br /><br />* If the `isRequired` flag is set to "true", the value is set during resource creation.<br />* If the `isRequired` flag is set to "false", the value you enter is set during resource creation.<br />
 
 ```sql
 REPLACE oci.identity.tag_defaults
@@ -536,7 +536,7 @@ value;
 >
 <TabItem value="delete">
 
-Deletes the the specified tag default.&lt;br /&gt;
+Deletes the the specified tag default.<br />
 
 ```sql
 DELETE FROM oci.identity.tag_defaults
@@ -563,7 +563,7 @@ AND isLockOverride = '{{ isLockOverride }}'
 >
 <TabItem value="assemble_effective_tag_set">
 
-Assembles tag defaults in the specified compartment and any parent compartments to determine&lt;br /&gt;the tags to apply. Tag defaults from parent compartments do not override tag defaults&lt;br /&gt;referencing the same tag in a compartment lower down the hierarchy. This set of tag defaults&lt;br /&gt;includes all tag defaults from the current compartment back to the root compartment.&lt;br /&gt;
+Assembles tag defaults in the specified compartment and any parent compartments to determine<br />the tags to apply. Tag defaults from parent compartments do not override tag defaults<br />referencing the same tag in a compartment lower down the hierarchy. This set of tag defaults<br />includes all tag defaults from the current compartment back to the root compartment.<br />
 
 ```sql
 EXEC oci.identity.tag_defaults.assemble_effective_tag_set 
@@ -575,7 +575,7 @@ EXEC oci.identity.tag_defaults.assemble_effective_tag_set
 </TabItem>
 <TabItem value="add_tag_default_lock">
 
-Add a resource lock to a tag default.&lt;br /&gt;
+Add a resource lock to a tag default.<br />
 
 ```sql
 EXEC oci.identity.tag_defaults.add_tag_default_lock 
@@ -595,7 +595,7 @@ EXEC oci.identity.tag_defaults.add_tag_default_lock
 </TabItem>
 <TabItem value="remove_tag_default_lock">
 
-Remove a resource lock from a tag default.&lt;br /&gt;
+Remove a resource lock from a tag default.<br />
 
 ```sql
 EXEC oci.identity.tag_defaults.remove_tag_default_lock 

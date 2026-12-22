@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the redundancy status for the specified DRG. For more information, see&lt;br /&gt;&#91;Redundancy Remedies&#93;(/iaas/Content/Network/Troubleshoot/drgredundancy.htm).&lt;br /&gt;</td>
+    <td>Gets the redundancy status for the specified DRG. For more information, see<br />&#91;Redundancy Remedies&#93;(/iaas/Content/Network/Troubleshoot/drgredundancy.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the redundancy status for the specified DRG. For more information, see&lt;br /&gt;&#91;Redundancy Remedies&#93;(/iaas/Content/Network/Troubleshoot/drgredundancy.htm).&lt;br /&gt;
+Gets the redundancy status for the specified DRG. For more information, see<br />&#91;Redundancy Remedies&#93;(/iaas/Content/Network/Troubleshoot/drgredundancy.htm).<br />
 
 ```sql
 SELECT

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-List of object version summaries, including optional prefixes and, in a truncated response, the `opc-next-page` to&lt;br /&gt;start the next page of results.&lt;br /&gt;
+List of object version summaries, including optional prefixes and, in a truncated response, the `opc-next-page` to<br />start the next page of results.<br />
 
 <table>
 <thead>
@@ -126,7 +126,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-prefix"><code>prefix</code></a>, <a href="#parameter-start"><code>start</code></a>, <a href="#parameter-end"><code>end</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-delimiter"><code>delimiter</code></a>, <a href="#parameter-fields"><code>fields</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a>, <a href="#parameter-startAfter"><code>startAfter</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the object versions in a bucket.&lt;br /&gt;&lt;br /&gt;ListObjectVersions returns an ObjectVersionCollection containing at most 1000 object versions. To paginate through&lt;br /&gt;more object versions, use the returned `opc-next-page` value with the `page` request parameter.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;</td>
+    <td>Lists the object versions in a bucket.<br /><br />ListObjectVersions returns an ObjectVersionCollection containing at most 1000 object versions. To paginate through<br />more object versions, use the returned `opc-next-page` value with the `page` request parameter.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -217,7 +217,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the object versions in a bucket.&lt;br /&gt;&lt;br /&gt;ListObjectVersions returns an ObjectVersionCollection containing at most 1000 object versions. To paginate through&lt;br /&gt;more object versions, use the returned `opc-next-page` value with the `page` request parameter.&lt;br /&gt;&lt;br /&gt;To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,&lt;br /&gt;talk to an administrator. If you are an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Lists the object versions in a bucket.<br /><br />ListObjectVersions returns an ObjectVersionCollection containing at most 1000 object versions. To paginate through<br />more object versions, use the returned `opc-next-page` value with the `page` request parameter.<br /><br />To use this and other API operations, you must be authorized in an IAM policy. If you are not authorized,<br />talk to an administrator. If you are an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 ```sql
 SELECT

@@ -97,7 +97,7 @@ The mapping is being retrieved.
 </TabItem>
 <TabItem value="list">
 
-A mapping between a single group defined by the identity provider (IdP) you're federating with&lt;br /&gt;and a single IAM Service &#91;group&#93;(#/en/identity/20160918/Group/) in Oracle Cloud Infrastructure.&lt;br /&gt;For more information about group mappings and what they're for, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).&lt;br /&gt;&lt;br /&gt;A given IdP group can be mapped to zero, one, or multiple IAM Service groups, and vice versa.&lt;br /&gt;But each `IdPGroupMapping` object is between only a single IdP group and IAM Service group.&lt;br /&gt;Each `IdPGroupMapping` object has its own OCID.&lt;br /&gt;&lt;br /&gt;**Note:** Any users who are in more than 50 IdP groups cannot be authenticated to use the Oracle&lt;br /&gt;Cloud Infrastructure Console.&lt;br /&gt;
+A mapping between a single group defined by the identity provider (IdP) you're federating with<br />and a single IAM Service &#91;group&#93;(#/en/identity/20160918/Group/) in Oracle Cloud Infrastructure.<br />For more information about group mappings and what they're for, see<br />&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).<br /><br />A given IdP group can be mapped to zero, one, or multiple IAM Service groups, and vice versa.<br />But each `IdPGroupMapping` object is between only a single IdP group and IAM Service group.<br />Each `IdPGroupMapping` object has its own OCID.<br /><br />**Note:** Any users who are in more than 50 IdP groups cannot be authenticated to use the Oracle<br />Cloud Infrastructure Console.<br />
 
 <table>
 <thead>
@@ -173,35 +173,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-mappingId"><code>mappingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Gets the specified group mapping.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Gets the specified group mapping.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Lists the group mappings for the specified identity provider.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Lists the group mappings for the specified identity provider.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-idpGroupName"><code>idpGroupName</code></a>, <a href="#parameter-groupId"><code>groupId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a single mapping between an IdP group and an IAM Service&lt;br /&gt;&#91;group&#93;(#/en/identity/20160918/Group/).&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Creates a single mapping between an IdP group and an IAM Service<br />&#91;group&#93;(#/en/identity/20160918/Group/).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-mappingId"><code>mappingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified group mapping.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Updates the specified group mapping.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-mappingId"><code>mappingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Deletes the specified group mapping.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Deletes the specified group mapping.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -268,7 +268,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Gets the specified group mapping.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Gets the specified group mapping.<br />
 
 ```sql
 SELECT
@@ -289,7 +289,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Lists the group mappings for the specified identity provider.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Lists the group mappings for the specified identity provider.<br />
 
 ```sql
 SELECT
@@ -323,7 +323,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="create">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a single mapping between an IdP group and an IAM Service&lt;br /&gt;&#91;group&#93;(#/en/identity/20160918/Group/).&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Creates a single mapping between an IdP group and an IAM Service<br />&#91;group&#93;(#/en/identity/20160918/Group/).<br />
 
 ```sql
 INSERT INTO oci.identity.idp_group_mappings (
@@ -391,7 +391,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified group mapping.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Updates the specified group mapping.<br />
 
 ```sql
 REPLACE oci.identity.idp_group_mappings
@@ -427,7 +427,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Deletes the specified group mapping.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Deletes the specified group mapping.<br />
 
 ```sql
 DELETE FROM oci.identity.idp_group_mappings

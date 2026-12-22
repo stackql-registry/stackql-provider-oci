@@ -239,7 +239,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-unifiedAgentConfigurationId"><code>unifiedAgentConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-isEnabled"><code>isEnabled</code></a>, <a href="#parameter-serviceConfiguration"><code>serviceConfiguration</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Update an existing unified agent configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;</td>
+    <td>Update an existing unified agent configuration. This call<br />      fails if the log group does not exist.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -253,7 +253,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-unifiedAgentConfigurationId"><code>unifiedAgentConfigurationId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves the unified agent configuration into a different compartment within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves the unified agent configuration into a different compartment within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -536,7 +536,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Update an existing unified agent configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;
+Update an existing unified agent configuration. This call<br />      fails if the log group does not exist.<br />
 
 ```sql
 REPLACE oci.logging.unified_agent_configurations
@@ -595,7 +595,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves the unified agent configuration into a different compartment within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves the unified agent configuration into a different compartment within the same tenancy.  When provided, the If-Match is checked against the ETag values of the resource.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.logging.unified_agent_configurations.change_compartment 

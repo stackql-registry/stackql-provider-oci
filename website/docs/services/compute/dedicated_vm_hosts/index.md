@@ -157,7 +157,7 @@ The dedicated virtual machine host was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A dedicated virtual machine (VM) host lets you host multiple instances on a dedicated server that is not shared with other tenancies.&lt;br /&gt;
+A dedicated virtual machine (VM) host lets you host multiple instances on a dedicated server that is not shared with other tenancies.<br />
 
 <table>
 <thead>
@@ -270,28 +270,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-instanceShapeName"><code>instanceShapeName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-remainingMemoryInGBsGreaterThanOrEqualTo"><code>remainingMemoryInGBsGreaterThanOrEqualTo</code></a>, <a href="#parameter-remainingOcpusGreaterThanOrEqualTo"><code>remainingOcpusGreaterThanOrEqualTo</code></a>, <a href="#parameter-isMemoryEncryptionEnabled"><code>isMemoryEncryptionEnabled</code></a></td>
-    <td>Returns the list of dedicated virtual machine hosts that match the specified criteria in the specified compartment.&lt;br /&gt;&lt;br /&gt;You can limit the list by specifying a dedicated virtual machine host display name. The list will include all the identically-named&lt;br /&gt;dedicated virtual machine hosts in the compartment.&lt;br /&gt;</td>
+    <td>Returns the list of dedicated virtual machine hosts that match the specified criteria in the specified compartment.<br /><br />You can limit the list by specifying a dedicated virtual machine host display name. The list will include all the identically-named<br />dedicated virtual machine hosts in the compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-dedicatedVmHostShape"><code>dedicatedVmHostShape</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new dedicated virtual machine host in the specified compartment and the specified availability domain.&lt;br /&gt;Dedicated virtual machine hosts enable you to run your Compute virtual machine (VM) instances on dedicated servers&lt;br /&gt;that are a single tenant and not shared with other customers.&lt;br /&gt;For more information, see &#91;Dedicated Virtual Machine Hosts&#93;(/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm).&lt;br /&gt;</td>
+    <td>Creates a new dedicated virtual machine host in the specified compartment and the specified availability domain.<br />Dedicated virtual machine hosts enable you to run your Compute virtual machine (VM) instances on dedicated servers<br />that are a single tenant and not shared with other customers.<br />For more information, see &#91;Dedicated Virtual Machine Hosts&#93;(/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dedicatedVmHostId"><code>dedicatedVmHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.&lt;br /&gt;If an attribute value is not included, it will not be updated.&lt;br /&gt;</td>
+    <td>Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.<br />If an attribute value is not included, it will not be updated.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dedicatedVmHostId"><code>dedicatedVmHostId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified dedicated virtual machine host.&lt;br /&gt;&lt;br /&gt;If any VM instances are assigned to the dedicated virtual machine host,&lt;br /&gt;the delete operation will fail and the service will return a 409 response code.&lt;br /&gt;</td>
+    <td>Deletes the specified dedicated virtual machine host.<br /><br />If any VM instances are assigned to the dedicated virtual machine host,<br />the delete operation will fail and the service will return a 409 response code.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
@@ -448,7 +448,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the list of dedicated virtual machine hosts that match the specified criteria in the specified compartment.&lt;br /&gt;&lt;br /&gt;You can limit the list by specifying a dedicated virtual machine host display name. The list will include all the identically-named&lt;br /&gt;dedicated virtual machine hosts in the compartment.&lt;br /&gt;
+Returns the list of dedicated virtual machine hosts that match the specified criteria in the specified compartment.<br /><br />You can limit the list by specifying a dedicated virtual machine host display name. The list will include all the identically-named<br />dedicated virtual machine hosts in the compartment.<br />
 
 ```sql
 SELECT
@@ -498,7 +498,7 @@ AND isMemoryEncryptionEnabled = '{{ isMemoryEncryptionEnabled }}'
 >
 <TabItem value="create">
 
-Creates a new dedicated virtual machine host in the specified compartment and the specified availability domain.&lt;br /&gt;Dedicated virtual machine hosts enable you to run your Compute virtual machine (VM) instances on dedicated servers&lt;br /&gt;that are a single tenant and not shared with other customers.&lt;br /&gt;For more information, see &#91;Dedicated Virtual Machine Hosts&#93;(/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm).&lt;br /&gt;
+Creates a new dedicated virtual machine host in the specified compartment and the specified availability domain.<br />Dedicated virtual machine hosts enable you to run your Compute virtual machine (VM) instances on dedicated servers<br />that are a single tenant and not shared with other customers.<br />For more information, see &#91;Dedicated Virtual Machine Hosts&#93;(/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm).<br />
 
 ```sql
 INSERT INTO oci.compute.dedicated_vm_hosts (
@@ -649,7 +649,7 @@ totalOcpus
 >
 <TabItem value="replace">
 
-Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.&lt;br /&gt;If an attribute value is not included, it will not be updated.&lt;br /&gt;
+Updates the displayName, freeformTags, and definedTags attributes for the specified dedicated virtual machine host.<br />If an attribute value is not included, it will not be updated.<br />
 
 ```sql
 REPLACE oci.compute.dedicated_vm_hosts
@@ -699,7 +699,7 @@ totalOcpus;
 >
 <TabItem value="delete">
 
-Deletes the specified dedicated virtual machine host.&lt;br /&gt;&lt;br /&gt;If any VM instances are assigned to the dedicated virtual machine host,&lt;br /&gt;the delete operation will fail and the service will return a 409 response code.&lt;br /&gt;
+Deletes the specified dedicated virtual machine host.<br /><br />If any VM instances are assigned to the dedicated virtual machine host,<br />the delete operation will fail and the service will return a 409 response code.<br />
 
 ```sql
 DELETE FROM oci.compute.dedicated_vm_hosts

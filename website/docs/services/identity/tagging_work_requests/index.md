@@ -102,7 +102,7 @@ The work request was retrieved.
 </TabItem>
 <TabItem value="list">
 
-The work request summary. Tracks the status of the asynchronous operation.&lt;br /&gt;
+The work request summary. Tracks the status of the asynchronous operation.<br />
 
 <table>
 <thead>
@@ -183,14 +183,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets details on a specified work request. The workRequestID is returned in the opc-work-request-id header&lt;br /&gt;for any asynchronous operation in tagging service.&lt;br /&gt;</td>
+    <td>Gets details on a specified work request. The workRequestID is returned in the opc-work-request-id header<br />for any asynchronous operation in tagging service.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-resourceIdentifier"><code>resourceIdentifier</code></a></td>
-    <td>Lists the tagging work requests in compartment.&lt;br /&gt;</td>
+    <td>Lists the tagging work requests in compartment.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -252,7 +252,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets details on a specified work request. The workRequestID is returned in the opc-work-request-id header&lt;br /&gt;for any asynchronous operation in tagging service.&lt;br /&gt;
+Gets details on a specified work request. The workRequestID is returned in the opc-work-request-id header<br />for any asynchronous operation in tagging service.<br />
 
 ```sql
 SELECT
@@ -273,7 +273,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the tagging work requests in compartment.&lt;br /&gt;
+Lists the tagging work requests in compartment.<br />
 
 ```sql
 SELECT

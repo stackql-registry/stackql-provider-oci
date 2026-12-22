@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the Terraform configuration for the specified job in zip format.&lt;br /&gt;If no zip file is found, returns an error.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Job Terraform Configuration&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-config.htm).&lt;br /&gt;</td>
+    <td>Returns the Terraform configuration for the specified job in zip format.<br />If no zip file is found, returns an error.<br />For more information, see<br />&#91;Getting a Job Terraform Configuration&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-config.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -122,7 +122,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the Terraform configuration for the specified job in zip format.&lt;br /&gt;If no zip file is found, returns an error.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Job Terraform Configuration&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-config.htm).&lt;br /&gt;
+Returns the Terraform configuration for the specified job in zip format.<br />If no zip file is found, returns an error.<br />For more information, see<br />&#91;Getting a Job Terraform Configuration&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-config.htm).<br />
 
 ```sql
 SELECT

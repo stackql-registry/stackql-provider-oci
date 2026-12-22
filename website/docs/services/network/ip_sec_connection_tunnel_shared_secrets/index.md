@@ -81,14 +81,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified tunnel's shared secret (pre-shared key). To get other information&lt;br /&gt;about the tunnel, use &#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).&lt;br /&gt;</td>
+    <td>Gets the specified tunnel's shared secret (pre-shared key). To get other information<br />about the tunnel, use &#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ipscId"><code>ipscId</code></a>, <a href="#parameter-tunnelId"><code>tunnelId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the shared secret (pre-shared key) for the specified tunnel.&lt;br /&gt;&lt;br /&gt;**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.&lt;br /&gt;</td>
+    <td>Updates the shared secret (pre-shared key) for the specified tunnel.<br /><br />**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified tunnel's shared secret (pre-shared key). To get other information&lt;br /&gt;about the tunnel, use &#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).&lt;br /&gt;
+Gets the specified tunnel's shared secret (pre-shared key). To get other information<br />about the tunnel, use &#91;GetIPSecConnectionTunnel&#93;(#/en/iaas/latest/IPSecConnectionTunnel/GetIPSecConnectionTunnel).<br />
 
 ```sql
 SELECT
@@ -164,7 +164,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="replace">
 
-Updates the shared secret (pre-shared key) for the specified tunnel.&lt;br /&gt;&lt;br /&gt;**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.&lt;br /&gt;
+Updates the shared secret (pre-shared key) for the specified tunnel.<br /><br />**Important:** If you change the shared secret, the tunnel will go down while it's reprovisioned.<br />
 
 ```sql
 REPLACE oci.network.ip_sec_connection_tunnel_shared_secrets

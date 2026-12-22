@@ -123,7 +123,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-listingId"><code>listingId</code></a>, <a href="#parameter-listingResourceVersion"><code>listingResourceVersion</code></a>, <a href="#parameter-oracleTermsOfUseLink"><code>oracleTermsOfUseLink</code></a>, <a href="#parameter-timeRetrieved"><code>timeRetrieved</code></a>, <a href="#parameter-signature"><code>signature</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Create a subscription for listing resource version for a compartment. It will take some time to propagate to all regions.&lt;br /&gt;</td>
+    <td>Create a subscription for listing resource version for a compartment. It will take some time to propagate to all regions.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -248,7 +248,7 @@ AND listingId = '{{ listingId }}'
 >
 <TabItem value="create">
 
-Create a subscription for listing resource version for a compartment. It will take some time to propagate to all regions.&lt;br /&gt;
+Create a subscription for listing resource version for a compartment. It will take some time to propagate to all regions.<br />
 
 ```sql
 INSERT INTO oci.compute.app_catalog_subscriptions (

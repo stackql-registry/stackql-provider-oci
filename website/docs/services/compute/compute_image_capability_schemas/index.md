@@ -193,42 +193,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-computeImageCapabilitySchemaId"><code>computeImageCapabilitySchemaId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-isMergeEnabled"><code>isMergeEnabled</code></a></td>
-    <td>Gets the specified Compute Image Capability Schema&lt;br /&gt;</td>
+    <td>Gets the specified Compute Image Capability Schema<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists Compute Image Capability Schema in the specified compartment. You can also query by a specific imageId.&lt;br /&gt;</td>
+    <td>Lists Compute Image Capability Schema in the specified compartment. You can also query by a specific imageId.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-computeGlobalImageCapabilitySchemaVersionName"><code>computeGlobalImageCapabilitySchemaVersionName</code></a>, <a href="#parameter-imageId"><code>imageId</code></a>, <a href="#parameter-schemaData"><code>schemaData</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates compute image capability schema.&lt;br /&gt;</td>
+    <td>Creates compute image capability schema.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeImageCapabilitySchemaId"><code>computeImageCapabilitySchemaId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified Compute Image Capability Schema&lt;br /&gt;</td>
+    <td>Updates the specified Compute Image Capability Schema<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-computeImageCapabilitySchemaId"><code>computeImageCapabilitySchemaId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified Compute Image Capability Schema&lt;br /&gt;</td>
+    <td>Deletes the specified Compute Image Capability Schema<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeImageCapabilitySchemaId"><code>computeImageCapabilitySchemaId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute image capability schema into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;        &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute image capability schema into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />        &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -325,7 +325,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified Compute Image Capability Schema&lt;br /&gt;
+Gets the specified Compute Image Capability Schema<br />
 
 ```sql
 SELECT
@@ -349,7 +349,7 @@ AND isMergeEnabled = '{{ isMergeEnabled }}'
 </TabItem>
 <TabItem value="list">
 
-Lists Compute Image Capability Schema in the specified compartment. You can also query by a specific imageId.&lt;br /&gt;
+Lists Compute Image Capability Schema in the specified compartment. You can also query by a specific imageId.<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates compute image capability schema.&lt;br /&gt;
+Creates compute image capability schema.<br />
 
 ```sql
 INSERT INTO oci.compute.compute_image_capability_schemas (
@@ -488,7 +488,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified Compute Image Capability Schema&lt;br /&gt;
+Updates the specified Compute Image Capability Schema<br />
 
 ```sql
 REPLACE oci.compute.compute_image_capability_schemas
@@ -528,7 +528,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified Compute Image Capability Schema&lt;br /&gt;
+Deletes the specified Compute Image Capability Schema<br />
 
 ```sql
 DELETE FROM oci.compute.compute_image_capability_schemas
@@ -551,7 +551,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a compute image capability schema into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;        &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute image capability schema into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />        &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_image_capability_schemas.change_compartment 

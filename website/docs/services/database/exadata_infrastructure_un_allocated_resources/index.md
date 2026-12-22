@@ -111,7 +111,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-exadataInfrastructureId"><code>exadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-dbServers"><code>dbServers</code></a></td>
-    <td>Gets un allocated resources information for the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;</td>
+    <td>Gets un allocated resources information for the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -162,7 +162,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets un allocated resources information for the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.&lt;br /&gt;
+Gets un allocated resources information for the specified Exadata infrastructure. Applies to Exadata Cloud@Customer instances only.<br />
 
 ```sql
 SELECT

@@ -131,7 +131,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-clusterNetworkId"><code>clusterNetworkId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the instances in a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;</td>
+    <td>Lists the instances in a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -202,7 +202,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the instances in a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).&lt;br /&gt;
+Lists the instances in a &#91;cluster network with instance pools&#93;(/iaas/Content/Compute/Tasks/managingclusternetworks.htm).<br />
 
 ```sql
 SELECT

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-User can define Oauth clients in IAM, then use it to generate a token to grant access to app resources.&lt;br /&gt;
+User can define Oauth clients in IAM, then use it to generate a token to grant access to app resources.<br />
 
 <table>
 <thead>
@@ -121,28 +121,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>List of Oauth tokens for the user&lt;br /&gt;</td>
+    <td>List of Oauth tokens for the user<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-scopes"><code>scopes</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates Oauth token for the user&lt;br /&gt;</td>
+    <td>Creates Oauth token for the user<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-oauth2ClientCredentialId"><code>oauth2ClientCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-scopes"><code>scopes</code></a>, <a href="#parameter-passwordReset"><code>passwordReset</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates Oauth token for the user&lt;br /&gt;</td>
+    <td>Updates Oauth token for the user<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-oauth2ClientCredentialId"><code>oauth2ClientCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Delete Oauth token for the user&lt;br /&gt;</td>
+    <td>Delete Oauth token for the user<br /></td>
 </tr>
 </tbody>
 </table>
@@ -213,7 +213,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-List of Oauth tokens for the user&lt;br /&gt;
+List of Oauth tokens for the user<br />
 
 ```sql
 SELECT
@@ -249,7 +249,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates Oauth token for the user&lt;br /&gt;
+Creates Oauth token for the user<br />
 
 ```sql
 INSERT INTO oci.identity.o_auth_client_credentials (
@@ -326,7 +326,7 @@ userId
 >
 <TabItem value="replace">
 
-Updates Oauth token for the user&lt;br /&gt;
+Updates Oauth token for the user<br />
 
 ```sql
 REPLACE oci.identity.o_auth_client_credentials
@@ -367,7 +367,7 @@ userId;
 >
 <TabItem value="delete">
 
-Delete Oauth token for the user&lt;br /&gt;
+Delete Oauth token for the user<br />
 
 ```sql
 DELETE FROM oci.identity.o_auth_client_credentials

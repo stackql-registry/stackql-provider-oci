@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The shape used to launch instances associated with the dedicated VM host.&lt;br /&gt;
+The shape used to launch instances associated with the dedicated VM host.<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-dedicatedVmHostShape"><code>dedicatedVmHostShape</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the shapes that can be used to launch a virtual machine instance on a dedicated virtual machine host within the specified compartment.&lt;br /&gt;You can filter the list by compatibility with a specific dedicated virtual machine host shape.&lt;br /&gt;</td>
+    <td>Lists the shapes that can be used to launch a virtual machine instance on a dedicated virtual machine host within the specified compartment.<br />You can filter the list by compatibility with a specific dedicated virtual machine host shape.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -157,7 +157,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the shapes that can be used to launch a virtual machine instance on a dedicated virtual machine host within the specified compartment.&lt;br /&gt;You can filter the list by compatibility with a specific dedicated virtual machine host shape.&lt;br /&gt;
+Lists the shapes that can be used to launch a virtual machine instance on a dedicated virtual machine host within the specified compartment.<br />You can filter the list by compatibility with a specific dedicated virtual machine host shape.<br />
 
 ```sql
 SELECT

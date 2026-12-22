@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A DRG route rule is a mapping between a destination IP address range and a DRG attachment.&lt;br /&gt;The map is used to route matching packets. Traffic will be routed across the attachments using Equal-cost multi-path routing (ECMP)&lt;br /&gt;if there are multiple rules with identical destinations and none of the rules conflict.&lt;br /&gt;
+A DRG route rule is a mapping between a destination IP address range and a DRG attachment.<br />The map is used to route matching packets. Traffic will be routed across the attachments using Equal-cost multi-path routing (ECMP)<br />if there are multiple rules with identical destinations and none of the rules conflict.<br />
 
 <table>
 <thead>
@@ -128,7 +128,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-drgRouteTableId"><code>drgRouteTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Updates one or more route rules in the specified DRG route table.&lt;br /&gt;</td>
+    <td>Updates one or more route rules in the specified DRG route table.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -219,7 +219,7 @@ AND routeType = '{{ routeType }}'
 >
 <TabItem value="update">
 
-Updates one or more route rules in the specified DRG route table.&lt;br /&gt;
+Updates one or more route rules in the specified DRG route table.<br />
 
 ```sql
 UPDATE oci.network.drg_route_rules

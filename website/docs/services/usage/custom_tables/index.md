@@ -123,35 +123,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-customTableId"><code>customTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the saved custom table.&lt;br /&gt;</td>
+    <td>Returns the saved custom table.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-savedReportId"><code>savedReportId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Returns the saved custom table list.&lt;br /&gt;</td>
+    <td>Returns the saved custom table list.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-savedReportId"><code>savedReportId</code></a>, <a href="#parameter-savedCustomTable"><code>savedCustomTable</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Returns the created custom table.&lt;br /&gt;</td>
+    <td>Returns the created custom table.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-customTableId"><code>customTableId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-savedCustomTable"><code>savedCustomTable</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update a saved custom table by table ID.&lt;br /&gt;</td>
+    <td>Update a saved custom table by table ID.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-customTableId"><code>customTableId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Delete a saved custom table by the OCID.&lt;br /&gt;</td>
+    <td>Delete a saved custom table by the OCID.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -238,7 +238,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the saved custom table.&lt;br /&gt;
+Returns the saved custom table.<br />
 
 ```sql
 SELECT
@@ -255,7 +255,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the saved custom table list.&lt;br /&gt;
+Returns the saved custom table list.<br />
 
 ```sql
 SELECT
@@ -287,7 +287,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Returns the created custom table.&lt;br /&gt;
+Returns the created custom table.<br />
 
 ```sql
 INSERT INTO oci.usage.custom_tables (
@@ -368,7 +368,7 @@ savedReportId
 >
 <TabItem value="replace">
 
-Update a saved custom table by table ID.&lt;br /&gt;
+Update a saved custom table by table ID.<br />
 
 ```sql
 REPLACE oci.usage.custom_tables
@@ -400,7 +400,7 @@ savedReportId;
 >
 <TabItem value="delete">
 
-Delete a saved custom table by the OCID.&lt;br /&gt;
+Delete a saved custom table by the OCID.<br />
 
 ```sql
 DELETE FROM oci.usage.custom_tables

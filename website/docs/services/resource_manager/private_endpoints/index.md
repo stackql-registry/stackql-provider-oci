@@ -228,42 +228,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Private Endpoint's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoints.htm).&lt;br /&gt;</td>
+    <td>Gets the specified private endpoint.<br />For more information, see<br />&#91;Getting a Private Endpoint's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoints.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists private endpoints according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Private Endpoints&#93;(/iaas/Content/ResourceManager/Tasks/list-private-endpoints.htm).&lt;br /&gt;- For `compartmentId`, lists all private endpoints in the matching compartment.&lt;br /&gt;- For `privateEndpointId`, lists the matching private endpoint.&lt;br /&gt;</td>
+    <td>Lists private endpoints according to the specified filter.<br />For more information, see<br />&#91;Listing Private Endpoints&#93;(/iaas/Content/ResourceManager/Tasks/list-private-endpoints.htm).<br />- For `compartmentId`, lists all private endpoints in the matching compartment.<br />- For `privateEndpointId`, lists the matching private endpoint.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a private endpoint in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/create-private-endpoints.htm).&lt;br /&gt;</td>
+    <td>Creates a private endpoint in the specified compartment.<br />For more information, see<br />&#91;Creating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/create-private-endpoints.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/update-private-endpoints.htm).&lt;br /&gt;</td>
+    <td>Updates the specified private endpoint.<br />For more information, see<br />&#91;Updating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/update-private-endpoints.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/delete-private-endpoints.htm).&lt;br /&gt;</td>
+    <td>Deletes the specified private endpoint.<br />For more information, see<br />&#91;Deleting a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/delete-private-endpoints.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-privateEndpointId"><code>privateEndpointId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a private endpoint to a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/move-private-endpoints.htm).&lt;br /&gt;</td>
+    <td>Moves a private endpoint to a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/move-private-endpoints.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -360,7 +360,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Private Endpoint's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoints.htm).&lt;br /&gt;
+Gets the specified private endpoint.<br />For more information, see<br />&#91;Getting a Private Endpoint's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-private-endpoints.htm).<br />
 
 ```sql
 SELECT
@@ -388,7 +388,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists private endpoints according to the specified filter.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Private Endpoints&#93;(/iaas/Content/ResourceManager/Tasks/list-private-endpoints.htm).&lt;br /&gt;- For `compartmentId`, lists all private endpoints in the matching compartment.&lt;br /&gt;- For `privateEndpointId`, lists the matching private endpoint.&lt;br /&gt;
+Lists private endpoints according to the specified filter.<br />For more information, see<br />&#91;Listing Private Endpoints&#93;(/iaas/Content/ResourceManager/Tasks/list-private-endpoints.htm).<br />- For `compartmentId`, lists all private endpoints in the matching compartment.<br />- For `privateEndpointId`, lists the matching private endpoint.<br />
 
 ```sql
 SELECT
@@ -432,7 +432,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a private endpoint in the specified compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Creating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/create-private-endpoints.htm).&lt;br /&gt;
+Creates a private endpoint in the specified compartment.<br />For more information, see<br />&#91;Creating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/create-private-endpoints.htm).<br />
 
 ```sql
 INSERT INTO oci.resource_manager.private_endpoints (
@@ -564,7 +564,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Updating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/update-private-endpoints.htm).&lt;br /&gt;
+Updates the specified private endpoint.<br />For more information, see<br />&#91;Updating a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/update-private-endpoints.htm).<br />
 
 ```sql
 REPLACE oci.resource_manager.private_endpoints
@@ -614,7 +614,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified private endpoint.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Deleting a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/delete-private-endpoints.htm).&lt;br /&gt;
+Deletes the specified private endpoint.<br />For more information, see<br />&#91;Deleting a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/delete-private-endpoints.htm).<br />
 
 ```sql
 DELETE FROM oci.resource_manager.private_endpoints
@@ -638,7 +638,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a private endpoint to a different compartment within the same tenancy.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/move-private-endpoints.htm).&lt;br /&gt;
+Moves a private endpoint to a different compartment within the same tenancy.<br />For more information, see<br />&#91;Moving a Private Endpoint&#93;(/iaas/Content/ResourceManager/Tasks/move-private-endpoints.htm).<br />
 
 ```sql
 EXEC oci.resource_manager.private_endpoints.change_compartment 

@@ -172,7 +172,7 @@ The subnet was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A logical subdivision of a VCN. Each subnet&lt;br /&gt;consists of a contiguous range of IP addresses that do not overlap with&lt;br /&gt;other subnets in the VCN. Example: 172.16.1.0/24. For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm) and&lt;br /&gt;&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A logical subdivision of a VCN. Each subnet<br />consists of a contiguous range of IP addresses that do not overlap with<br />other subnets in the VCN. Example: 172.16.1.0/24. For more information, see<br />&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm) and<br />&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -330,70 +330,70 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the subnets in the specified VCN and the specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the subnets from all VCNs in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the subnets in the specified VCN and the specified compartment.<br />If the VCN ID is not provided, then the list includes the subnets from all VCNs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new subnet in the specified VCN. You can't change the size of the subnet after creation,&lt;br /&gt;so it's important to think about the size of subnets you need before creating them.&lt;br /&gt;For more information, see &#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;For information on the number of subnets you can have in a VCN, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the subnet&lt;br /&gt;to reside. Notice that the subnet doesn't have to be in the same compartment as the VCN, route tables, or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the subnet in&lt;br /&gt;the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs,&lt;br /&gt;see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a route table with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default route table. For more information about route tables, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a security list with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default security list. For more information about security lists, see&lt;br /&gt;&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a set of DHCP options with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default set. For more information about DHCP options, see&lt;br /&gt;&#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the subnet, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the subnet, which is required if you want the Internet and&lt;br /&gt;VCN Resolver to resolve hostnames for instances in the subnet. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;</td>
+    <td>Creates a new subnet in the specified VCN. You can't change the size of the subnet after creation,<br />so it's important to think about the size of subnets you need before creating them.<br />For more information, see &#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).<br />For information on the number of subnets you can have in a VCN, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the subnet<br />to reside. Notice that the subnet doesn't have to be in the same compartment as the VCN, route tables, or<br />other Networking Service components. If you're not sure which compartment to use, put the subnet in<br />the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs,<br />see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally associate a route table with the subnet. If you don't, the subnet will use the<br />VCN's default route table. For more information about route tables, see<br />&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br /><br />You may optionally associate a security list with the subnet. If you don't, the subnet will use the<br />VCN's default security list. For more information about security lists, see<br />&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).<br /><br />You may optionally associate a set of DHCP options with the subnet. If you don't, the subnet will use the<br />VCN's default set. For more information about DHCP options, see<br />&#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).<br /><br />You may optionally specify a *display name* for the subnet, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />You can also add a DNS label for the subnet, which is required if you want the Internet and<br />VCN Resolver to resolve hostnames for instances in the subnet. For more information, see<br />&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified subnet.&lt;br /&gt;</td>
+    <td>Updates the specified subnet.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified subnet, but only if there are no instances in the subnet. This is an asynchronous&lt;br /&gt;operation. The subnet's `lifecycleState` will change to TERMINATING temporarily. If there are any&lt;br /&gt;instances in the subnet, the state will instead change back to AVAILABLE.&lt;br /&gt;</td>
+    <td>Deletes the specified subnet, but only if there are no instances in the subnet. This is an asynchronous<br />operation. The subnet's `lifecycleState` will change to TERMINATING temporarily. If there are any<br />instances in the subnet, the state will instead change back to AVAILABLE.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_ipv4_subnet_cidr"><CopyableCode code="add_ipv4_subnet_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ipv4CidrBlock"><code>ipv4CidrBlock</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Add an IPv4 prefix to a subnet.&lt;br /&gt;</td>
+    <td>Add an IPv4 prefix to a subnet.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_ipv6_subnet_cidr"><CopyableCode code="add_ipv6_subnet_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ipv6CidrBlock"><code>ipv6CidrBlock</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Add an IPv6 prefix to a subnet.&lt;br /&gt;</td>
+    <td>Add an IPv6 prefix to a subnet.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a subnet into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a subnet into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#modify_ipv4_subnet_cidr"><CopyableCode code="modify_ipv4_subnet_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ipv4CidrBlock"><code>ipv4CidrBlock</code></a>, <a href="#parameter-updatedIpv4CidrBlock"><code>updatedIpv4CidrBlock</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified Ipv4 CIDR block of a Subnet. The new Ipv4 CIDR IP range must meet the following criteria:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another Ipv4 CIDR block in the Subnet or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of Ipv4 CIDR blocks allowed per Subnet.&lt;br /&gt;- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.&lt;br /&gt;- No IP address in an existing subnet should be outside of the new CIDR block range.&lt;br /&gt;</td>
+    <td>Updates the specified Ipv4 CIDR block of a Subnet. The new Ipv4 CIDR IP range must meet the following criteria:<br /><br />- Must be valid.<br />- Must not overlap with another Ipv4 CIDR block in the Subnet or the on-premises network CIDR block.<br />- Must not exceed the limit of Ipv4 CIDR blocks allowed per Subnet.<br />- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.<br />- No IP address in an existing subnet should be outside of the new CIDR block range.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_ipv4_subnet_cidr"><CopyableCode code="remove_ipv4_subnet_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ipv4CidrBlock"><code>ipv4CidrBlock</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Remove an IPv4 prefix from a subnet&lt;br /&gt;</td>
+    <td>Remove an IPv4 prefix from a subnet<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_ipv6_subnet_cidr"><CopyableCode code="remove_ipv6_subnet_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ipv6CidrBlock"><code>ipv6CidrBlock</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Remove an IPv6 prefix from a subnet. At least one IPv6 CIDR should remain.&lt;br /&gt;</td>
+    <td>Remove an IPv6 prefix from a subnet. At least one IPv6 CIDR should remain.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -525,7 +525,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the subnets in the specified VCN and the specified compartment.&lt;br /&gt;If the VCN ID is not provided, then the list includes the subnets from all VCNs in the specified compartment.&lt;br /&gt;
+Lists the subnets in the specified VCN and the specified compartment.<br />If the VCN ID is not provided, then the list includes the subnets from all VCNs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -579,7 +579,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new subnet in the specified VCN. You can't change the size of the subnet after creation,&lt;br /&gt;so it's important to think about the size of subnets you need before creating them.&lt;br /&gt;For more information, see &#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;For information on the number of subnets you can have in a VCN, see&lt;br /&gt;&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the subnet&lt;br /&gt;to reside. Notice that the subnet doesn't have to be in the same compartment as the VCN, route tables, or&lt;br /&gt;other Networking Service components. If you're not sure which compartment to use, put the subnet in&lt;br /&gt;the same compartment as the VCN. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs,&lt;br /&gt;see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a route table with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default route table. For more information about route tables, see&lt;br /&gt;&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a security list with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default security list. For more information about security lists, see&lt;br /&gt;&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).&lt;br /&gt;&lt;br /&gt;You may optionally associate a set of DHCP options with the subnet. If you don't, the subnet will use the&lt;br /&gt;VCN's default set. For more information about DHCP options, see&lt;br /&gt;&#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the subnet, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the subnet, which is required if you want the Internet and&lt;br /&gt;VCN Resolver to resolve hostnames for instances in the subnet. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;
+Creates a new subnet in the specified VCN. You can't change the size of the subnet after creation,<br />so it's important to think about the size of subnets you need before creating them.<br />For more information, see &#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).<br />For information on the number of subnets you can have in a VCN, see<br />&#91;Service Limits&#93;(/iaas/Content/General/Concepts/servicelimits.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the subnet<br />to reside. Notice that the subnet doesn't have to be in the same compartment as the VCN, route tables, or<br />other Networking Service components. If you're not sure which compartment to use, put the subnet in<br />the same compartment as the VCN. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs,<br />see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally associate a route table with the subnet. If you don't, the subnet will use the<br />VCN's default route table. For more information about route tables, see<br />&#91;Route Tables&#93;(/iaas/Content/Network/Tasks/managingroutetables.htm).<br /><br />You may optionally associate a security list with the subnet. If you don't, the subnet will use the<br />VCN's default security list. For more information about security lists, see<br />&#91;Security Lists&#93;(/iaas/Content/Network/Concepts/securitylists.htm).<br /><br />You may optionally associate a set of DHCP options with the subnet. If you don't, the subnet will use the<br />VCN's default set. For more information about DHCP options, see<br />&#91;DHCP Options&#93;(/iaas/Content/Network/Tasks/managingDHCP.htm).<br /><br />You may optionally specify a *display name* for the subnet, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />You can also add a DNS label for the subnet, which is required if you want the Internet and<br />VCN Resolver to resolve hostnames for instances in the subnet. For more information, see<br />&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).<br />
 
 ```sql
 INSERT INTO oci.network.subnets (
@@ -789,7 +789,7 @@ virtualRouterMac
 >
 <TabItem value="replace">
 
-Updates the specified subnet.&lt;br /&gt;
+Updates the specified subnet.<br />
 
 ```sql
 REPLACE oci.network.subnets
@@ -845,7 +845,7 @@ virtualRouterMac;
 >
 <TabItem value="delete">
 
-Deletes the specified subnet, but only if there are no instances in the subnet. This is an asynchronous&lt;br /&gt;operation. The subnet's `lifecycleState` will change to TERMINATING temporarily. If there are any&lt;br /&gt;instances in the subnet, the state will instead change back to AVAILABLE.&lt;br /&gt;
+Deletes the specified subnet, but only if there are no instances in the subnet. This is an asynchronous<br />operation. The subnet's `lifecycleState` will change to TERMINATING temporarily. If there are any<br />instances in the subnet, the state will instead change back to AVAILABLE.<br />
 
 ```sql
 DELETE FROM oci.network.subnets
@@ -873,7 +873,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_ipv4_subnet_cidr">
 
-Add an IPv4 prefix to a subnet.&lt;br /&gt;
+Add an IPv4 prefix to a subnet.<br />
 
 ```sql
 EXEC oci.network.subnets.add_ipv4_subnet_cidr 
@@ -891,7 +891,7 @@ EXEC oci.network.subnets.add_ipv4_subnet_cidr
 </TabItem>
 <TabItem value="add_ipv6_subnet_cidr">
 
-Add an IPv6 prefix to a subnet.&lt;br /&gt;
+Add an IPv6 prefix to a subnet.<br />
 
 ```sql
 EXEC oci.network.subnets.add_ipv6_subnet_cidr 
@@ -909,7 +909,7 @@ EXEC oci.network.subnets.add_ipv6_subnet_cidr
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a subnet into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a subnet into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.subnets.change_compartment 
@@ -926,7 +926,7 @@ EXEC oci.network.subnets.change_compartment
 </TabItem>
 <TabItem value="modify_ipv4_subnet_cidr">
 
-Updates the specified Ipv4 CIDR block of a Subnet. The new Ipv4 CIDR IP range must meet the following criteria:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another Ipv4 CIDR block in the Subnet or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of Ipv4 CIDR blocks allowed per Subnet.&lt;br /&gt;- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.&lt;br /&gt;- No IP address in an existing subnet should be outside of the new CIDR block range.&lt;br /&gt;
+Updates the specified Ipv4 CIDR block of a Subnet. The new Ipv4 CIDR IP range must meet the following criteria:<br /><br />- Must be valid.<br />- Must not overlap with another Ipv4 CIDR block in the Subnet or the on-premises network CIDR block.<br />- Must not exceed the limit of Ipv4 CIDR blocks allowed per Subnet.<br />- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.<br />- No IP address in an existing subnet should be outside of the new CIDR block range.<br />
 
 ```sql
 EXEC oci.network.subnets.modify_ipv4_subnet_cidr 
@@ -945,7 +945,7 @@ EXEC oci.network.subnets.modify_ipv4_subnet_cidr
 </TabItem>
 <TabItem value="remove_ipv4_subnet_cidr">
 
-Remove an IPv4 prefix from a subnet&lt;br /&gt;
+Remove an IPv4 prefix from a subnet<br />
 
 ```sql
 EXEC oci.network.subnets.remove_ipv4_subnet_cidr 
@@ -963,7 +963,7 @@ EXEC oci.network.subnets.remove_ipv4_subnet_cidr
 </TabItem>
 <TabItem value="remove_ipv6_subnet_cidr">
 
-Remove an IPv6 prefix from a subnet. At least one IPv6 CIDR should remain.&lt;br /&gt;
+Remove an IPv6 prefix from a subnet. At least one IPv6 CIDR should remain.<br />
 
 ```sql
 EXEC oci.network.subnets.remove_ipv6_subnet_cidr 

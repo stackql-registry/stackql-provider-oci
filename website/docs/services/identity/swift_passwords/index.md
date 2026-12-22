@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-**Deprecated. Use &#91;AuthToken&#93;(#/en/identity/20160918/AuthToken/) instead.**&lt;br /&gt;&lt;br /&gt;Swift is the OpenStack object storage service. A `SwiftPassword` is an Oracle-provided password for using a&lt;br /&gt;Swift client with the Object Storage Service. This password is associated with&lt;br /&gt;the user's Console login. Swift passwords never expire. A user can have up to two Swift passwords at a time.&lt;br /&gt;&lt;br /&gt;**Note:** The password is always an Oracle-generated string; you can't change it to a string of your choice.&lt;br /&gt;&lt;br /&gt;For more information, see &#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).&lt;br /&gt;
+**Deprecated. Use &#91;AuthToken&#93;(#/en/identity/20160918/AuthToken/) instead.**<br /><br />Swift is the OpenStack object storage service. A `SwiftPassword` is an Oracle-provided password for using a<br />Swift client with the Object Storage Service. This password is associated with<br />the user's Console login. Swift passwords never expire. A user can have up to two Swift passwords at a time.<br /><br />**Note:** The password is always an Oracle-generated string; you can't change it to a string of your choice.<br /><br />For more information, see &#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).<br />
 
 <table>
 <thead>
@@ -116,28 +116,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>**Deprecated. Use &#91;ListAuthTokens&#93;(#/en/identity/20160918/AuthToken/ListAuthTokens) instead.**&lt;br /&gt;&lt;br /&gt;Lists the Swift passwords for the specified user. The returned object contains the password's OCID, but not&lt;br /&gt;the password itself. The actual password is returned only upon creation.&lt;br /&gt;</td>
+    <td>**Deprecated. Use &#91;ListAuthTokens&#93;(#/en/identity/20160918/AuthToken/ListAuthTokens) instead.**<br /><br />Lists the Swift passwords for the specified user. The returned object contains the password's OCID, but not<br />the password itself. The actual password is returned only upon creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated. Use &#91;CreateAuthToken&#93;(#/en/identity/20160918/AuthToken/CreateAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Creates a new Swift password for the specified user. For information about what Swift passwords are for, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the Swift password (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateSwiftPassword&#93;(#/en/identity/20160918/SwiftPassword/UpdateSwiftPassword).&lt;br /&gt;&lt;br /&gt;Every user has permission to create a Swift password for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create a Swift password for any user, including themselves.&lt;br /&gt;</td>
+    <td>**Deprecated. Use &#91;CreateAuthToken&#93;(#/en/identity/20160918/AuthToken/CreateAuthToken) instead.**<br /><br />Creates a new Swift password for the specified user. For information about what Swift passwords are for, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).<br /><br />You must specify a *description* for the Swift password (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateSwiftPassword&#93;(#/en/identity/20160918/SwiftPassword/UpdateSwiftPassword).<br /><br />Every user has permission to create a Swift password for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create a Swift password for any user, including themselves.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-swiftPasswordId"><code>swiftPasswordId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated. Use &#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Updates the specified Swift password's description.&lt;br /&gt;</td>
+    <td>**Deprecated. Use &#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken) instead.**<br /><br />Updates the specified Swift password's description.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-swiftPasswordId"><code>swiftPasswordId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated. Use &#91;DeleteAuthToken&#93;(#/en/identity/20160918/AuthToken/DeleteAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Deletes the specified Swift password for the specified user.&lt;br /&gt;</td>
+    <td>**Deprecated. Use &#91;DeleteAuthToken&#93;(#/en/identity/20160918/AuthToken/DeleteAuthToken) instead.**<br /><br />Deletes the specified Swift password for the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -193,7 +193,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-**Deprecated. Use &#91;ListAuthTokens&#93;(#/en/identity/20160918/AuthToken/ListAuthTokens) instead.**&lt;br /&gt;&lt;br /&gt;Lists the Swift passwords for the specified user. The returned object contains the password's OCID, but not&lt;br /&gt;the password itself. The actual password is returned only upon creation.&lt;br /&gt;
+**Deprecated. Use &#91;ListAuthTokens&#93;(#/en/identity/20160918/AuthToken/ListAuthTokens) instead.**<br /><br />Lists the Swift passwords for the specified user. The returned object contains the password's OCID, but not<br />the password itself. The actual password is returned only upon creation.<br />
 
 ```sql
 SELECT
@@ -225,7 +225,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-**Deprecated. Use &#91;CreateAuthToken&#93;(#/en/identity/20160918/AuthToken/CreateAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Creates a new Swift password for the specified user. For information about what Swift passwords are for, see&lt;br /&gt;&#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).&lt;br /&gt;&lt;br /&gt;You must specify a *description* for the Swift password (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateSwiftPassword&#93;(#/en/identity/20160918/SwiftPassword/UpdateSwiftPassword).&lt;br /&gt;&lt;br /&gt;Every user has permission to create a Swift password for *their own user ID*. An administrator in your organization&lt;br /&gt;does not need to write a policy to give users this ability. To compare, administrators who have permission to the&lt;br /&gt;tenancy can use this operation to create a Swift password for any user, including themselves.&lt;br /&gt;
+**Deprecated. Use &#91;CreateAuthToken&#93;(#/en/identity/20160918/AuthToken/CreateAuthToken) instead.**<br /><br />Creates a new Swift password for the specified user. For information about what Swift passwords are for, see<br />&#91;Managing User Credentials&#93;(/Content/Identity/Tasks/managingcredentials.htm).<br /><br />You must specify a *description* for the Swift password (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateSwiftPassword&#93;(#/en/identity/20160918/SwiftPassword/UpdateSwiftPassword).<br /><br />Every user has permission to create a Swift password for *their own user ID*. An administrator in your organization<br />does not need to write a policy to give users this ability. To compare, administrators who have permission to the<br />tenancy can use this operation to create a Swift password for any user, including themselves.<br />
 
 ```sql
 INSERT INTO oci.identity.swift_passwords (
@@ -287,7 +287,7 @@ userId
 >
 <TabItem value="replace">
 
-**Deprecated. Use &#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Updates the specified Swift password's description.&lt;br /&gt;
+**Deprecated. Use &#91;UpdateAuthToken&#93;(#/en/identity/20160918/AuthToken/UpdateAuthToken) instead.**<br /><br />Updates the specified Swift password's description.<br />
 
 ```sql
 REPLACE oci.identity.swift_passwords
@@ -322,7 +322,7 @@ userId;
 >
 <TabItem value="delete">
 
-**Deprecated. Use &#91;DeleteAuthToken&#93;(#/en/identity/20160918/AuthToken/DeleteAuthToken) instead.**&lt;br /&gt;&lt;br /&gt;Deletes the specified Swift password for the specified user.&lt;br /&gt;
+**Deprecated. Use &#91;DeleteAuthToken&#93;(#/en/identity/20160918/AuthToken/DeleteAuthToken) instead.**<br /><br />Deletes the specified Swift password for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.swift_passwords

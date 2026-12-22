@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-costAnomalyMonitorId"><code>costAnomalyMonitorId</code></a>, <a href="#parameter-timeAnomalyEventStartDate"><code>timeAnomalyEventStartDate</code></a>, <a href="#parameter-timeAnomalyEventEndDate"><code>timeAnomalyEventEndDate</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-costImpact"><code>costImpact</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-targetTenantId"><code>targetTenantId</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of Cost Anomaly Events analytics summary - aggregated metrics for a given time period.&lt;br /&gt;</td>
+    <td>Gets a list of Cost Anomaly Events analytics summary - aggregated metrics for a given time period.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -151,7 +151,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="summarize_cost_anomaly_event_analytics">
 
-Gets a list of Cost Anomaly Events analytics summary - aggregated metrics for a given time period.&lt;br /&gt;
+Gets a list of Cost Anomaly Events analytics summary - aggregated metrics for a given time period.<br />
 
 ```sql
 EXEC oci.budgets.cost_anomaly_event_analytics.summarize_cost_anomaly_event_analytics 

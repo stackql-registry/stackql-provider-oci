@@ -157,7 +157,7 @@ The Autonomous Exadata Infrastructure details.
 </TabItem>
 <TabItem value="list">
 
-**Deprecated** These APIs are deprecated with the introduction of the Autonomous Exadata VM Cluster resource and a shift to a common Exadata Infrastructure resource for all Exadata Cloud-based services, including Autonomous AI Database on dedicated Exadata infrastructure. For more details, see &#91;Latest Resource Model&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/flddd/#articletitle).&lt;br /&gt;&lt;br /&gt;Infrastructure that enables the running of multiple Autonomous AI Databases within a dedicated DB system.&lt;br /&gt;For more information about Autonomous Exadata Infrastructure, see&lt;br /&gt;&#91;Oracle Autonomous AI Database&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;&lt;br /&gt;For information about access control and compartments, see&lt;br /&gt;&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;For information about availability domains, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;&lt;br /&gt;To get a list of availability domains, use the ListAvailabilityDomains operation&lt;br /&gt;in the Identity service API.&lt;br /&gt;
+**Deprecated** These APIs are deprecated with the introduction of the Autonomous Exadata VM Cluster resource and a shift to a common Exadata Infrastructure resource for all Exadata Cloud-based services, including Autonomous AI Database on dedicated Exadata infrastructure. For more details, see &#91;Latest Resource Model&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/flddd/#articletitle).<br /><br />Infrastructure that enables the running of multiple Autonomous AI Databases within a dedicated DB system.<br />For more information about Autonomous Exadata Infrastructure, see<br />&#91;Oracle Autonomous AI Database&#93;(https:​//docs.oracle.com/en/cloud/paas/autonomous-database/index.html).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized, talk to an administrator. If you're an administrator who needs to write policies to give users access, see &#91;Getting Started with Policies&#93;(/Content/Identity/Concepts/policygetstarted.htm).<br /><br />For information about access control and compartments, see<br />&#91;Overview of the Identity Service&#93;(/Content/Identity/Concepts/overview.htm).<br /><br />For information about availability domains, see<br />&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br /><br />To get a list of availability domains, use the ListAvailabilityDomains operation<br />in the Identity service API.<br />
 
 <table>
 <thead>
@@ -293,56 +293,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>**Deprecated.** Use the &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation to get details of an Exadata Infrastructure resource and the &#91;GetCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/GetCloudAutonomousVmCluster) operation to get details of an Autonomous Exadata VM cluster.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation to get details of an Exadata Infrastructure resource and the &#91;GetCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/GetCloudAutonomousVmCluster) operation to get details of an Autonomous Exadata VM cluster.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
-    <td>**Deprecated.** Use the &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation to list Exadata Infrastructures in the Oracle cloud and the  &#91;ListCloudAutonomousVmClusters&#93;(#/en/database/latest/CloudAutonomousVmCluster/ListCloudAutonomousVmClusters) operation to list Autonomous Exadata VM clusters.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation to list Exadata Infrastructures in the Oracle cloud and the  &#91;ListCloudAutonomousVmClusters&#93;(#/en/database/latest/CloudAutonomousVmCluster/ListCloudAutonomousVmClusters) operation to list Autonomous Exadata VM clusters.<br /></td>
 </tr>
 <tr>
     <td><a href="#launch"><CopyableCode code="launch" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-subnetId"><code>subnetId</code></a>, <a href="#parameter-shape"><code>shape</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated** To create a new Autonomous AI Database system on dedicated Exadata Infrastructure, use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) and &#91;CreateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/CreateCloudAutonomousVmCluster) operations instead. Note that to create an Autonomous VM cluster, you must have an existing Exadata Infrastructure resource to contain the VM cluster.&lt;br /&gt;</td>
+    <td>**Deprecated** To create a new Autonomous AI Database system on dedicated Exadata Infrastructure, use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) and &#91;CreateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/CreateCloudAutonomousVmCluster) operations instead. Note that to create an Autonomous VM cluster, you must have an existing Exadata Infrastructure resource to contain the VM cluster.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation to update an Exadata Infrastructure resource and  &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster) operation to update an Autonomous Exadata VM cluster.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation to update an Exadata Infrastructure resource and  &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster) operation to update an Autonomous Exadata VM cluster.<br /></td>
 </tr>
 <tr>
     <td><a href="#terminate"><CopyableCode code="terminate" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** To terminate an Exadata Infrastructure resource in the Oracle cloud, use the &#91;DeleteCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/DeleteCloudExadataInfrastructure) operation. To delete an Autonomous Exadata VM cluster in the Oracle cloud, use the &#91;DeleteCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/DeleteCloudAutonomousVmCluster) operation.&lt;br /&gt;</td>
+    <td>**Deprecated.** To terminate an Exadata Infrastructure resource in the Oracle cloud, use the &#91;DeleteCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/DeleteCloudExadataInfrastructure) operation. To delete an Autonomous Exadata VM cluster in the Oracle cloud, use the &#91;DeleteCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/DeleteCloudAutonomousVmCluster) operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation to move an Exadata infrastructure resource to a different compartment and  &#91;ChangeCloudAutonomousVmClusterCompartment&#93;(#/en/database/latest/CloudAutonomousVmCluster/ChangeCloudAutonomousVmClusterCompartment) operation to move an Autonomous Exadata VM cluster to a different compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation to move an Exadata infrastructure resource to a different compartment and  &#91;ChangeCloudAutonomousVmClusterCompartment&#93;(#/en/database/latest/CloudAutonomousVmCluster/ChangeCloudAutonomousVmClusterCompartment) operation to move an Autonomous Exadata VM cluster to a different compartment.<br />For more information, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_ords_certs"><CopyableCode code="rotate_ords_certs" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterOrdsCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterOrdsCerts) to rotate Oracle REST Data Services (ORDS) certs for an Autonomous Exadata VM cluster instead.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterOrdsCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterOrdsCerts) to rotate Oracle REST Data Services (ORDS) certs for an Autonomous Exadata VM cluster instead.<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_ssl_certs"><CopyableCode code="rotate_ssl_certs" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousExadataInfrastructureId"><code>autonomousExadataInfrastructureId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterSslCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterSslCerts) to rotate SSL certs for an Autonomous Exadata VM cluster instead.&lt;br /&gt;</td>
+    <td>**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterSslCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterSslCerts) to rotate SSL certs for an Autonomous Exadata VM cluster instead.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -439,7 +439,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-**Deprecated.** Use the &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation to get details of an Exadata Infrastructure resource and the &#91;GetCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/GetCloudAutonomousVmCluster) operation to get details of an Autonomous Exadata VM cluster.&lt;br /&gt;
+**Deprecated.** Use the &#91;GetCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/GetCloudExadataInfrastructure) operation to get details of an Exadata Infrastructure resource and the &#91;GetCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/GetCloudAutonomousVmCluster) operation to get details of an Autonomous Exadata VM cluster.<br />
 
 ```sql
 SELECT
@@ -471,7 +471,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-**Deprecated.** Use the &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation to list Exadata Infrastructures in the Oracle cloud and the  &#91;ListCloudAutonomousVmClusters&#93;(#/en/database/latest/CloudAutonomousVmCluster/ListCloudAutonomousVmClusters) operation to list Autonomous Exadata VM clusters.&lt;br /&gt;
+**Deprecated.** Use the &#91;ListCloudExadataInfrastructures&#93;(#/en/database/latest/CloudExadataInfrastructure/ListCloudExadataInfrastructures) operation to list Exadata Infrastructures in the Oracle cloud and the  &#91;ListCloudAutonomousVmClusters&#93;(#/en/database/latest/CloudAutonomousVmCluster/ListCloudAutonomousVmClusters) operation to list Autonomous Exadata VM clusters.<br />
 
 ```sql
 SELECT
@@ -522,7 +522,7 @@ AND displayName = '{{ displayName }}'
 >
 <TabItem value="launch">
 
-**Deprecated** To create a new Autonomous AI Database system on dedicated Exadata Infrastructure, use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) and &#91;CreateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/CreateCloudAutonomousVmCluster) operations instead. Note that to create an Autonomous VM cluster, you must have an existing Exadata Infrastructure resource to contain the VM cluster.&lt;br /&gt;
+**Deprecated** To create a new Autonomous AI Database system on dedicated Exadata Infrastructure, use the &#91;CreateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/CreateCloudExadataInfrastructure) and &#91;CreateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/CreateCloudAutonomousVmCluster) operations instead. Note that to create an Autonomous VM cluster, you must have an existing Exadata Infrastructure resource to contain the VM cluster.<br />
 
 ```sql
 INSERT INTO oci.database.autonomous_exadata_infrastructures (
@@ -677,7 +677,7 @@ zoneId
 >
 <TabItem value="replace">
 
-**Deprecated.** Use the &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation to update an Exadata Infrastructure resource and  &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster) operation to update an Autonomous Exadata VM cluster.&lt;br /&gt;
+**Deprecated.** Use the &#91;UpdateCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/UpdateCloudExadataInfrastructure) operation to update an Exadata Infrastructure resource and  &#91;UpdateCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/UpdateCloudAutonomousVmCluster) operation to update an Autonomous Exadata VM cluster.<br />
 
 ```sql
 REPLACE oci.database.autonomous_exadata_infrastructures
@@ -727,7 +727,7 @@ zoneId;
 >
 <TabItem value="terminate">
 
-**Deprecated.** To terminate an Exadata Infrastructure resource in the Oracle cloud, use the &#91;DeleteCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/DeleteCloudExadataInfrastructure) operation. To delete an Autonomous Exadata VM cluster in the Oracle cloud, use the &#91;DeleteCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/DeleteCloudAutonomousVmCluster) operation.&lt;br /&gt;
+**Deprecated.** To terminate an Exadata Infrastructure resource in the Oracle cloud, use the &#91;DeleteCloudExadataInfrastructure&#93;(#/en/database/latest/CloudExadataInfrastructure/DeleteCloudExadataInfrastructure) operation. To delete an Autonomous Exadata VM cluster in the Oracle cloud, use the &#91;DeleteCloudAutonomousVmCluster&#93;(#/en/database/latest/CloudAutonomousVmCluster/DeleteCloudAutonomousVmCluster) operation.<br />
 
 ```sql
 DELETE FROM oci.database.autonomous_exadata_infrastructures
@@ -752,7 +752,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-**Deprecated.** Use the &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation to move an Exadata infrastructure resource to a different compartment and  &#91;ChangeCloudAutonomousVmClusterCompartment&#93;(#/en/database/latest/CloudAutonomousVmCluster/ChangeCloudAutonomousVmClusterCompartment) operation to move an Autonomous Exadata VM cluster to a different compartment.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;
+**Deprecated.** Use the &#91;ChangeCloudExadataInfrastructureCompartment&#93;(#/en/database/latest/CloudExadataInfrastructure/ChangeCloudExadataInfrastructureCompartment) operation to move an Exadata infrastructure resource to a different compartment and  &#91;ChangeCloudAutonomousVmClusterCompartment&#93;(#/en/database/latest/CloudAutonomousVmCluster/ChangeCloudAutonomousVmClusterCompartment) operation to move an Autonomous Exadata VM cluster to a different compartment.<br />For more information, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br />
 
 ```sql
 EXEC oci.database.autonomous_exadata_infrastructures.change_compartment 
@@ -770,7 +770,7 @@ EXEC oci.database.autonomous_exadata_infrastructures.change_compartment
 </TabItem>
 <TabItem value="rotate_ords_certs">
 
-**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterOrdsCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterOrdsCerts) to rotate Oracle REST Data Services (ORDS) certs for an Autonomous Exadata VM cluster instead.&lt;br /&gt;
+**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterOrdsCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterOrdsCerts) to rotate Oracle REST Data Services (ORDS) certs for an Autonomous Exadata VM cluster instead.<br />
 
 ```sql
 EXEC oci.database.autonomous_exadata_infrastructures.rotate_ords_certs 
@@ -784,7 +784,7 @@ EXEC oci.database.autonomous_exadata_infrastructures.rotate_ords_certs
 </TabItem>
 <TabItem value="rotate_ssl_certs">
 
-**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterSslCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterSslCerts) to rotate SSL certs for an Autonomous Exadata VM cluster instead.&lt;br /&gt;
+**Deprecated.** Use the &#91;RotateCloudAutonomousVmClusterSslCerts&#93;(#/en/database/latest/CloudAutonomousVmCluster/RotateCloudAutonomousVmClusterSslCerts) to rotate SSL certs for an Autonomous Exadata VM cluster instead.<br />
 
 ```sql
 EXEC oci.database.autonomous_exadata_infrastructures.rotate_ssl_certs 

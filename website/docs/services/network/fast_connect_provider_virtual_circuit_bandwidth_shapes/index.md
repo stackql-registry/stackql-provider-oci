@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An individual bandwidth level for virtual circuits.&lt;br /&gt;
+An individual bandwidth level for virtual circuits.<br />
 
 <table>
 <thead>
@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-providerServiceId"><code>providerServiceId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the list of available virtual circuit bandwidth levels for a provider.&lt;br /&gt;You need this information so you can specify your desired bandwidth level (shape) when you create a virtual circuit.&lt;br /&gt;&lt;br /&gt;For more information about virtual circuits, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;</td>
+    <td>Gets the list of available virtual circuit bandwidth levels for a provider.<br />You need this information so you can specify your desired bandwidth level (shape) when you create a virtual circuit.<br /><br />For more information about virtual circuits, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Gets the list of available virtual circuit bandwidth levels for a provider.&lt;br /&gt;You need this information so you can specify your desired bandwidth level (shape) when you create a virtual circuit.&lt;br /&gt;&lt;br /&gt;For more information about virtual circuits, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;
+Gets the list of available virtual circuit bandwidth levels for a provider.<br />You need this information so you can specify your desired bandwidth level (shape) when you create a virtual circuit.<br /><br />For more information about virtual circuits, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br />
 
 ```sql
 SELECT

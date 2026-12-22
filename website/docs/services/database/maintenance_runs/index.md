@@ -217,7 +217,7 @@ Information about the specified maintenance run.
 </TabItem>
 <TabItem value="list">
 
-Details of a maintenance run.&lt;br /&gt;
+Details of a maintenance run.<br />
 
 <table>
 <thead>
@@ -420,14 +420,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-targetResourceId"><code>targetResourceId</code></a>, <a href="#parameter-targetResourceType"><code>targetResourceType</code></a>, <a href="#parameter-maintenanceType"><code>maintenanceType</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-isLocalAdg"><code>isLocalAdg</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-maintenanceSubtype"><code>maintenanceSubtype</code></a></td>
-    <td>Gets a list of the maintenance runs in the specified compartment.&lt;br /&gt;</td>
+    <td>Gets a list of the maintenance runs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-targetResourceId"><code>targetResourceId</code></a>, <a href="#parameter-timeScheduled"><code>timeScheduled</code></a>, <a href="#parameter-patchType"><code>patchType</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a maintenance run with one of the following:&lt;br /&gt;1. The latest available release update patch (RUP) for the Autonomous Container Database.&lt;br /&gt;2. The latest available RUP and DST time-zone (TZ) file updates for the Autonomous Container Database.&lt;br /&gt;3. The DST TZ file updates for the Autonomous Container Database.&lt;br /&gt;</td>
+    <td>Creates a maintenance run with one of the following:<br />1. The latest available release update patch (RUP) for the Autonomous Container Database.<br />2. The latest available RUP and DST time-zone (TZ) file updates for the Autonomous Container Database.<br />3. The DST TZ file updates for the Autonomous Container Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -595,7 +595,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Gets a list of the maintenance runs in the specified compartment.&lt;br /&gt;
+Gets a list of the maintenance runs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -662,7 +662,7 @@ AND maintenanceSubtype = '{{ maintenanceSubtype }}'
 >
 <TabItem value="create">
 
-Creates a maintenance run with one of the following:&lt;br /&gt;1. The latest available release update patch (RUP) for the Autonomous Container Database.&lt;br /&gt;2. The latest available RUP and DST time-zone (TZ) file updates for the Autonomous Container Database.&lt;br /&gt;3. The DST TZ file updates for the Autonomous Container Database.&lt;br /&gt;
+Creates a maintenance run with one of the following:<br />1. The latest available release update patch (RUP) for the Autonomous Container Database.<br />2. The latest available RUP and DST time-zone (TZ) file updates for the Autonomous Container Database.<br />3. The DST TZ file updates for the Autonomous Container Database.<br />
 
 ```sql
 INSERT INTO oci.database.maintenance_runs (

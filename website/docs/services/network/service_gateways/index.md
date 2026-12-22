@@ -112,7 +112,7 @@ The service gateway was retrieved.
 </TabItem>
 <TabItem value="list">
 
-Represents a router that lets your VCN privately access specific Oracle services such as Object&lt;br /&gt;Storage without exposing the VCN to the public internet. Traffic leaving the VCN and destined&lt;br /&gt;for a supported Oracle service (use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to&lt;br /&gt;find available service CIDR labels) is routed through the service gateway and does not traverse the internet.&lt;br /&gt;The instances in the VCN do not need to have public IP addresses nor be in a public subnet. The VCN does not&lt;br /&gt;need an internet gateway for this traffic. For more information, see&lt;br /&gt;&#91;Access to Oracle Services: Service Gateway&#93;(/iaas/Content/Network/Tasks/servicegateway.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+Represents a router that lets your VCN privately access specific Oracle services such as Object<br />Storage without exposing the VCN to the public internet. Traffic leaving the VCN and destined<br />for a supported Oracle service (use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to<br />find available service CIDR labels) is routed through the service gateway and does not traverse the internet.<br />The instances in the VCN do not need to have public IP addresses nor be in a public subnet. The VCN does not<br />need an internet gateway for this traffic. For more information, see<br />&#91;Access to Oracle Services: Service Gateway&#93;(/iaas/Content/Network/Tasks/servicegateway.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -210,49 +210,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the service gateways in the specified compartment. You may optionally specify a VCN OCID&lt;br /&gt;to filter the results by VCN.&lt;br /&gt;</td>
+    <td>Lists the service gateways in the specified compartment. You may optionally specify a VCN OCID<br />to filter the results by VCN.<br /></td>
 </tr>
 <tr>
     <td><a href="#attach"><CopyableCode code="attach" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-serviceGatewayId"><code>serviceGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-serviceId"><code>serviceId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Adds the specified &#91;Service&#93;(#/en/iaas/latest/Service/) to the list of enabled&lt;br /&gt;`Service` objects for the specified gateway. You must also set up a route rule with the&lt;br /&gt;`cidrBlock` of the `Service` as the rule's destination and the service gateway as the rule's&lt;br /&gt;target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).&lt;br /&gt;&lt;br /&gt;**Note:** The `AttachServiceId` operation is an easy way to add an individual `Service` to&lt;br /&gt;the service gateway. Compare it with&lt;br /&gt;&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces&lt;br /&gt;the entire existing list of enabled `Service` objects with the list that you provide in the&lt;br /&gt;`Update` call.&lt;br /&gt;</td>
+    <td>Adds the specified &#91;Service&#93;(#/en/iaas/latest/Service/) to the list of enabled<br />`Service` objects for the specified gateway. You must also set up a route rule with the<br />`cidrBlock` of the `Service` as the rule's destination and the service gateway as the rule's<br />target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).<br /><br />**Note:** The `AttachServiceId` operation is an easy way to add an individual `Service` to<br />the service gateway. Compare it with<br />&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces<br />the entire existing list of enabled `Service` objects with the list that you provide in the<br />`Update` call.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-services"><code>services</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new service gateway in the specified compartment.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the service gateway to reside. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the service gateway, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to find service CIDR labels&lt;br /&gt;available in the region.&lt;br /&gt;</td>
+    <td>Creates a new service gateway in the specified compartment.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the service gateway to reside. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the service gateway, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />Use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to find service CIDR labels<br />available in the region.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-serviceGatewayId"><code>serviceGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified service gateway. The information you provide overwrites the existing&lt;br /&gt;attributes of the gateway.&lt;br /&gt;</td>
+    <td>Updates the specified service gateway. The information you provide overwrites the existing<br />attributes of the gateway.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-serviceGatewayId"><code>serviceGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified service gateway. There must not be a route table that lists the service&lt;br /&gt;gateway as a target.&lt;br /&gt;</td>
+    <td>Deletes the specified service gateway. There must not be a route table that lists the service<br />gateway as a target.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-serviceGatewayId"><code>serviceGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a service gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a service gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#detach_service_id"><CopyableCode code="detach_service_id" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-serviceGatewayId"><code>serviceGatewayId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-serviceId"><code>serviceId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removes the specified &#91;Service&#93;(#/en/iaas/latest/Service/) from the list of enabled&lt;br /&gt;`Service` objects for the specified gateway. You do not need to remove any route&lt;br /&gt;rules that specify this `Service` object's `cidrBlock` as the destination CIDR. However, consider&lt;br /&gt;removing the rules if your intent is to permanently disable use of the `Service` through this&lt;br /&gt;service gateway.&lt;br /&gt;&lt;br /&gt;**Note:** The `DetachServiceId` operation is an easy way to remove an individual `Service` from&lt;br /&gt;the service gateway. Compare it with&lt;br /&gt;&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces&lt;br /&gt;the entire existing list of enabled `Service` objects with the list that you provide in the&lt;br /&gt;`Update` call. `UpdateServiceGateway` also lets you block all traffic through the service&lt;br /&gt;gateway without having to remove each of the individual `Service` objects.&lt;br /&gt;</td>
+    <td>Removes the specified &#91;Service&#93;(#/en/iaas/latest/Service/) from the list of enabled<br />`Service` objects for the specified gateway. You do not need to remove any route<br />rules that specify this `Service` object's `cidrBlock` as the destination CIDR. However, consider<br />removing the rules if your intent is to permanently disable use of the `Service` through this<br />service gateway.<br /><br />**Note:** The `DetachServiceId` operation is an easy way to remove an individual `Service` from<br />the service gateway. Compare it with<br />&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces<br />the entire existing list of enabled `Service` objects with the list that you provide in the<br />`Update` call. `UpdateServiceGateway` also lets you block all traffic through the service<br />gateway without having to remove each of the individual `Service` objects.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -367,7 +367,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the service gateways in the specified compartment. You may optionally specify a VCN OCID&lt;br /&gt;to filter the results by VCN.&lt;br /&gt;
+Lists the service gateways in the specified compartment. You may optionally specify a VCN OCID<br />to filter the results by VCN.<br />
 
 ```sql
 SELECT
@@ -409,7 +409,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="attach">
 
-Adds the specified &#91;Service&#93;(#/en/iaas/latest/Service/) to the list of enabled&lt;br /&gt;`Service` objects for the specified gateway. You must also set up a route rule with the&lt;br /&gt;`cidrBlock` of the `Service` as the rule's destination and the service gateway as the rule's&lt;br /&gt;target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).&lt;br /&gt;&lt;br /&gt;**Note:** The `AttachServiceId` operation is an easy way to add an individual `Service` to&lt;br /&gt;the service gateway. Compare it with&lt;br /&gt;&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces&lt;br /&gt;the entire existing list of enabled `Service` objects with the list that you provide in the&lt;br /&gt;`Update` call.&lt;br /&gt;
+Adds the specified &#91;Service&#93;(#/en/iaas/latest/Service/) to the list of enabled<br />`Service` objects for the specified gateway. You must also set up a route rule with the<br />`cidrBlock` of the `Service` as the rule's destination and the service gateway as the rule's<br />target. See &#91;Route Table&#93;(#/en/iaas/latest/RouteTable/).<br /><br />**Note:** The `AttachServiceId` operation is an easy way to add an individual `Service` to<br />the service gateway. Compare it with<br />&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces<br />the entire existing list of enabled `Service` objects with the list that you provide in the<br />`Update` call.<br />
 
 ```sql
 INSERT INTO oci.network.service_gateways (
@@ -440,7 +440,7 @@ vcnId
 </TabItem>
 <TabItem value="create">
 
-Creates a new service gateway in the specified compartment.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the service gateway to reside. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the service gateway, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;Use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to find service CIDR labels&lt;br /&gt;available in the region.&lt;br /&gt;
+Creates a new service gateway in the specified compartment.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the service gateway to reside. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the service gateway, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /><br />Use the &#91;ListServices&#93;(#/en/iaas/latest/Service/ListServices) operation to find service CIDR labels<br />available in the region.<br />
 
 ```sql
 INSERT INTO oci.network.service_gateways (
@@ -564,7 +564,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified service gateway. The information you provide overwrites the existing&lt;br /&gt;attributes of the gateway.&lt;br /&gt;
+Updates the specified service gateway. The information you provide overwrites the existing<br />attributes of the gateway.<br />
 
 ```sql
 REPLACE oci.network.service_gateways
@@ -606,7 +606,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified service gateway. There must not be a route table that lists the service&lt;br /&gt;gateway as a target.&lt;br /&gt;
+Deletes the specified service gateway. There must not be a route table that lists the service<br />gateway as a target.<br />
 
 ```sql
 DELETE FROM oci.network.service_gateways
@@ -630,7 +630,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a service gateway into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a service gateway into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.service_gateways.change_compartment 
@@ -647,7 +647,7 @@ EXEC oci.network.service_gateways.change_compartment
 </TabItem>
 <TabItem value="detach_service_id">
 
-Removes the specified &#91;Service&#93;(#/en/iaas/latest/Service/) from the list of enabled&lt;br /&gt;`Service` objects for the specified gateway. You do not need to remove any route&lt;br /&gt;rules that specify this `Service` object's `cidrBlock` as the destination CIDR. However, consider&lt;br /&gt;removing the rules if your intent is to permanently disable use of the `Service` through this&lt;br /&gt;service gateway.&lt;br /&gt;&lt;br /&gt;**Note:** The `DetachServiceId` operation is an easy way to remove an individual `Service` from&lt;br /&gt;the service gateway. Compare it with&lt;br /&gt;&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces&lt;br /&gt;the entire existing list of enabled `Service` objects with the list that you provide in the&lt;br /&gt;`Update` call. `UpdateServiceGateway` also lets you block all traffic through the service&lt;br /&gt;gateway without having to remove each of the individual `Service` objects.&lt;br /&gt;
+Removes the specified &#91;Service&#93;(#/en/iaas/latest/Service/) from the list of enabled<br />`Service` objects for the specified gateway. You do not need to remove any route<br />rules that specify this `Service` object's `cidrBlock` as the destination CIDR. However, consider<br />removing the rules if your intent is to permanently disable use of the `Service` through this<br />service gateway.<br /><br />**Note:** The `DetachServiceId` operation is an easy way to remove an individual `Service` from<br />the service gateway. Compare it with<br />&#91;UpdateServiceGateway&#93;(#/en/iaas/latest/ServiceGateway/UpdateServiceGateway), which replaces<br />the entire existing list of enabled `Service` objects with the list that you provide in the<br />`Update` call. `UpdateServiceGateway` also lets you block all traffic through the service<br />gateway without having to remove each of the individual `Service` objects.<br />
 
 ```sql
 EXEC oci.network.service_gateways.detach_service_id 

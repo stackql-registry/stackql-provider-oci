@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the available FastConnect locations for cross-connect installation. You need&lt;br /&gt;this information so you can specify your desired location when you create a cross-connect.&lt;br /&gt;</td>
+    <td>Lists the available FastConnect locations for cross-connect installation. You need<br />this information so you can specify your desired location when you create a cross-connect.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the available FastConnect locations for cross-connect installation. You need&lt;br /&gt;this information so you can specify your desired location when you create a cross-connect.&lt;br /&gt;
+Lists the available FastConnect locations for cross-connect installation. You need<br />this information so you can specify your desired location when you create a cross-connect.<br />
 
 ```sql
 SELECT

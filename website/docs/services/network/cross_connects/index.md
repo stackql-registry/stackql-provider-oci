@@ -137,7 +137,7 @@ The cross-connect was retrieved.
 </TabItem>
 <TabItem value="list">
 
-For use with Oracle Cloud Infrastructure FastConnect. A cross-connect represents a&lt;br /&gt;physical connection between an existing network and Oracle. Customers who are colocated&lt;br /&gt;with Oracle in a FastConnect location create and use cross-connects. For more&lt;br /&gt;information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;Oracle recommends you create each cross-connect in a&lt;br /&gt;&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation&lt;br /&gt;with the connection.&lt;br /&gt;&lt;br /&gt;**Note:** If you're a provider who is setting up a physical connection to Oracle so customers&lt;br /&gt;can use FastConnect over the connection, be aware that your connection is modeled the&lt;br /&gt;same way as a colocated customer's (with `CrossConnect` and `CrossConnectGroup` objects, and so on).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+For use with Oracle Cloud Infrastructure FastConnect. A cross-connect represents a<br />physical connection between an existing network and Oracle. Customers who are colocated<br />with Oracle in a FastConnect location create and use cross-connects. For more<br />information, see &#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />Oracle recommends you create each cross-connect in a<br />&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation<br />with the connection.<br /><br />**Note:** If you're a provider who is setting up a physical connection to Oracle so customers<br />can use FastConnect over the connection, be aware that your connection is modeled the<br />same way as a colocated customer's (with `CrossConnect` and `CrossConnectGroup` objects, and so on).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -260,14 +260,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-crossConnectGroupId"><code>crossConnectGroupId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the cross-connects in the specified compartment. You can filter the list&lt;br /&gt;by specifying the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of a cross-connect group.&lt;br /&gt;</td>
+    <td>Lists the cross-connects in the specified compartment. You can filter the list<br />by specifying the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of a cross-connect group.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-locationName"><code>locationName</code></a>, <a href="#parameter-portSpeedShapeName"><code>portSpeedShapeName</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new cross-connect. Oracle recommends you create each cross-connect in a&lt;br /&gt;&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation&lt;br /&gt;with the connection.&lt;br /&gt;&lt;br /&gt;After creating the `CrossConnect` object, you need to go the FastConnect location&lt;br /&gt;and request to have the physical cable installed. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the cross-connect to reside. If you're&lt;br /&gt;not sure which compartment to use, put the cross-connect in the&lt;br /&gt;same compartment with your VCN. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the cross-connect.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new cross-connect. Oracle recommends you create each cross-connect in a<br />&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation<br />with the connection.<br /><br />After creating the `CrossConnect` object, you need to go the FastConnect location<br />and request to have the physical cable installed. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the cross-connect to reside. If you're<br />not sure which compartment to use, put the cross-connect in the<br />same compartment with your VCN. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the cross-connect.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
@@ -281,14 +281,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-crossConnectId"><code>crossConnectId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified cross-connect. It must not be mapped to a&lt;br /&gt;&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).&lt;br /&gt;</td>
+    <td>Deletes the specified cross-connect. It must not be mapped to a<br />&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-crossConnectId"><code>crossConnectId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a cross-connect into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a cross-connect into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -413,7 +413,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the cross-connects in the specified compartment. You can filter the list&lt;br /&gt;by specifying the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of a cross-connect group.&lt;br /&gt;
+Lists the cross-connects in the specified compartment. You can filter the list<br />by specifying the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of a cross-connect group.<br />
 
 ```sql
 SELECT
@@ -460,7 +460,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new cross-connect. Oracle recommends you create each cross-connect in a&lt;br /&gt;&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation&lt;br /&gt;with the connection.&lt;br /&gt;&lt;br /&gt;After creating the `CrossConnect` object, you need to go the FastConnect location&lt;br /&gt;and request to have the physical cable installed. For more information, see&lt;br /&gt;&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the&lt;br /&gt;compartment where you want the cross-connect to reside. If you're&lt;br /&gt;not sure which compartment to use, put the cross-connect in the&lt;br /&gt;same compartment with your VCN. For more information about&lt;br /&gt;compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the cross-connect.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new cross-connect. Oracle recommends you create each cross-connect in a<br />&#91;CrossConnectGroup&#93;(#/en/iaas/latest/CrossConnectGroup) so you can use link aggregation<br />with the connection.<br /><br />After creating the `CrossConnect` object, you need to go the FastConnect location<br />and request to have the physical cable installed. For more information, see<br />&#91;FastConnect Overview&#93;(/iaas/Content/Network/Concepts/fastconnect.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the<br />compartment where you want the cross-connect to reside. If you're<br />not sure which compartment to use, put the cross-connect in the<br />same compartment with your VCN. For more information about<br />compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the cross-connect.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.cross_connects (
@@ -665,7 +665,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified cross-connect. It must not be mapped to a&lt;br /&gt;&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).&lt;br /&gt;
+Deletes the specified cross-connect. It must not be mapped to a<br />&#91;VirtualCircuit&#93;(#/en/iaas/latest/VirtualCircuit/).<br />
 
 ```sql
 DELETE FROM oci.network.cross_connects
@@ -688,7 +688,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="change_compartment">
 
-Moves a cross-connect into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a cross-connect into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.cross_connects.change_compartment 

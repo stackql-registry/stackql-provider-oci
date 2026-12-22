@@ -55,7 +55,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the state of the specified user.&lt;br /&gt;</td>
+    <td>Updates the state of the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="replace">
 
-Updates the state of the specified user.&lt;br /&gt;
+Updates the state of the specified user.<br />
 
 ```sql
 REPLACE oci.identity.user_states

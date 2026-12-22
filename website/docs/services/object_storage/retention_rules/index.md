@@ -170,21 +170,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a></td>
-    <td>List the retention rules for a bucket. The retention rules are sorted based on creation time,&lt;br /&gt;with the most recently created retention rule returned first.&lt;br /&gt;</td>
+    <td>List the retention rules for a bucket. The retention rules are sorted based on creation time,<br />with the most recently created retention rule returned first.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Creates a new retention rule in the specified bucket. The new rule will take effect typically within 30 seconds.&lt;br /&gt;Note that a maximum of 100 rules are supported on a bucket.&lt;br /&gt;</td>
+    <td>Creates a new retention rule in the specified bucket. The new rule will take effect typically within 30 seconds.<br />Note that a maximum of 100 rules are supported on a bucket.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-bucketName"><code>bucketName</code></a>, <a href="#parameter-retentionRuleId"><code>retentionRuleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Updates the specified retention rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;</td>
+    <td>Updates the specified retention rule. Rule changes take effect typically within 30 seconds.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -280,7 +280,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-List the retention rules for a bucket. The retention rules are sorted based on creation time,&lt;br /&gt;with the most recently created retention rule returned first.&lt;br /&gt;
+List the retention rules for a bucket. The retention rules are sorted based on creation time,<br />with the most recently created retention rule returned first.<br />
 
 ```sql
 SELECT
@@ -313,7 +313,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new retention rule in the specified bucket. The new rule will take effect typically within 30 seconds.&lt;br /&gt;Note that a maximum of 100 rules are supported on a bucket.&lt;br /&gt;
+Creates a new retention rule in the specified bucket. The new rule will take effect typically within 30 seconds.<br />Note that a maximum of 100 rules are supported on a bucket.<br />
 
 ```sql
 INSERT INTO oci.object_storage.retention_rules (
@@ -398,7 +398,7 @@ timeRuleLocked
 >
 <TabItem value="replace">
 
-Updates the specified retention rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;
+Updates the specified retention rule. Rule changes take effect typically within 30 seconds.<br />
 
 ```sql
 REPLACE oci.object_storage.retention_rules

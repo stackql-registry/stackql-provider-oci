@@ -97,7 +97,7 @@ The maintenance update history details for the specified update history entry.
 </TabItem>
 <TabItem value="list">
 
-The record of an maintenance update action on a specified cloud VM cluster. Applies to Exadata Cloud Service instances only.&lt;br /&gt;
+The record of an maintenance update action on a specified cloud VM cluster. Applies to Exadata Cloud Service instances only.<br />
 
 <table>
 <thead>
@@ -173,14 +173,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloudVmClusterId"><code>cloudVmClusterId</code></a>, <a href="#parameter-updateHistoryEntryId"><code>updateHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the maintenance update history details for the specified update history entry. Applies to Exadata Cloud Service instances only.&lt;br /&gt;</td>
+    <td>Gets the maintenance update history details for the specified update history entry. Applies to Exadata Cloud Service instances only.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloudVmClusterId"><code>cloudVmClusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-updateType"><code>updateType</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the history of the maintenance update actions performed on the specified cloud VM cluster. Applies to Exadata Cloud Service instances only.&lt;br /&gt;</td>
+    <td>Gets the history of the maintenance update actions performed on the specified cloud VM cluster. Applies to Exadata Cloud Service instances only.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -247,7 +247,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the maintenance update history details for the specified update history entry. Applies to Exadata Cloud Service instances only.&lt;br /&gt;
+Gets the maintenance update history details for the specified update history entry. Applies to Exadata Cloud Service instances only.<br />
 
 ```sql
 SELECT
@@ -269,7 +269,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets the history of the maintenance update actions performed on the specified cloud VM cluster. Applies to Exadata Cloud Service instances only.&lt;br /&gt;
+Gets the history of the maintenance update actions performed on the specified cloud VM cluster. Applies to Exadata Cloud Service instances only.<br />
 
 ```sql
 SELECT

@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified user's console password information. The returned object contains the user's OCID,&lt;br /&gt;but not the password itself. The actual password is returned only when created or reset.&lt;br /&gt;</td>
+    <td>Gets the specified user's console password information. The returned object contains the user's OCID,<br />but not the password itself. The actual password is returned only when created or reset.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified user's console password information. The returned object contains the user's OCID,&lt;br /&gt;but not the password itself. The actual password is returned only when created or reset.&lt;br /&gt;
+Gets the specified user's console password information. The returned object contains the user's OCID,<br />but not the password itself. The actual password is returned only when created or reset.<br />
 
 ```sql
 SELECT

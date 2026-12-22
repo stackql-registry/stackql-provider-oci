@@ -228,77 +228,77 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified vault's configuration information.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Gets the specified vault's configuration information.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the vaults in the specified compartment.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Lists the vaults in the specified compartment.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-vaultType"><code>vaultType</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new vault. The type of vault you create determines key placement, pricing, and&lt;br /&gt;available options. Options include storage isolation, a dedicated service endpoint instead&lt;br /&gt;of a shared service endpoint for API calls, and either a dedicated hardware security module&lt;br /&gt;(HSM) or a multitenant HSM.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Creates a new vault. The type of vault you create determines key placement, pricing, and<br />available options. Options include storage isolation, a dedicated service endpoint instead<br />of a shared service endpoint for API calls, and either a dedicated hardware security module<br />(HSM) or a multitenant HSM.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the properties of a vault. Specifically, you can update the&lt;br /&gt;`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,&lt;br /&gt;the vault must be in an ACTIVE or CREATING state to be updated.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Updates the properties of a vault. Specifically, you can update the<br />`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,<br />the vault must be in an ACTIVE or CREATING state to be updated.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#restore_vault_from_file"><CopyableCode code="restore_vault_from_file" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-content-length"><code>content-length</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-content-md5"><code>content-md5</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Restores a vault from an encrypted backup file. If a vault&lt;br /&gt;with the same OCID already exists, this operation returns a response with a&lt;br /&gt;409 HTTP status error code.&lt;br /&gt;</td>
+    <td>Restores a vault from an encrypted backup file. If a vault<br />with the same OCID already exists, this operation returns a response with a<br />409 HTTP status error code.<br /></td>
 </tr>
 <tr>
     <td><a href="#restore_vault_from_object_store"><CopyableCode code="restore_vault_from_object_store" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Restores a vault from an encrypted backup file stored in Oracle Cloud Infrastructure Object&lt;br /&gt;Storage. If a vault with the same OCID already exists, this operation returns&lt;br /&gt;a response with a 409 HTTP status error code.&lt;br /&gt;</td>
+    <td>Restores a vault from an encrypted backup file stored in Oracle Cloud Infrastructure Object<br />Storage. If a vault with the same OCID already exists, this operation returns<br />a response with a 409 HTTP status error code.<br /></td>
 </tr>
 <tr>
     <td><a href="#backup_vault"><CopyableCode code="backup_vault" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Backs up an encrypted file that contains all the metadata of a vault so that you can restore the vault later.&lt;br /&gt;You can backup a vault whether or not it contains keys. This operation only backs up the&lt;br /&gt;metadata of the vault, and does not include key metadata.&lt;br /&gt;</td>
+    <td>Backs up an encrypted file that contains all the metadata of a vault so that you can restore the vault later.<br />You can backup a vault whether or not it contains keys. This operation only backs up the<br />metadata of the vault, and does not include key metadata.<br /></td>
 </tr>
 <tr>
     <td><a href="#cancel_vault_deletion"><CopyableCode code="cancel_vault_deletion" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Cancels the scheduled deletion of the specified vault. Canceling a scheduled deletion&lt;br /&gt;restores the vault and all keys in it to their respective states from before their&lt;br /&gt;scheduled deletion. All keys that were scheduled for deletion prior to vault&lt;br /&gt;deletion retain their lifecycle state and time of deletion.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Cancels the scheduled deletion of the specified vault. Canceling a scheduled deletion<br />restores the vault and all keys in it to their respective states from before their<br />scheduled deletion. All keys that were scheduled for deletion prior to vault<br />deletion retain their lifecycle state and time of deletion.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a vault into a different compartment within the same tenancy. For information about&lt;br /&gt;moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When provided, if-match is checked against the ETag values of the resource.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Moves a vault into a different compartment within the same tenancy. For information about<br />moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When provided, if-match is checked against the ETag values of the resource.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete_vault_replica"><CopyableCode code="delete_vault_replica" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-replicaRegion"><code>replicaRegion</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Deletes a vault replica&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Deletes a vault replica<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#schedule_vault_deletion"><CopyableCode code="schedule_vault_deletion" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vaultId"><code>vaultId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Schedules the deletion of the specified vault. This sets the lifecycle state of the vault and all keys in it&lt;br /&gt;that are not already scheduled for deletion to `PENDING_DELETION` and then deletes them after the&lt;br /&gt;retention period ends. The lifecycle state and time of deletion for keys already scheduled for deletion won't&lt;br /&gt;change. If any keys in the vault are scheduled to be deleted after the specified time of&lt;br /&gt;deletion for the vault, the call is rejected with the error code 409.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;</td>
+    <td>Schedules the deletion of the specified vault. This sets the lifecycle state of the vault and all keys in it<br />that are not already scheduled for deletion to `PENDING_DELETION` and then deletes them after the<br />retention period ends. The lifecycle state and time of deletion for keys already scheduled for deletion won't<br />change. If any keys in the vault are scheduled to be deleted after the specified time of<br />deletion for the vault, the call is rejected with the error code 409.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -390,7 +390,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified vault's configuration information.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Gets the specified vault's configuration information.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -419,7 +419,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the vaults in the specified compartment.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning read operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;read operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Lists the vaults in the specified compartment.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning read operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />read operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -459,7 +459,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new vault. The type of vault you create determines key placement, pricing, and&lt;br /&gt;available options. Options include storage isolation, a dedicated service endpoint instead&lt;br /&gt;of a shared service endpoint for API calls, and either a dedicated hardware security module&lt;br /&gt;(HSM) or a multitenant HSM.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Creates a new vault. The type of vault you create determines key placement, pricing, and<br />available options. Options include storage isolation, a dedicated service endpoint instead<br />of a shared service endpoint for API calls, and either a dedicated hardware security module<br />(HSM) or a multitenant HSM.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 INSERT INTO oci.kms.vaults (
@@ -571,7 +571,7 @@ wrappingkeyId
 >
 <TabItem value="replace">
 
-Updates the properties of a vault. Specifically, you can update the&lt;br /&gt;`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,&lt;br /&gt;the vault must be in an ACTIVE or CREATING state to be updated.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Updates the properties of a vault. Specifically, you can update the<br />`displayName`, `freeformTags`, and `definedTags` properties. Furthermore,<br />the vault must be in an ACTIVE or CREATING state to be updated.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 REPLACE oci.kms.vaults
@@ -622,7 +622,7 @@ wrappingkeyId;
 >
 <TabItem value="restore_vault_from_file">
 
-Restores a vault from an encrypted backup file. If a vault&lt;br /&gt;with the same OCID already exists, this operation returns a response with a&lt;br /&gt;409 HTTP status error code.&lt;br /&gt;
+Restores a vault from an encrypted backup file. If a vault<br />with the same OCID already exists, this operation returns a response with a<br />409 HTTP status error code.<br />
 
 ```sql
 EXEC oci.kms.vaults.restore_vault_from_file 
@@ -638,7 +638,7 @@ EXEC oci.kms.vaults.restore_vault_from_file
 </TabItem>
 <TabItem value="restore_vault_from_object_store">
 
-Restores a vault from an encrypted backup file stored in Oracle Cloud Infrastructure Object&lt;br /&gt;Storage. If a vault with the same OCID already exists, this operation returns&lt;br /&gt;a response with a 409 HTTP status error code.&lt;br /&gt;
+Restores a vault from an encrypted backup file stored in Oracle Cloud Infrastructure Object<br />Storage. If a vault with the same OCID already exists, this operation returns<br />a response with a 409 HTTP status error code.<br />
 
 ```sql
 EXEC oci.kms.vaults.restore_vault_from_object_store 
@@ -656,7 +656,7 @@ EXEC oci.kms.vaults.restore_vault_from_object_store
 </TabItem>
 <TabItem value="backup_vault">
 
-Backs up an encrypted file that contains all the metadata of a vault so that you can restore the vault later.&lt;br /&gt;You can backup a vault whether or not it contains keys. This operation only backs up the&lt;br /&gt;metadata of the vault, and does not include key metadata.&lt;br /&gt;
+Backs up an encrypted file that contains all the metadata of a vault so that you can restore the vault later.<br />You can backup a vault whether or not it contains keys. This operation only backs up the<br />metadata of the vault, and does not include key metadata.<br />
 
 ```sql
 EXEC oci.kms.vaults.backup_vault 
@@ -675,7 +675,7 @@ EXEC oci.kms.vaults.backup_vault
 </TabItem>
 <TabItem value="cancel_vault_deletion">
 
-Cancels the scheduled deletion of the specified vault. Canceling a scheduled deletion&lt;br /&gt;restores the vault and all keys in it to their respective states from before their&lt;br /&gt;scheduled deletion. All keys that were scheduled for deletion prior to vault&lt;br /&gt;deletion retain their lifecycle state and time of deletion.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Cancels the scheduled deletion of the specified vault. Canceling a scheduled deletion<br />restores the vault and all keys in it to their respective states from before their<br />scheduled deletion. All keys that were scheduled for deletion prior to vault<br />deletion retain their lifecycle state and time of deletion.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 EXEC oci.kms.vaults.cancel_vault_deletion 
@@ -689,7 +689,7 @@ EXEC oci.kms.vaults.cancel_vault_deletion
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a vault into a different compartment within the same tenancy. For information about&lt;br /&gt;moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;&lt;br /&gt;When provided, if-match is checked against the ETag values of the resource.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Moves a vault into a different compartment within the same tenancy. For information about<br />moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /><br />When provided, if-match is checked against the ETag values of the resource.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 EXEC oci.kms.vaults.change_compartment 
@@ -707,7 +707,7 @@ EXEC oci.kms.vaults.change_compartment
 </TabItem>
 <TabItem value="delete_vault_replica">
 
-Deletes a vault replica&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Deletes a vault replica<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 EXEC oci.kms.vaults.delete_vault_replica 
@@ -725,7 +725,7 @@ EXEC oci.kms.vaults.delete_vault_replica
 </TabItem>
 <TabItem value="schedule_vault_deletion">
 
-Schedules the deletion of the specified vault. This sets the lifecycle state of the vault and all keys in it&lt;br /&gt;that are not already scheduled for deletion to `PENDING_DELETION` and then deletes them after the&lt;br /&gt;retention period ends. The lifecycle state and time of deletion for keys already scheduled for deletion won't&lt;br /&gt;change. If any keys in the vault are scheduled to be deleted after the specified time of&lt;br /&gt;deletion for the vault, the call is rejected with the error code 409.&lt;br /&gt;&lt;br /&gt;As a provisioning operation, this call is subject to a Key Management limit that applies to&lt;br /&gt;the total number of requests across all provisioning write operations. Key Management might&lt;br /&gt;throttle this call to reject an otherwise valid request when the total rate of provisioning&lt;br /&gt;write operations exceeds 10 requests per second for a given tenancy.&lt;br /&gt;
+Schedules the deletion of the specified vault. This sets the lifecycle state of the vault and all keys in it<br />that are not already scheduled for deletion to `PENDING_DELETION` and then deletes them after the<br />retention period ends. The lifecycle state and time of deletion for keys already scheduled for deletion won't<br />change. If any keys in the vault are scheduled to be deleted after the specified time of<br />deletion for the vault, the call is rejected with the error code 409.<br /><br />As a provisioning operation, this call is subject to a Key Management limit that applies to<br />the total number of requests across all provisioning write operations. Key Management might<br />throttle this call to reject an otherwise valid request when the total rate of provisioning<br />write operations exceeds 10 requests per second for a given tenancy.<br />
 
 ```sql
 EXEC oci.kms.vaults.schedule_vault_deletion 

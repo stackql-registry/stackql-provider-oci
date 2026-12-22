@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-One or more isolated, fault-tolerant Oracle data centers that host cloud resources such as instances, volumes,&lt;br /&gt;and subnets. A region contains several Availability Domains. For more information, see&lt;br /&gt;&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;
+One or more isolated, fault-tolerant Oracle data centers that host cloud resources such as instances, volumes,<br />and subnets. A region contains several Availability Domains. For more information, see<br />&#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br />
 
 <table>
 <thead>
@@ -91,7 +91,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the availability domains in your tenancy. Specify the OCID of either the tenancy or another&lt;br /&gt;of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;Note that the order of the results returned can change if availability domains are added or removed; therefore, do not&lt;br /&gt;create a dependency on the list order.&lt;br /&gt;</td>
+    <td>Lists the availability domains in your tenancy. Specify the OCID of either the tenancy or another<br />of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />Note that the order of the results returned can change if availability domains are added or removed; therefore, do not<br />create a dependency on the list order.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the availability domains in your tenancy. Specify the OCID of either the tenancy or another&lt;br /&gt;of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;Note that the order of the results returned can change if availability domains are added or removed; therefore, do not&lt;br /&gt;create a dependency on the list order.&lt;br /&gt;
+Lists the availability domains in your tenancy. Specify the OCID of either the tenancy or another<br />of your compartments as the value for the compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />Note that the order of the results returned can change if availability domains are added or removed; therefore, do not<br />create a dependency on the list order.<br />
 
 ```sql
 SELECT

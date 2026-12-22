@@ -59,7 +59,7 @@ A secret bundle.
 <tr>
     <td><CopyableCode code="secretBundleContent" /></td>
     <td><code>object</code></td>
-    <td>The contents of the secret. (x-example: &#123;&lt;br /&gt;  "contentType": "BASE64"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The contents of the secret. (x-example: &#123;<br />  "contentType": "BASE64"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="secretId" /></td>
@@ -121,7 +121,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-secretId"><code>secretId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-versionNumber"><code>versionNumber</code></a>, <a href="#parameter-secretVersionName"><code>secretVersionName</code></a>, <a href="#parameter-stage"><code>stage</code></a></td>
-    <td>Gets a secret bundle that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.&lt;br /&gt;If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` will be returned.&lt;br /&gt;</td>
+    <td>Gets a secret bundle that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.<br />If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` will be returned.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +182,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets a secret bundle that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.&lt;br /&gt;If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` will be returned.&lt;br /&gt;
+Gets a secret bundle that matches either the specified `stage`, `secretVersionName`, or `versionNumber` parameter.<br />If none of these parameters are provided, the bundle for the secret version marked as `CURRENT` will be returned.<br />
 
 ```sql
 SELECT

@@ -112,7 +112,7 @@ The user was found.
 </TabItem>
 <TabItem value="list">
 
-The resulting base object when you add an identity provider to your tenancy. A&lt;br /&gt;&#91;Saml2IdentityProvider&#93;(#/en/identity/20160918/Saml2IdentityProvider/)&lt;br /&gt;is a specific type of `IdentityProvider` that supports the SAML 2.0 protocol. Each&lt;br /&gt;`IdentityProvider` object has its own OCID. For more information, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string&lt;br /&gt;values using the API.&lt;br /&gt;
+The resulting base object when you add an identity provider to your tenancy. A<br />&#91;Saml2IdentityProvider&#93;(#/en/identity/20160918/Saml2IdentityProvider/)<br />is a specific type of `IdentityProvider` that supports the SAML 2.0 protocol. Each<br />`IdentityProvider` object has its own OCID. For more information, see<br />&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string<br />values using the API.<br />
 
 <table>
 <thead>
@@ -203,42 +203,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Gets the specified identity provider's information.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Gets the specified identity provider's information.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-protocol"><code>protocol</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Lists all the identity providers in your tenancy. You must specify the identity provider type (e.g., `SAML2` for&lt;br /&gt;identity providers using the SAML2.0 protocol). You must specify your tenancy's OCID as the value for the&lt;br /&gt;compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Lists all the identity providers in your tenancy. You must specify the identity provider type (e.g., `SAML2` for<br />identity providers using the SAML2.0 protocol). You must specify your tenancy's OCID as the value for the<br />compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-productType"><code>productType</code></a>, <a href="#parameter-description"><code>description</code></a>, <a href="#parameter-protocol"><code>protocol</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a new identity provider in your tenancy. For more information, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object.&lt;br /&gt;Remember that the tenancy is simply the root compartment. For information about&lt;br /&gt;OCIDs, see &#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the `IdentityProvider`, which must be unique&lt;br /&gt;across all `IdentityProvider` objects in your tenancy and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the `IdentityProvider` (although&lt;br /&gt;it can be an empty string). It does not have to be unique, and you can change&lt;br /&gt;it anytime with&lt;br /&gt;&#91;UpdateIdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/UpdateIdentityProvider).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily&lt;br /&gt;be CREATING. Before using the object, first make sure its `lifecycleState` has&lt;br /&gt;changed to ACTIVE.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Creates a new identity provider in your tenancy. For more information, see<br />&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object.<br />Remember that the tenancy is simply the root compartment. For information about<br />OCIDs, see &#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the `IdentityProvider`, which must be unique<br />across all `IdentityProvider` objects in your tenancy and cannot be changed.<br /><br />You must also specify a *description* for the `IdentityProvider` (although<br />it can be an empty string). It does not have to be unique, and you can change<br />it anytime with<br />&#91;UpdateIdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/UpdateIdentityProvider).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily<br />be CREATING. Before using the object, first make sure its `lifecycleState` has<br />changed to ACTIVE.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-protocol"><code>protocol</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified identity provider.&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Updates the specified identity provider.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Deletes the specified identity provider. The identity provider must not have&lt;br /&gt;any group mappings (see &#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/)).&lt;br /&gt;</td>
+    <td>**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Deletes the specified identity provider. The identity provider must not have<br />any group mappings (see &#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/)).<br /></td>
 </tr>
 <tr>
     <td><a href="#reset_idp_scim_client"><CopyableCode code="reset_idp_scim_client" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-identityProviderId"><code>identityProviderId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Resets the OAuth2 client credentials for the SCIM client associated with this identity provider.&lt;br /&gt;</td>
+    <td>Resets the OAuth2 client credentials for the SCIM client associated with this identity provider.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -330,7 +330,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Gets the specified identity provider's information.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Gets the specified identity provider's information.<br />
 
 ```sql
 SELECT
@@ -353,7 +353,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Lists all the identity providers in your tenancy. You must specify the identity provider type (e.g., `SAML2` for&lt;br /&gt;identity providers using the SAML2.0 protocol). You must specify your tenancy's OCID as the value for the&lt;br /&gt;compartment ID (remember that the tenancy is simply the root compartment).&lt;br /&gt;See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Lists all the identity providers in your tenancy. You must specify the identity provider type (e.g., `SAML2` for<br />identity providers using the SAML2.0 protocol). You must specify your tenancy's OCID as the value for the<br />compartment ID (remember that the tenancy is simply the root compartment).<br />See &#91;Where to Get the Tenancy's OCID and User's OCID&#93;(/Content/API/Concepts/apisigningkey.htm#five).<br />
 
 ```sql
 SELECT
@@ -395,7 +395,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Creates a new identity provider in your tenancy. For more information, see&lt;br /&gt;&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).&lt;br /&gt;&lt;br /&gt;You must specify your tenancy's OCID as the compartment ID in the request object.&lt;br /&gt;Remember that the tenancy is simply the root compartment. For information about&lt;br /&gt;OCIDs, see &#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You must also specify a *name* for the `IdentityProvider`, which must be unique&lt;br /&gt;across all `IdentityProvider` objects in your tenancy and cannot be changed.&lt;br /&gt;&lt;br /&gt;You must also specify a *description* for the `IdentityProvider` (although&lt;br /&gt;it can be an empty string). It does not have to be unique, and you can change&lt;br /&gt;it anytime with&lt;br /&gt;&#91;UpdateIdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/UpdateIdentityProvider).&lt;br /&gt;&lt;br /&gt;After you send your request, the new object's `lifecycleState` will temporarily&lt;br /&gt;be CREATING. Before using the object, first make sure its `lifecycleState` has&lt;br /&gt;changed to ACTIVE.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Creates a new identity provider in your tenancy. For more information, see<br />&#91;Identity Providers and Federation&#93;(/Content/Identity/Concepts/federation.htm).<br /><br />You must specify your tenancy's OCID as the compartment ID in the request object.<br />Remember that the tenancy is simply the root compartment. For information about<br />OCIDs, see &#91;Resource Identifiers&#93;(/Content/General/Concepts/identifiers.htm).<br /><br />You must also specify a *name* for the `IdentityProvider`, which must be unique<br />across all `IdentityProvider` objects in your tenancy and cannot be changed.<br /><br />You must also specify a *description* for the `IdentityProvider` (although<br />it can be an empty string). It does not have to be unique, and you can change<br />it anytime with<br />&#91;UpdateIdentityProvider&#93;(#/en/identity/20160918/IdentityProvider/UpdateIdentityProvider).<br /><br />After you send your request, the new object's `lifecycleState` will temporarily<br />be CREATING. Before using the object, first make sure its `lifecycleState` has<br />changed to ACTIVE.<br />
 
 ```sql
 INSERT INTO oci.identity.identity_providers (
@@ -503,7 +503,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Updates the specified identity provider.&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Updates the specified identity provider.<br />
 
 ```sql
 REPLACE oci.identity.identity_providers
@@ -544,7 +544,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).&lt;br /&gt;&lt;br /&gt;Deletes the specified identity provider. The identity provider must not have&lt;br /&gt;any group mappings (see &#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/)).&lt;br /&gt;
+**Deprecated.** For more information, see &#91;Deprecated IAM Service APIs&#93;(/Content/Identity/Reference/deprecatediamapis.htm).<br /><br />Deletes the specified identity provider. The identity provider must not have<br />any group mappings (see &#91;IdpGroupMapping&#93;(#/en/identity/20160918/IdpGroupMapping/)).<br />
 
 ```sql
 DELETE FROM oci.identity.identity_providers
@@ -567,7 +567,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="reset_idp_scim_client">
 
-Resets the OAuth2 client credentials for the SCIM client associated with this identity provider.&lt;br /&gt;
+Resets the OAuth2 client credentials for the SCIM client associated with this identity provider.<br />
 
 ```sql
 EXEC oci.identity.identity_providers.reset_idp_scim_client 

@@ -330,7 +330,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-clusterId"><code>clusterId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-rollbackDeadlineDelay"><code>rollbackDeadlineDelay</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Extend the rollback deadline of public api endpoint decommission for a cluster.&lt;br /&gt;The operation can only be performed within decommission rollback deadline.&lt;br /&gt;</td>
+    <td>Extend the rollback deadline of public api endpoint decommission for a cluster.<br />The operation can only be performed within decommission rollback deadline.<br /></td>
 </tr>
 <tr>
     <td><a href="#cluster_migrate_to_native_vcn"><CopyableCode code="cluster_migrate_to_native_vcn" /></a></td>
@@ -344,7 +344,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-clusterId"><code>clusterId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Rollback public api endpoint decommission for a cluster, legacy kubernetes endpoint will be brought back once the operation is completed. &lt;br /&gt;The operation can only be performed within decommission rollback deadline.&lt;br /&gt;</td>
+    <td>Rollback public api endpoint decommission for a cluster, legacy kubernetes endpoint will be brought back once the operation is completed. <br />The operation can only be performed within decommission rollback deadline.<br /></td>
 </tr>
 <tr>
     <td><a href="#start_credential_rotation"><CopyableCode code="start_credential_rotation" /></a></td>
@@ -785,7 +785,7 @@ EXEC oci.container_engine.clusters.complete_credential_rotation
 </TabItem>
 <TabItem value="extend_endpoint_decommission_rollback_deadline">
 
-Extend the rollback deadline of public api endpoint decommission for a cluster.&lt;br /&gt;The operation can only be performed within decommission rollback deadline.&lt;br /&gt;
+Extend the rollback deadline of public api endpoint decommission for a cluster.<br />The operation can only be performed within decommission rollback deadline.<br />
 
 ```sql
 EXEC oci.container_engine.clusters.extend_endpoint_decommission_rollback_deadline 
@@ -821,7 +821,7 @@ EXEC oci.container_engine.clusters.cluster_migrate_to_native_vcn
 </TabItem>
 <TabItem value="rollback_public_api_endpoint_decommission">
 
-Rollback public api endpoint decommission for a cluster, legacy kubernetes endpoint will be brought back once the operation is completed. &lt;br /&gt;The operation can only be performed within decommission rollback deadline.&lt;br /&gt;
+Rollback public api endpoint decommission for a cluster, legacy kubernetes endpoint will be brought back once the operation is completed. <br />The operation can only be performed within decommission rollback deadline.<br />
 
 ```sql
 EXEC oci.container_engine.clusters.rollback_public_api_endpoint_decommission 

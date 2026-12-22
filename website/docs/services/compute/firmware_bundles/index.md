@@ -183,14 +183,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-firmwareBundleId"><code>firmwareBundleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the Firmware Bundle matching the provided firmwareBundleId.&lt;br /&gt;</td>
+    <td>Returns the Firmware Bundle matching the provided firmwareBundleId.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-platform"><code>platform</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-isDefaultBundle"><code>isDefaultBundle</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets a list of all Firmware Bundles in a compartment for specified platform. Can filter results to include &lt;br /&gt;only the default (recommended) Firmware Bundle for the given platform.&lt;br /&gt;</td>
+    <td>Gets a list of all Firmware Bundles in a compartment for specified platform. Can filter results to include <br />only the default (recommended) Firmware Bundle for the given platform.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -267,7 +267,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the Firmware Bundle matching the provided firmwareBundleId.&lt;br /&gt;
+Returns the Firmware Bundle matching the provided firmwareBundleId.<br />
 
 ```sql
 SELECT
@@ -289,7 +289,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all Firmware Bundles in a compartment for specified platform. Can filter results to include &lt;br /&gt;only the default (recommended) Firmware Bundle for the given platform.&lt;br /&gt;
+Gets a list of all Firmware Bundles in a compartment for specified platform. Can filter results to include <br />only the default (recommended) Firmware Bundle for the given platform.<br />
 
 ```sql
 SELECT

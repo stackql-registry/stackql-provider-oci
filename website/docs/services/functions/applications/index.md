@@ -142,7 +142,7 @@ Succesfully retrieved application.
 </TabItem>
 <TabItem value="list">
 
-Summary of an application.&lt;br /&gt;
+Summary of an application.<br />
 
 <table>
 <thead>
@@ -288,7 +288,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-applicationId"><code>applicationId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves an application into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves an application into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -694,7 +694,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves an application into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves an application into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.functions.applications.change_compartment 

@@ -102,7 +102,7 @@ The DRG was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A dynamic routing gateway (DRG) is a virtual router that provides a path for private&lt;br /&gt;network traffic between networks. You use it with other Networking&lt;br /&gt;Service components to create a connection to your on-premises network using &#91;Site-to-Site VPN&#93;(/iaas/Content/Network/Tasks/managingIPsec.htm) or a connection that uses&lt;br /&gt;&#91;FastConnect&#93;(/iaas/Content/Network/Concepts/fastconnect.htm). For more information, see&lt;br /&gt;&#91;Networking Overview&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A dynamic routing gateway (DRG) is a virtual router that provides a path for private<br />network traffic between networks. You use it with other Networking<br />Service components to create a connection to your on-premises network using &#91;Site-to-Site VPN&#93;(/iaas/Content/Network/Tasks/managingIPsec.htm) or a connection that uses<br />&#91;FastConnect&#93;(/iaas/Content/Network/Concepts/fastconnect.htm). For more information, see<br />&#91;Networking Overview&#93;(/iaas/Content/Network/Concepts/overview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -190,42 +190,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the DRGs in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the DRGs in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new dynamic routing gateway (DRG) in the specified compartment. For more information,&lt;br /&gt;see &#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the DRG to reside. Notice that the DRG doesn't have to be in the same compartment as the VCN,&lt;br /&gt;the DRG attachment, or other Networking Service components. If you're not sure which compartment&lt;br /&gt;to use, put the DRG in the same compartment as the VCN. For more information about compartments&lt;br /&gt;and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the DRG, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Creates a new dynamic routing gateway (DRG) in the specified compartment. For more information,<br />see &#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the DRG to reside. Notice that the DRG doesn't have to be in the same compartment as the VCN,<br />the DRG attachment, or other Networking Service components. If you're not sure which compartment<br />to use, put the DRG in the same compartment as the VCN. For more information about compartments<br />and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the DRG, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified DRG's display name or tags. Avoid entering confidential information.&lt;br /&gt;</td>
+    <td>Updates the specified DRG's display name or tags. Avoid entering confidential information.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified DRG. The DRG must not be attached to a VCN or be connected to your on-premise&lt;br /&gt;network. Also, there must not be a route table that lists the DRG as a target. This is an asynchronous&lt;br /&gt;operation. The DRG's `lifecycleState` will change to TERMINATING temporarily until the DRG is completely&lt;br /&gt;removed.&lt;br /&gt;</td>
+    <td>Deletes the specified DRG. The DRG must not be attached to a VCN or be connected to your on-premise<br />network. Also, there must not be a route table that lists the DRG as a target. This is an asynchronous<br />operation. The DRG's `lifecycleState` will change to TERMINATING temporarily until the DRG is completely<br />removed.<br /></td>
 </tr>
 <tr>
     <td><a href="#get_all_drg_attachments"><CopyableCode code="get_all_drg_attachments" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-attachmentType"><code>attachmentType</code></a>, <a href="#parameter-isCrossTenancy"><code>isCrossTenancy</code></a></td>
-    <td>Returns a complete list of DRG attachments that belong to a particular DRG.&lt;br /&gt;</td>
+    <td>Returns a complete list of DRG attachments that belong to a particular DRG.<br /></td>
 </tr>
 <tr>
     <td><a href="#upgrade_drg"><CopyableCode code="upgrade_drg" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-drgId"><code>drgId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Upgrades the DRG. After upgrade, you can control routing inside your DRG&lt;br /&gt;via DRG attachments, route distributions, and DRG route tables.&lt;br /&gt;</td>
+    <td>Upgrades the DRG. After upgrade, you can control routing inside your DRG<br />via DRG attachments, route distributions, and DRG route tables.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -328,7 +328,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the DRGs in the specified compartment.&lt;br /&gt;
+Lists the DRGs in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -363,7 +363,7 @@ AND page = '{{ page }}'
 >
 <TabItem value="create">
 
-Creates a new dynamic routing gateway (DRG) in the specified compartment. For more information,&lt;br /&gt;see &#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want&lt;br /&gt;the DRG to reside. Notice that the DRG doesn't have to be in the same compartment as the VCN,&lt;br /&gt;the DRG attachment, or other Networking Service components. If you're not sure which compartment&lt;br /&gt;to use, put the DRG in the same compartment as the VCN. For more information about compartments&lt;br /&gt;and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).&lt;br /&gt;For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the DRG, otherwise a default is provided.&lt;br /&gt;It does not have to be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;
+Creates a new dynamic routing gateway (DRG) in the specified compartment. For more information,<br />see &#91;Dynamic Routing Gateways (DRGs)&#93;(/iaas/Content/Network/Tasks/managingDRGs.htm).<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want<br />the DRG to reside. Notice that the DRG doesn't have to be in the same compartment as the VCN,<br />the DRG attachment, or other Networking Service components. If you're not sure which compartment<br />to use, put the DRG in the same compartment as the VCN. For more information about compartments<br />and access control, see &#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm).<br />For information about OCIDs, see &#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the DRG, otherwise a default is provided.<br />It does not have to be unique, and you can change it. Avoid entering confidential information.<br />
 
 ```sql
 INSERT INTO oci.network.drgs (
@@ -443,7 +443,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates the specified DRG's display name or tags. Avoid entering confidential information.&lt;br /&gt;
+Updates the specified DRG's display name or tags. Avoid entering confidential information.<br />
 
 ```sql
 REPLACE oci.network.drgs
@@ -481,7 +481,7 @@ timeCreated;
 >
 <TabItem value="delete">
 
-Deletes the specified DRG. The DRG must not be attached to a VCN or be connected to your on-premise&lt;br /&gt;network. Also, there must not be a route table that lists the DRG as a target. This is an asynchronous&lt;br /&gt;operation. The DRG's `lifecycleState` will change to TERMINATING temporarily until the DRG is completely&lt;br /&gt;removed.&lt;br /&gt;
+Deletes the specified DRG. The DRG must not be attached to a VCN or be connected to your on-premise<br />network. Also, there must not be a route table that lists the DRG as a target. This is an asynchronous<br />operation. The DRG's `lifecycleState` will change to TERMINATING temporarily until the DRG is completely<br />removed.<br />
 
 ```sql
 DELETE FROM oci.network.drgs
@@ -505,7 +505,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="get_all_drg_attachments">
 
-Returns a complete list of DRG attachments that belong to a particular DRG.&lt;br /&gt;
+Returns a complete list of DRG attachments that belong to a particular DRG.<br />
 
 ```sql
 EXEC oci.network.drgs.get_all_drg_attachments 
@@ -521,7 +521,7 @@ EXEC oci.network.drgs.get_all_drg_attachments
 </TabItem>
 <TabItem value="upgrade_drg">
 
-Upgrades the DRG. After upgrade, you can control routing inside your DRG&lt;br /&gt;via DRG attachments, route distributions, and DRG route tables.&lt;br /&gt;
+Upgrades the DRG. After upgrade, you can control routing inside your DRG<br />via DRG attachments, route distributions, and DRG route tables.<br />
 
 ```sql
 EXEC oci.network.drgs.upgrade_drg 

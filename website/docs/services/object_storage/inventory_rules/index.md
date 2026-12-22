@@ -200,21 +200,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>List the inventory rules.&lt;br /&gt;</td>
+    <td>List the inventory rules.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ruleName"><code>ruleName</code></a>, <a href="#parameter-filter"><code>filter</code></a>, <a href="#parameter-report"><code>report</code></a></td>
     <td><a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Creates a new inventory rule in the namespace&lt;br /&gt;</td>
+    <td>Creates a new inventory rule in the namespace<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-namespaceName"><code>namespaceName</code></a>, <a href="#parameter-inventoryRuleId"><code>inventoryRuleId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ruleName"><code>ruleName</code></a>, <a href="#parameter-filter"><code>filter</code></a>, <a href="#parameter-report"><code>report</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-client-request-id"><code>opc-client-request-id</code></a></td>
-    <td>Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;</td>
+    <td>Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -312,7 +312,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-List the inventory rules.&lt;br /&gt;
+List the inventory rules.<br />
 
 ```sql
 SELECT
@@ -349,7 +349,7 @@ AND opc-client-request-id = '{{ opc-client-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new inventory rule in the namespace&lt;br /&gt;
+Creates a new inventory rule in the namespace<br />
 
 ```sql
 INSERT INTO oci.object_storage.inventory_rules (
@@ -467,7 +467,7 @@ timeModified
 >
 <TabItem value="replace">
 
-Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.&lt;br /&gt;
+Updates the specified inventory rule. Rule changes take effect typically within 30 seconds.<br />
 
 ```sql
 REPLACE oci.object_storage.inventory_rules

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A tag definition that belongs to a specific tag namespace.  "Defined tags" must be set up in your tenancy before&lt;br /&gt;you can apply them to resources.&lt;br /&gt;For more information, see &#91;Managing Tags and Tag Namespaces&#93;(/Content/Identity/Concepts/taggingoverview.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values&lt;br /&gt;using the API.&lt;br /&gt;
+A tag definition that belongs to a specific tag namespace.  "Defined tags" must be set up in your tenancy before<br />you can apply them to resources.<br />For more information, see &#91;Managing Tags and Tag Namespaces&#93;(/Content/Identity/Concepts/taggingoverview.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values<br />using the API.<br />
 
 <table>
 <thead>
@@ -146,7 +146,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists all the tags enabled for cost-tracking in the specified tenancy. For information about&lt;br /&gt;cost-tracking tags, see &#91;Using Cost-tracking Tags&#93;(/Content/Tagging/Tasks/usingcosttrackingtags.htm).&lt;br /&gt;</td>
+    <td>Lists all the tags enabled for cost-tracking in the specified tenancy. For information about<br />cost-tracking tags, see &#91;Using Cost-tracking Tags&#93;(/Content/Tagging/Tasks/usingcosttrackingtags.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -197,7 +197,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists all the tags enabled for cost-tracking in the specified tenancy. For information about&lt;br /&gt;cost-tracking tags, see &#91;Using Cost-tracking Tags&#93;(/Content/Tagging/Tasks/usingcosttrackingtags.htm).&lt;br /&gt;
+Lists all the tags enabled for cost-tracking in the specified tenancy. For information about<br />cost-tracking tags, see &#91;Using Cost-tracking Tags&#93;(/Content/Tagging/Tasks/usingcosttrackingtags.htm).<br />
 
 ```sql
 SELECT

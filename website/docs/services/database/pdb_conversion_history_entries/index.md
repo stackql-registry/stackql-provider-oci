@@ -112,7 +112,7 @@ The pluggable database conversion history.
 </TabItem>
 <TabItem value="list">
 
-Details of operations performed to convert a non-container database to pluggable database.&lt;br /&gt;
+Details of operations performed to convert a non-container database to pluggable database.<br />
 
 <table>
 <thead>
@@ -203,14 +203,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-pdbConversionHistoryEntryId"><code>pdbConversionHistoryEntryId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the details of operations performed to convert the specified database from non-container (non-CDB) to pluggable (PDB).&lt;br /&gt;</td>
+    <td>Gets the details of operations performed to convert the specified database from non-container (non-CDB) to pluggable (PDB).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-databaseId"><code>databaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-pdbConversionAction"><code>pdbConversionAction</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Gets the pluggable database conversion history for a specified database in a bare metal or virtual machine DB system.&lt;br /&gt;</td>
+    <td>Gets the pluggable database conversion history for a specified database in a bare metal or virtual machine DB system.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -292,7 +292,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the details of operations performed to convert the specified database from non-container (non-CDB) to pluggable (PDB).&lt;br /&gt;
+Gets the details of operations performed to convert the specified database from non-container (non-CDB) to pluggable (PDB).<br />
 
 ```sql
 SELECT
@@ -317,7 +317,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets the pluggable database conversion history for a specified database in a bare metal or virtual machine DB system.&lt;br /&gt;
+Gets the pluggable database conversion history for a specified database in a bare metal or virtual machine DB system.<br />
 
 ```sql
 SELECT

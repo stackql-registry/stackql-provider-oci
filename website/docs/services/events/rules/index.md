@@ -60,7 +60,7 @@ Succesfully retrieved rule.
 <tr>
     <td><CopyableCode code="actions" /></td>
     <td><code>object</code></td>
-    <td>A list of Action objects associated with a rule.  (x-example: &#123;&lt;br /&gt;  "actions": &#123; &#125;&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>A list of Action objects associated with a rule.  (x-example: &#123;<br />  "actions": &#123; &#125;<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="compartmentId" /></td>
@@ -117,7 +117,7 @@ Succesfully retrieved rule.
 </TabItem>
 <TabItem value="list">
 
-The summary details of rules for Events. For more information, see&lt;br /&gt;&#91;Managing Rules for Events&#93;(/iaas/Content/Events/Task/managingrules.htm).&lt;br /&gt;
+The summary details of rules for Events. For more information, see<br />&#91;Managing Rules for Events&#93;(/iaas/Content/Events/Task/managingrules.htm).<br />
 
 <table>
 <thead>
@@ -210,21 +210,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists rules for this compartment.&lt;br /&gt;</td>
+    <td>Lists rules for this compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-isEnabled"><code>isEnabled</code></a>, <a href="#parameter-condition"><code>condition</code></a>, <a href="#parameter-actions"><code>actions</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new rule.&lt;br /&gt;</td>
+    <td>Creates a new rule.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-ruleId"><code>ruleId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates a rule.&lt;br /&gt;</td>
+    <td>Updates a rule.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -238,7 +238,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-ruleId"><code>ruleId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a rule into a different compartment within the same tenancy. For information about moving &lt;br /&gt;resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a rule into a different compartment within the same tenancy. For information about moving <br />resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -355,7 +355,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists rules for this compartment.&lt;br /&gt;
+Lists rules for this compartment.<br />
 
 ```sql
 SELECT
@@ -396,7 +396,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Creates a new rule.&lt;br /&gt;
+Creates a new rule.<br />
 
 ```sql
 INSERT INTO oci.events.rules (
@@ -532,7 +532,7 @@ timeCreated
 >
 <TabItem value="replace">
 
-Updates a rule.&lt;br /&gt;
+Updates a rule.<br />
 
 ```sql
 REPLACE oci.events.rules
@@ -601,7 +601,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a rule into a different compartment within the same tenancy. For information about moving &lt;br /&gt;resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a rule into a different compartment within the same tenancy. For information about moving <br />resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.events.rules.change_compartment 

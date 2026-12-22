@@ -195,21 +195,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the compute capacity topologies in the specified compartment. You can filter the list by a compute&lt;br /&gt;capacity topology display name.&lt;br /&gt;</td>
+    <td>Lists the compute capacity topologies in the specified compartment. You can filter the list by a compute<br />capacity topology display name.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-capacitySource"><code>capacitySource</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new compute capacity topology in the specified compartment and availability domain.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies provide the RDMA network topology of your bare metal hosts so that you can launch&lt;br /&gt;instances on your bare metal hosts with targeted network locations.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies report the health status of your bare metal hosts.&lt;br /&gt;</td>
+    <td>Creates a new compute capacity topology in the specified compartment and availability domain.<br /><br />Compute capacity topologies provide the RDMA network topology of your bare metal hosts so that you can launch<br />instances on your bare metal hosts with targeted network locations.<br /><br />Compute capacity topologies report the health status of your bare metal hosts.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-computeCapacityTopologyId"><code>computeCapacityTopologyId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.&lt;br /&gt;</td>
+    <td>Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -223,7 +223,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-computeCapacityTopologyId"><code>computeCapacityTopologyId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a compute capacity topology into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a compute capacity topology into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -338,7 +338,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the compute capacity topologies in the specified compartment. You can filter the list by a compute&lt;br /&gt;capacity topology display name.&lt;br /&gt;
+Lists the compute capacity topologies in the specified compartment. You can filter the list by a compute<br />capacity topology display name.<br />
 
 ```sql
 SELECT
@@ -378,7 +378,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a new compute capacity topology in the specified compartment and availability domain.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies provide the RDMA network topology of your bare metal hosts so that you can launch&lt;br /&gt;instances on your bare metal hosts with targeted network locations.&lt;br /&gt;&lt;br /&gt;Compute capacity topologies report the health status of your bare metal hosts.&lt;br /&gt;
+Creates a new compute capacity topology in the specified compartment and availability domain.<br /><br />Compute capacity topologies provide the RDMA network topology of your bare metal hosts so that you can launch<br />instances on your bare metal hosts with targeted network locations.<br /><br />Compute capacity topologies report the health status of your bare metal hosts.<br />
 
 ```sql
 INSERT INTO oci.compute.compute_capacity_topologies (
@@ -479,7 +479,7 @@ timeUpdated
 >
 <TabItem value="replace">
 
-Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.&lt;br /&gt;
+Updates the specified compute capacity topology. Fields that are not provided in the request will not be updated.<br />
 
 ```sql
 REPLACE oci.compute.compute_capacity_topologies
@@ -532,7 +532,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a compute capacity topology into a different compartment. For information about moving resources between&lt;br /&gt;compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a compute capacity topology into a different compartment. For information about moving resources between<br />compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.compute.compute_capacity_topologies.change_compartment 

@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-A localized geographic area, such as Phoenix, AZ. Oracle Cloud Infrastructure is hosted in regions and Availability&lt;br /&gt;Domains. A region is composed of several Availability Domains. An Availability Domain is one or more data centers&lt;br /&gt;located within a region. For more information, see &#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access,&lt;br /&gt;see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).&lt;br /&gt;
+A localized geographic area, such as Phoenix, AZ. Oracle Cloud Infrastructure is hosted in regions and Availability<br />Domains. A region is composed of several Availability Domains. An Availability Domain is one or more data centers<br />located within a region. For more information, see &#91;Regions and Availability Domains&#93;(/Content/General/Concepts/regions.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access,<br />see &#91;Get Started with Policies&#93;(/Content/Identity/policiesgs/get-started-with-policies.htm).<br />
 
 <table>
 <thead>

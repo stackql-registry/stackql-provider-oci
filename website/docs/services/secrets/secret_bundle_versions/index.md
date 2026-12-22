@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-The properties of the secret bundle. (Secret bundle version summary objects do not include the actual contents of the secret.)&lt;br /&gt;
+The properties of the secret bundle. (Secret bundle version summary objects do not include the actual contents of the secret.)<br />
 
 <table>
 <thead>

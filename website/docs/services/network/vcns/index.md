@@ -162,7 +162,7 @@ The VCN was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A virtual cloud network (VCN). For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A virtual cloud network (VCN). For more information, see<br />&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -310,70 +310,70 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the virtual cloud networks (VCNs) in the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the virtual cloud networks (VCNs) in the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new virtual cloud network (VCN). For more information, see&lt;br /&gt;&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;&lt;br /&gt;For the VCN, you specify a list of one or more IPv4 CIDR blocks that meet the following criteria:&lt;br /&gt;&lt;br /&gt;- The CIDR blocks must be valid.&lt;br /&gt;- They must not overlap with each other or with the on-premises network CIDR block.&lt;br /&gt;- The number of CIDR blocks does not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;&lt;br /&gt;For a CIDR block, Oracle recommends that you use one of the private IP address ranges specified in &#91;RFC 1918&#93;(https:​//tools.ietf.org/html/rfc1918) (10.0.0.0/8, 172.16/12, and 192.168/16). Example:&lt;br /&gt;172.16.0.0/16. The CIDR blocks can range from /16 to /30.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the VCN to&lt;br /&gt;reside. Consult an Oracle Cloud Infrastructure administrator in your organization if you're not sure which&lt;br /&gt;compartment to use. Notice that the VCN doesn't have to be in the same compartment as the subnets or other&lt;br /&gt;Networking Service components. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VCN, otherwise a default is provided. It does not have to&lt;br /&gt;be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the VCN, which is required if you want the instances to use the&lt;br /&gt;Interent and VCN Resolver option for DNS in the VCN. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;&lt;br /&gt;The VCN automatically comes with a default route table, default security list, and default set of DHCP options.&lt;br /&gt;The &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) for each is returned in the response. You can't delete these default objects, but you can change their&lt;br /&gt;contents (that is, change the route rules, security list rules, and so on).&lt;br /&gt;&lt;br /&gt;The VCN and subnets you create are not accessible until you attach an internet gateway or set up a Site-to-Site VPN&lt;br /&gt;or FastConnect. For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;</td>
+    <td>Creates a new virtual cloud network (VCN). For more information, see<br />&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).<br /><br />For the VCN, you specify a list of one or more IPv4 CIDR blocks that meet the following criteria:<br /><br />- The CIDR blocks must be valid.<br />- They must not overlap with each other or with the on-premises network CIDR block.<br />- The number of CIDR blocks does not exceed the limit of CIDR blocks allowed per VCN.<br /><br />For a CIDR block, Oracle recommends that you use one of the private IP address ranges specified in &#91;RFC 1918&#93;(https:​//tools.ietf.org/html/rfc1918) (10.0.0.0/8, 172.16/12, and 192.168/16). Example:<br />172.16.0.0/16. The CIDR blocks can range from /16 to /30.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the VCN to<br />reside. Consult an Oracle Cloud Infrastructure administrator in your organization if you're not sure which<br />compartment to use. Notice that the VCN doesn't have to be in the same compartment as the subnets or other<br />Networking Service components. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the VCN, otherwise a default is provided. It does not have to<br />be unique, and you can change it. Avoid entering confidential information.<br /><br />You can also add a DNS label for the VCN, which is required if you want the instances to use the<br />Interent and VCN Resolver option for DNS in the VCN. For more information, see<br />&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).<br /><br />The VCN automatically comes with a default route table, default security list, and default set of DHCP options.<br />The &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) for each is returned in the response. You can't delete these default objects, but you can change their<br />contents (that is, change the route rules, security list rules, and so on).<br /><br />The VCN and subnets you create are not accessible until you attach an internet gateway or set up a Site-to-Site VPN<br />or FastConnect. For more information, see<br />&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified VCN.&lt;br /&gt;</td>
+    <td>Updates the specified VCN.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified VCN. The VCN must be completely empty and have no attached gateways. This is an asynchronous&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;A deleted VCN's `lifecycleState` changes to TERMINATING and then TERMINATED temporarily until the VCN is completely&lt;br /&gt;removed. A completely removed VCN does not appear in the results of a `ListVcns` operation and can't be used in a&lt;br /&gt;`GetVcn` operation.&lt;br /&gt;</td>
+    <td>Deletes the specified VCN. The VCN must be completely empty and have no attached gateways. This is an asynchronous<br />operation.<br /><br />A deleted VCN's `lifecycleState` changes to TERMINATING and then TERMINATED temporarily until the VCN is completely<br />removed. A completely removed VCN does not appear in the results of a `ListVcns` operation and can't be used in a<br />`GetVcn` operation.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_vcn_cidr"><CopyableCode code="add_vcn_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-cidrBlock"><code>cidrBlock</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Adds a CIDR block to a VCN. The CIDR block you add:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;&lt;br /&gt;**Note:** Adding a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;</td>
+    <td>Adds a CIDR block to a VCN. The CIDR block you add:<br /><br />- Must be valid.<br />- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.<br />- Must not exceed the limit of CIDR blocks allowed per VCN.<br /><br />**Note:** Adding a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.<br /></td>
 </tr>
 <tr>
     <td><a href="#add_ipv6_vcn_cidr"><CopyableCode code="add_ipv6_vcn_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Add an IPv6 prefix to a VCN. The VCN size is always /56.&lt;br /&gt;AddIpv6VcnCidr supports adding Private IPv6 Prefix i.e. ULA or an IPv6 GUA assigned by Oracle or BYOIPv6 Prefix, only one of these per request.&lt;br /&gt;Once added the IPv6 prefix cannot be removed or modified.&lt;br /&gt;</td>
+    <td>Add an IPv6 prefix to a VCN. The VCN size is always /56.<br />AddIpv6VcnCidr supports adding Private IPv6 Prefix i.e. ULA or an IPv6 GUA assigned by Oracle or BYOIPv6 Prefix, only one of these per request.<br />Once added the IPv6 prefix cannot be removed or modified.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a VCN into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a VCN into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#modify_vcn_cidr"><CopyableCode code="modify_vcn_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-originalCidrBlock"><code>originalCidrBlock</code></a>, <a href="#parameter-newCidrBlock"><code>newCidrBlock</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified CIDR block of a VCN. The new CIDR IP range must meet the following criteria:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.&lt;br /&gt;- No IP address in an existing subnet should be outside of the new CIDR block range.&lt;br /&gt;&lt;br /&gt;**Note:** Modifying a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can vary depending on the size of your network. Updating a small network could take about a minute, and updating a large network could take up to an hour. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;</td>
+    <td>Updates the specified CIDR block of a VCN. The new CIDR IP range must meet the following criteria:<br /><br />- Must be valid.<br />- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.<br />- Must not exceed the limit of CIDR blocks allowed per VCN.<br />- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.<br />- No IP address in an existing subnet should be outside of the new CIDR block range.<br /><br />**Note:** Modifying a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can vary depending on the size of your network. Updating a small network could take about a minute, and updating a large network could take up to an hour. You can use the `GetWorkRequest` operation to check the status of the update.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_vcn_cidr"><CopyableCode code="remove_vcn_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-cidrBlock"><code>cidrBlock</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removes a specified CIDR block from a VCN.&lt;br /&gt;&lt;br /&gt;**Notes:**&lt;br /&gt;- You cannot remove a CIDR block if an IP address in its range is in use.&lt;br /&gt;- Removing a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;</td>
+    <td>Removes a specified CIDR block from a VCN.<br /><br />**Notes:**<br />- You cannot remove a CIDR block if an IP address in its range is in use.<br />- Removing a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_ipv6_vcn_cidr"><CopyableCode code="remove_ipv6_vcn_cidr" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Removing an existing IPv6 prefix from a VCN.&lt;br /&gt;</td>
+    <td>Removing an existing IPv6 prefix from a VCN.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -498,7 +498,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists the virtual cloud networks (VCNs) in the specified compartment.&lt;br /&gt;
+Lists the virtual cloud networks (VCNs) in the specified compartment.<br />
 
 ```sql
 SELECT
@@ -549,7 +549,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new virtual cloud network (VCN). For more information, see&lt;br /&gt;&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).&lt;br /&gt;&lt;br /&gt;For the VCN, you specify a list of one or more IPv4 CIDR blocks that meet the following criteria:&lt;br /&gt;&lt;br /&gt;- The CIDR blocks must be valid.&lt;br /&gt;- They must not overlap with each other or with the on-premises network CIDR block.&lt;br /&gt;- The number of CIDR blocks does not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;&lt;br /&gt;For a CIDR block, Oracle recommends that you use one of the private IP address ranges specified in &#91;RFC 1918&#93;(https:​//tools.ietf.org/html/rfc1918) (10.0.0.0/8, 172.16/12, and 192.168/16). Example:&lt;br /&gt;172.16.0.0/16. The CIDR blocks can range from /16 to /30.&lt;br /&gt;&lt;br /&gt;For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the VCN to&lt;br /&gt;reside. Consult an Oracle Cloud Infrastructure administrator in your organization if you're not sure which&lt;br /&gt;compartment to use. Notice that the VCN doesn't have to be in the same compartment as the subnets or other&lt;br /&gt;Networking Service components. For more information about compartments and access control, see&lt;br /&gt;&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see&lt;br /&gt;&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;&lt;br /&gt;You may optionally specify a *display name* for the VCN, otherwise a default is provided. It does not have to&lt;br /&gt;be unique, and you can change it. Avoid entering confidential information.&lt;br /&gt;&lt;br /&gt;You can also add a DNS label for the VCN, which is required if you want the instances to use the&lt;br /&gt;Interent and VCN Resolver option for DNS in the VCN. For more information, see&lt;br /&gt;&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).&lt;br /&gt;&lt;br /&gt;The VCN automatically comes with a default route table, default security list, and default set of DHCP options.&lt;br /&gt;The &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) for each is returned in the response. You can't delete these default objects, but you can change their&lt;br /&gt;contents (that is, change the route rules, security list rules, and so on).&lt;br /&gt;&lt;br /&gt;The VCN and subnets you create are not accessible until you attach an internet gateway or set up a Site-to-Site VPN&lt;br /&gt;or FastConnect. For more information, see&lt;br /&gt;&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).&lt;br /&gt;
+Creates a new virtual cloud network (VCN). For more information, see<br />&#91;VCNs and Subnets&#93;(/iaas/Content/Network/Tasks/managingVCNs.htm).<br /><br />For the VCN, you specify a list of one or more IPv4 CIDR blocks that meet the following criteria:<br /><br />- The CIDR blocks must be valid.<br />- They must not overlap with each other or with the on-premises network CIDR block.<br />- The number of CIDR blocks does not exceed the limit of CIDR blocks allowed per VCN.<br /><br />For a CIDR block, Oracle recommends that you use one of the private IP address ranges specified in &#91;RFC 1918&#93;(https:​//tools.ietf.org/html/rfc1918) (10.0.0.0/8, 172.16/12, and 192.168/16). Example:<br />172.16.0.0/16. The CIDR blocks can range from /16 to /30.<br /><br />For the purposes of access control, you must provide the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the compartment where you want the VCN to<br />reside. Consult an Oracle Cloud Infrastructure administrator in your organization if you're not sure which<br />compartment to use. Notice that the VCN doesn't have to be in the same compartment as the subnets or other<br />Networking Service components. For more information about compartments and access control, see<br />&#91;Overview of the IAM Service&#93;(/iaas/Content/Identity/Concepts/overview.htm). For information about OCIDs, see<br />&#91;Resource Identifiers&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /><br />You may optionally specify a *display name* for the VCN, otherwise a default is provided. It does not have to<br />be unique, and you can change it. Avoid entering confidential information.<br /><br />You can also add a DNS label for the VCN, which is required if you want the instances to use the<br />Interent and VCN Resolver option for DNS in the VCN. For more information, see<br />&#91;DNS in Your Virtual Cloud Network&#93;(/iaas/Content/Network/Concepts/dns.htm).<br /><br />The VCN automatically comes with a default route table, default security list, and default set of DHCP options.<br />The &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) for each is returned in the response. You can't delete these default objects, but you can change their<br />contents (that is, change the route rules, security list rules, and so on).<br /><br />The VCN and subnets you create are not accessible until you attach an internet gateway or set up a Site-to-Site VPN<br />or FastConnect. For more information, see<br />&#91;Overview of the Networking Service&#93;(/iaas/Content/Network/Concepts/overview.htm).<br />
 
 ```sql
 INSERT INTO oci.network.vcns (
@@ -757,7 +757,7 @@ vcnDomainName
 >
 <TabItem value="replace">
 
-Updates the specified VCN.&lt;br /&gt;
+Updates the specified VCN.<br />
 
 ```sql
 REPLACE oci.network.vcns
@@ -809,7 +809,7 @@ vcnDomainName;
 >
 <TabItem value="delete">
 
-Deletes the specified VCN. The VCN must be completely empty and have no attached gateways. This is an asynchronous&lt;br /&gt;operation.&lt;br /&gt;&lt;br /&gt;A deleted VCN's `lifecycleState` changes to TERMINATING and then TERMINATED temporarily until the VCN is completely&lt;br /&gt;removed. A completely removed VCN does not appear in the results of a `ListVcns` operation and can't be used in a&lt;br /&gt;`GetVcn` operation.&lt;br /&gt;
+Deletes the specified VCN. The VCN must be completely empty and have no attached gateways. This is an asynchronous<br />operation.<br /><br />A deleted VCN's `lifecycleState` changes to TERMINATING and then TERMINATED temporarily until the VCN is completely<br />removed. A completely removed VCN does not appear in the results of a `ListVcns` operation and can't be used in a<br />`GetVcn` operation.<br />
 
 ```sql
 DELETE FROM oci.network.vcns
@@ -837,7 +837,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_vcn_cidr">
 
-Adds a CIDR block to a VCN. The CIDR block you add:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;&lt;br /&gt;**Note:** Adding a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;
+Adds a CIDR block to a VCN. The CIDR block you add:<br /><br />- Must be valid.<br />- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.<br />- Must not exceed the limit of CIDR blocks allowed per VCN.<br /><br />**Note:** Adding a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.<br />
 
 ```sql
 EXEC oci.network.vcns.add_vcn_cidr 
@@ -855,7 +855,7 @@ EXEC oci.network.vcns.add_vcn_cidr
 </TabItem>
 <TabItem value="add_ipv6_vcn_cidr">
 
-Add an IPv6 prefix to a VCN. The VCN size is always /56.&lt;br /&gt;AddIpv6VcnCidr supports adding Private IPv6 Prefix i.e. ULA or an IPv6 GUA assigned by Oracle or BYOIPv6 Prefix, only one of these per request.&lt;br /&gt;Once added the IPv6 prefix cannot be removed or modified.&lt;br /&gt;
+Add an IPv6 prefix to a VCN. The VCN size is always /56.<br />AddIpv6VcnCidr supports adding Private IPv6 Prefix i.e. ULA or an IPv6 GUA assigned by Oracle or BYOIPv6 Prefix, only one of these per request.<br />Once added the IPv6 prefix cannot be removed or modified.<br />
 
 ```sql
 EXEC oci.network.vcns.add_ipv6_vcn_cidr 
@@ -875,7 +875,7 @@ EXEC oci.network.vcns.add_ipv6_vcn_cidr
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a VCN into a different compartment within the same tenancy. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a VCN into a different compartment within the same tenancy. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.vcns.change_compartment 
@@ -892,7 +892,7 @@ EXEC oci.network.vcns.change_compartment
 </TabItem>
 <TabItem value="modify_vcn_cidr">
 
-Updates the specified CIDR block of a VCN. The new CIDR IP range must meet the following criteria:&lt;br /&gt;&lt;br /&gt;- Must be valid.&lt;br /&gt;- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.&lt;br /&gt;- Must not exceed the limit of CIDR blocks allowed per VCN.&lt;br /&gt;- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.&lt;br /&gt;- No IP address in an existing subnet should be outside of the new CIDR block range.&lt;br /&gt;&lt;br /&gt;**Note:** Modifying a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can vary depending on the size of your network. Updating a small network could take about a minute, and updating a large network could take up to an hour. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;
+Updates the specified CIDR block of a VCN. The new CIDR IP range must meet the following criteria:<br /><br />- Must be valid.<br />- Must not overlap with another CIDR block in the VCN, a CIDR block of a peered VCN, or the on-premises network CIDR block.<br />- Must not exceed the limit of CIDR blocks allowed per VCN.<br />- Must include IP addresses from the original CIDR block that are used in the VCN's existing route rules.<br />- No IP address in an existing subnet should be outside of the new CIDR block range.<br /><br />**Note:** Modifying a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can vary depending on the size of your network. Updating a small network could take about a minute, and updating a large network could take up to an hour. You can use the `GetWorkRequest` operation to check the status of the update.<br />
 
 ```sql
 EXEC oci.network.vcns.modify_vcn_cidr 
@@ -911,7 +911,7 @@ EXEC oci.network.vcns.modify_vcn_cidr
 </TabItem>
 <TabItem value="remove_vcn_cidr">
 
-Removes a specified CIDR block from a VCN.&lt;br /&gt;&lt;br /&gt;**Notes:**&lt;br /&gt;- You cannot remove a CIDR block if an IP address in its range is in use.&lt;br /&gt;- Removing a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.&lt;br /&gt;
+Removes a specified CIDR block from a VCN.<br /><br />**Notes:**<br />- You cannot remove a CIDR block if an IP address in its range is in use.<br />- Removing a CIDR block places your VCN in an updating state until the changes are complete. You cannot create or update the VCN's subnets, VLANs, LPGs, or route tables during this operation. The time to completion can take a few minutes. You can use the `GetWorkRequest` operation to check the status of the update.<br />
 
 ```sql
 EXEC oci.network.vcns.remove_vcn_cidr 
@@ -929,7 +929,7 @@ EXEC oci.network.vcns.remove_vcn_cidr
 </TabItem>
 <TabItem value="remove_ipv6_vcn_cidr">
 
-Removing an existing IPv6 prefix from a VCN.&lt;br /&gt;
+Removing an existing IPv6 prefix from a VCN.<br />
 
 ```sql
 EXEC oci.network.vcns.remove_ipv6_vcn_cidr 

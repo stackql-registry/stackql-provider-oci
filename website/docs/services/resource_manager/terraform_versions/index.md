@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
-    <td>Returns a list of supported Terraform versions for use with stacks.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Terraform Versions&#93;(/iaas/Content/ResourceManager/Tasks/list-tf-versions.htm).&lt;br /&gt;</td>
+    <td>Returns a list of supported Terraform versions for use with stacks.<br />For more information, see<br />&#91;Listing Terraform Versions&#93;(/iaas/Content/ResourceManager/Tasks/list-tf-versions.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a list of supported Terraform versions for use with stacks.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Terraform Versions&#93;(/iaas/Content/ResourceManager/Tasks/list-tf-versions.htm).&lt;br /&gt;
+Returns a list of supported Terraform versions for use with stacks.<br />For more information, see<br />&#91;Listing Terraform Versions&#93;(/iaas/Content/ResourceManager/Tasks/list-tf-versions.htm).<br />
 
 ```sql
 SELECT

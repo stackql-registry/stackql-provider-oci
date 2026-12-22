@@ -65,7 +65,7 @@ Retrieves the PbfListingVersion for the given PbfListing id and version.
 <tr>
     <td><CopyableCode code="changeSummary" /></td>
     <td><code>string</code></td>
-    <td>Details changes are included in this version. (example: First release of the PBF.&lt;br /&gt;)</td>
+    <td>Details changes are included in this version. (example: First release of the PBF.<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="config" /></td>
@@ -146,7 +146,7 @@ A page of PbfListingVersionSummary objects.
 <tr>
     <td><CopyableCode code="changeSummary" /></td>
     <td><code>string</code></td>
-    <td>Details changes are included in this version. (example: First release of the PBF.&lt;br /&gt;)</td>
+    <td>Details changes are included in this version. (example: First release of the PBF.<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="config" /></td>
@@ -230,7 +230,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-pbfListingId"><code>pbfListingId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-pbfListingVersionId"><code>pbfListingVersionId</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-isCurrentVersion"><code>isCurrentVersion</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Fetches a wrapped list of all Pre-built Function(PBF) Listing versions. Returns a PbfListingVersionCollection &lt;br /&gt;containing an array of PbfListingVersionSummary response models.&lt;br /&gt;&lt;br /&gt;Note that the PbfListingIdentifier must be provided as a query parameter, otherwise an exception shall &lt;br /&gt;be thrown.&lt;br /&gt;</td>
+    <td>Fetches a wrapped list of all Pre-built Function(PBF) Listing versions. Returns a PbfListingVersionCollection <br />containing an array of PbfListingVersionSummary response models.<br /><br />Note that the PbfListingIdentifier must be provided as a query parameter, otherwise an exception shall <br />be thrown.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -348,7 +348,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Fetches a wrapped list of all Pre-built Function(PBF) Listing versions. Returns a PbfListingVersionCollection &lt;br /&gt;containing an array of PbfListingVersionSummary response models.&lt;br /&gt;&lt;br /&gt;Note that the PbfListingIdentifier must be provided as a query parameter, otherwise an exception shall &lt;br /&gt;be thrown.&lt;br /&gt;
+Fetches a wrapped list of all Pre-built Function(PBF) Listing versions. Returns a PbfListingVersionCollection <br />containing an array of PbfListingVersionSummary response models.<br /><br />Note that the PbfListingIdentifier must be provided as a query parameter, otherwise an exception shall <br />be thrown.<br />
 
 ```sql
 SELECT

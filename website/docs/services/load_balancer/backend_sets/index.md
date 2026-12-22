@@ -70,7 +70,7 @@ The backend set information is being retrieved.
 <tr>
     <td><CopyableCode code="healthChecker" /></td>
     <td><code>object</code></td>
-    <td>The health check policy configuration. For more information, see &#91;Editing Health Check Policies&#93;(/Content/Balance/Tasks/editinghealthcheck.htm).  (x-example: &#123;&lt;br /&gt;  "protocol": "HTTP",&lt;br /&gt;  "isForcePlainText": false,&lt;br /&gt;  "urlPath": "/healthcheck",&lt;br /&gt;  "port": 8080,&lt;br /&gt;  "returnCode": 200,&lt;br /&gt;  "retries": 3,&lt;br /&gt;  "timeoutInMillis": 3000,&lt;br /&gt;  "intervalInMillis": 10000,&lt;br /&gt;  "responseBodyRegex": "^((?!false).|\s)*$"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The health check policy configuration. For more information, see &#91;Editing Health Check Policies&#93;(/Content/Balance/Tasks/editinghealthcheck.htm).  (x-example: &#123;<br />  "protocol": "HTTP",<br />  "isForcePlainText": false,<br />  "urlPath": "/healthcheck",<br />  "port": 8080,<br />  "returnCode": 200,<br />  "retries": 3,<br />  "timeoutInMillis": 3000,<br />  "intervalInMillis": 10000,<br />  "responseBodyRegex": "^((?!false).|\s)*$"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="policy" /></td>
@@ -80,19 +80,19 @@ The backend set information is being retrieved.
 <tr>
     <td><CopyableCode code="sessionPersistenceConfiguration" /></td>
     <td><code>object</code></td>
-    <td>The configuration details for implementing session persistence based on a user-specified cookie name (application cookie stickiness).  Session persistence enables the Load Balancing service to direct any number of requests that originate from a single logical client to a single backend web server. For more information, see &#91;Session Persistence&#93;(/Content/Balance/Reference/sessionpersistence.htm).  To disable application cookie stickiness on a running load balancer, use the &#91;UpdateBackendSet&#93;(#/en/loadbalancer/20170115/BackendSet/UpdateBackendSet) operation and specify `null` for the `SessionPersistenceConfigurationDetails` object.  Example: `SessionPersistenceConfigurationDetails: null`  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#123;&lt;br /&gt;  "cookieName": "example_cookie",&lt;br /&gt;  "disableFallback": false&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The configuration details for implementing session persistence based on a user-specified cookie name (application cookie stickiness).  Session persistence enables the Load Balancing service to direct any number of requests that originate from a single logical client to a single backend web server. For more information, see &#91;Session Persistence&#93;(/Content/Balance/Reference/sessionpersistence.htm).  To disable application cookie stickiness on a running load balancer, use the &#91;UpdateBackendSet&#93;(#/en/loadbalancer/20170115/BackendSet/UpdateBackendSet) operation and specify `null` for the `SessionPersistenceConfigurationDetails` object.  Example: `SessionPersistenceConfigurationDetails: null`  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#123;<br />  "cookieName": "example_cookie",<br />  "disableFallback": false<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="sslConfiguration" /></td>
     <td><code>object</code></td>
-    <td>A listener's SSL handling configuration.  To use SSL, a listener must be associated with a &#91;certificate bundle&#93;(#/en/loadbalancer/20170115/Certificate/).  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#91;&lt;br /&gt;  &#123;&lt;br /&gt;    "protocols": &#91;"TLSv1.1", "TLSv1.2"&#93;,&lt;br /&gt;    "cipherSuiteName" : "example_cipher_suite",&lt;br /&gt;    "serverOrderPreference" : "ENABLED",&lt;br /&gt;    "certificateName": "example_certificate_bundle",&lt;br /&gt;    "verifyPeerCertificate": true&lt;br /&gt;    "verifyDepth": 3,&lt;br /&gt;  &#125;,&lt;br /&gt;  &#123;&lt;br /&gt;    "certificateIds": &#91; "example_certificate_id" &#93;,&lt;br /&gt;    "trustedCertificateAuthorityIds": &#91; "example_certificate_authority_id", "example_certificate_bundle_id"&#93;&lt;br /&gt;    "verifyPeerCertificate": true&lt;br /&gt;    "verifyDepth": 3,&lt;br /&gt;  &#125;&lt;br /&gt;&#93;&lt;br /&gt;)</td>
+    <td>A listener's SSL handling configuration.  To use SSL, a listener must be associated with a &#91;certificate bundle&#93;(#/en/loadbalancer/20170115/Certificate/).  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#91;<br />  &#123;<br />    "protocols": &#91;"TLSv1.1", "TLSv1.2"&#93;,<br />    "cipherSuiteName" : "example_cipher_suite",<br />    "serverOrderPreference" : "ENABLED",<br />    "certificateName": "example_certificate_bundle",<br />    "verifyPeerCertificate": true<br />    "verifyDepth": 3,<br />  &#125;,<br />  &#123;<br />    "certificateIds": &#91; "example_certificate_id" &#93;,<br />    "trustedCertificateAuthorityIds": &#91; "example_certificate_authority_id", "example_certificate_bundle_id"&#93;<br />    "verifyPeerCertificate": true<br />    "verifyDepth": 3,<br />  &#125;<br />&#93;<br />)</td>
 </tr>
 </tbody>
 </table>
 </TabItem>
 <TabItem value="list">
 
-The configuration of a load balancer backend set.&lt;br /&gt;For more information on backend set configuration, see&lt;br /&gt;&#91;Managing Backend Sets&#93;(/Content/Balance/Tasks/managingbackendsets.htm).&lt;br /&gt;&lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+The configuration of a load balancer backend set.<br />For more information on backend set configuration, see<br />&#91;Managing Backend Sets&#93;(/Content/Balance/Tasks/managingbackendsets.htm).<br /><br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -121,7 +121,7 @@ The configuration of a load balancer backend set.&lt;br /&gt;For more informatio
 <tr>
     <td><CopyableCode code="healthChecker" /></td>
     <td><code>object</code></td>
-    <td>The health check policy configuration. For more information, see &#91;Editing Health Check Policies&#93;(/Content/Balance/Tasks/editinghealthcheck.htm).  (x-example: &#123;&lt;br /&gt;  "protocol": "HTTP",&lt;br /&gt;  "isForcePlainText": false,&lt;br /&gt;  "urlPath": "/healthcheck",&lt;br /&gt;  "port": 8080,&lt;br /&gt;  "returnCode": 200,&lt;br /&gt;  "retries": 3,&lt;br /&gt;  "timeoutInMillis": 3000,&lt;br /&gt;  "intervalInMillis": 10000,&lt;br /&gt;  "responseBodyRegex": "^((?!false).|\s)*$"&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The health check policy configuration. For more information, see &#91;Editing Health Check Policies&#93;(/Content/Balance/Tasks/editinghealthcheck.htm).  (x-example: &#123;<br />  "protocol": "HTTP",<br />  "isForcePlainText": false,<br />  "urlPath": "/healthcheck",<br />  "port": 8080,<br />  "returnCode": 200,<br />  "retries": 3,<br />  "timeoutInMillis": 3000,<br />  "intervalInMillis": 10000,<br />  "responseBodyRegex": "^((?!false).|\s)*$"<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="policy" /></td>
@@ -131,12 +131,12 @@ The configuration of a load balancer backend set.&lt;br /&gt;For more informatio
 <tr>
     <td><CopyableCode code="sessionPersistenceConfiguration" /></td>
     <td><code>object</code></td>
-    <td>The configuration details for implementing session persistence based on a user-specified cookie name (application cookie stickiness).  Session persistence enables the Load Balancing service to direct any number of requests that originate from a single logical client to a single backend web server. For more information, see &#91;Session Persistence&#93;(/Content/Balance/Reference/sessionpersistence.htm).  To disable application cookie stickiness on a running load balancer, use the &#91;UpdateBackendSet&#93;(#/en/loadbalancer/20170115/BackendSet/UpdateBackendSet) operation and specify `null` for the `SessionPersistenceConfigurationDetails` object.  Example: `SessionPersistenceConfigurationDetails: null`  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#123;&lt;br /&gt;  "cookieName": "example_cookie",&lt;br /&gt;  "disableFallback": false&lt;br /&gt;&#125;&lt;br /&gt;)</td>
+    <td>The configuration details for implementing session persistence based on a user-specified cookie name (application cookie stickiness).  Session persistence enables the Load Balancing service to direct any number of requests that originate from a single logical client to a single backend web server. For more information, see &#91;Session Persistence&#93;(/Content/Balance/Reference/sessionpersistence.htm).  To disable application cookie stickiness on a running load balancer, use the &#91;UpdateBackendSet&#93;(#/en/loadbalancer/20170115/BackendSet/UpdateBackendSet) operation and specify `null` for the `SessionPersistenceConfigurationDetails` object.  Example: `SessionPersistenceConfigurationDetails: null`  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#123;<br />  "cookieName": "example_cookie",<br />  "disableFallback": false<br />&#125;<br />)</td>
 </tr>
 <tr>
     <td><CopyableCode code="sslConfiguration" /></td>
     <td><code>object</code></td>
-    <td>A listener's SSL handling configuration.  To use SSL, a listener must be associated with a &#91;certificate bundle&#93;(#/en/loadbalancer/20170115/Certificate/).  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#91;&lt;br /&gt;  &#123;&lt;br /&gt;    "protocols": &#91;"TLSv1.1", "TLSv1.2"&#93;,&lt;br /&gt;    "cipherSuiteName" : "example_cipher_suite",&lt;br /&gt;    "serverOrderPreference" : "ENABLED",&lt;br /&gt;    "certificateName": "example_certificate_bundle",&lt;br /&gt;    "verifyPeerCertificate": true&lt;br /&gt;    "verifyDepth": 3,&lt;br /&gt;  &#125;,&lt;br /&gt;  &#123;&lt;br /&gt;    "certificateIds": &#91; "example_certificate_id" &#93;,&lt;br /&gt;    "trustedCertificateAuthorityIds": &#91; "example_certificate_authority_id", "example_certificate_bundle_id"&#93;&lt;br /&gt;    "verifyPeerCertificate": true&lt;br /&gt;    "verifyDepth": 3,&lt;br /&gt;  &#125;&lt;br /&gt;&#93;&lt;br /&gt;)</td>
+    <td>A listener's SSL handling configuration.  To use SSL, a listener must be associated with a &#91;certificate bundle&#93;(#/en/loadbalancer/20170115/Certificate/).  **Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.  (x-example: &#91;<br />  &#123;<br />    "protocols": &#91;"TLSv1.1", "TLSv1.2"&#93;,<br />    "cipherSuiteName" : "example_cipher_suite",<br />    "serverOrderPreference" : "ENABLED",<br />    "certificateName": "example_certificate_bundle",<br />    "verifyPeerCertificate": true<br />    "verifyDepth": 3,<br />  &#125;,<br />  &#123;<br />    "certificateIds": &#91; "example_certificate_id" &#93;,<br />    "trustedCertificateAuthorityIds": &#91; "example_certificate_authority_id", "example_certificate_bundle_id"&#93;<br />    "verifyPeerCertificate": true<br />    "verifyDepth": 3,<br />  &#125;<br />&#93;<br />)</td>
 </tr>
 </tbody>
 </table>
@@ -191,7 +191,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-loadBalancerId"><code>loadBalancerId</code></a>, <a href="#parameter-backendSetName"><code>backendSetName</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified backend set. Note that deleting a backend set removes its backend servers from the load balancer.&lt;br /&gt;&lt;br /&gt;Before you can delete a backend set, you must remove it from any active listeners.&lt;br /&gt;</td>
+    <td>Deletes the specified backend set. Note that deleting a backend set removes its backend servers from the load balancer.<br /><br />Before you can delete a backend set, you must remove it from any active listeners.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -479,7 +479,7 @@ AND opc-retry-token = '{{ opc-retry-token}}';
 >
 <TabItem value="delete">
 
-Deletes the specified backend set. Note that deleting a backend set removes its backend servers from the load balancer.&lt;br /&gt;&lt;br /&gt;Before you can delete a backend set, you must remove it from any active listeners.&lt;br /&gt;
+Deletes the specified backend set. Note that deleting a backend set removes its backend servers from the load balancer.<br /><br />Before you can delete a backend set, you must remove it from any active listeners.<br />
 
 ```sql
 DELETE FROM oci.load_balancer.backend_sets

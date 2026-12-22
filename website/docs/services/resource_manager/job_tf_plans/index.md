@@ -76,7 +76,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-jobId"><code>jobId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-tfPlanFormat"><code>tfPlanFormat</code></a></td>
-    <td>Returns the output of the specified Terraform plan job in binary or JSON format.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting the Terraform Output for a Plan Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-plan.htm).&lt;br /&gt;</td>
+    <td>Returns the output of the specified Terraform plan job in binary or JSON format.<br />For more information, see<br />&#91;Getting the Terraform Output for a Plan Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-plan.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the output of the specified Terraform plan job in binary or JSON format.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting the Terraform Output for a Plan Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-plan.htm).&lt;br /&gt;
+Returns the output of the specified Terraform plan job in binary or JSON format.<br />For more information, see<br />&#91;Getting the Terraform Output for a Plan Job&#93;(/iaas/Content/ResourceManager/Tasks/get-job-tf-plan.htm).<br />
 
 ```sql
 SELECT

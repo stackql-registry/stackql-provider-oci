@@ -197,14 +197,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Create a new log group with a unique display name. This call fails&lt;br /&gt;if the log group is already created with the same displayName in the compartment.&lt;br /&gt;</td>
+    <td>Create a new log group with a unique display name. This call fails<br />if the log group is already created with the same displayName in the compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the existing log group with the associated configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;</td>
+    <td>Updates the existing log group with the associated configuration. This call<br />      fails if the log group does not exist.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -218,7 +218,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-logGroupId"><code>logGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Moves a log group into a different compartment within the same tenancy.  When provided, the If-Match is checked against the resource ETag values.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a log group into a different compartment within the same tenancy.  When provided, the If-Match is checked against the resource ETag values.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -372,7 +372,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="create">
 
-Create a new log group with a unique display name. This call fails&lt;br /&gt;if the log group is already created with the same displayName in the compartment.&lt;br /&gt;
+Create a new log group with a unique display name. This call fails<br />if the log group is already created with the same displayName in the compartment.<br />
 
 ```sql
 INSERT INTO oci.logging.log_groups (
@@ -454,7 +454,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Updates the existing log group with the associated configuration. This call&lt;br /&gt;      fails if the log group does not exist.&lt;br /&gt;
+Updates the existing log group with the associated configuration. This call<br />      fails if the log group does not exist.<br />
 
 ```sql
 REPLACE oci.logging.log_groups
@@ -507,7 +507,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a log group into a different compartment within the same tenancy.  When provided, the If-Match is checked against the resource ETag values.&lt;br /&gt;For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a log group into a different compartment within the same tenancy.  When provided, the If-Match is checked against the resource ETag values.<br />For information about moving resources between compartments, see &#91;Moving Resources Between Compartments&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.logging.log_groups.change_compartment 

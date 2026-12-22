@@ -41,7 +41,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="get">
 
-Successfully retrieved alarm suppression.&lt;br /&gt;
+Successfully retrieved alarm suppression.<br />
 
 <table>
 <thead>
@@ -243,28 +243,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-alarmSuppressionId"><code>alarmSuppressionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the specified alarm suppression. For more information, see&lt;br /&gt;&#91;Getting an Alarm-wide Suppression&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-suppression.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;</td>
+    <td>Gets the specified alarm suppression. For more information, see<br />&#91;Getting an Alarm-wide Suppression&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-suppression.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-alarmId"><code>alarmId</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-level"><code>level</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-compartmentIdInSubtree"><code>compartmentIdInSubtree</code></a>, <a href="#parameter-targetType"><code>targetType</code></a>, <a href="#parameter-isAllSuppressions"><code>isAllSuppressions</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Lists alarm suppressions for the specified alarm. For more information, see&lt;br /&gt;&#91;Listing Alarm Suppressions&#93;(/iaas/Content/Monitoring/Tasks/list-alarm-suppression.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;</td>
+    <td>Lists alarm suppressions for the specified alarm. For more information, see<br />&#91;Listing Alarm Suppressions&#93;(/iaas/Content/Monitoring/Tasks/list-alarm-suppression.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-alarmSuppressionTarget"><code>alarmSuppressionTarget</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-timeSuppressFrom"><code>timeSuppressFrom</code></a>, <a href="#parameter-timeSuppressUntil"><code>timeSuppressUntil</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new alarm suppression at the specified level (alarm-wide or dimension-specific).&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Suppressing a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression.htm) and&lt;br /&gt;&#91;Suppressing Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression-multiple.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;</td>
+    <td>Creates a new alarm suppression at the specified level (alarm-wide or dimension-specific).<br />For more information, see<br />&#91;Suppressing a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression.htm) and<br />&#91;Suppressing Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression-multiple.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-alarmSuppressionId"><code>alarmSuppressionId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified alarm suppression. For more information, see&lt;br /&gt;&#91;Removing a Suppression from a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression.htm) and&lt;br /&gt;&#91;Removing a Suppression from Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression-multiple.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;</td>
+    <td>Deletes the specified alarm suppression. For more information, see<br />&#91;Removing a Suppression from a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression.htm) and<br />&#91;Removing a Suppression from Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression-multiple.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -381,7 +381,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified alarm suppression. For more information, see&lt;br /&gt;&#91;Getting an Alarm-wide Suppression&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-suppression.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;
+Gets the specified alarm suppression. For more information, see<br />&#91;Getting an Alarm-wide Suppression&#93;(/iaas/Content/Monitoring/Tasks/get-alarm-suppression.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -409,7 +409,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists alarm suppressions for the specified alarm. For more information, see&lt;br /&gt;&#91;Listing Alarm Suppressions&#93;(/iaas/Content/Monitoring/Tasks/list-alarm-suppression.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;
+Lists alarm suppressions for the specified alarm. For more information, see<br />&#91;Listing Alarm Suppressions&#93;(/iaas/Content/Monitoring/Tasks/list-alarm-suppression.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br />
 
 ```sql
 SELECT
@@ -460,7 +460,7 @@ AND limit = '{{ limit }}'
 >
 <TabItem value="create">
 
-Creates a new alarm suppression at the specified level (alarm-wide or dimension-specific).&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Suppressing a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression.htm) and&lt;br /&gt;&#91;Suppressing Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression-multiple.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;
+Creates a new alarm suppression at the specified level (alarm-wide or dimension-specific).<br />For more information, see<br />&#91;Suppressing a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression.htm) and<br />&#91;Suppressing Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/create-alarm-suppression-multiple.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br />
 
 ```sql
 INSERT INTO oci.monitoring.alarm_suppressions (
@@ -609,7 +609,7 @@ timeUpdated
 >
 <TabItem value="delete">
 
-Deletes the specified alarm suppression. For more information, see&lt;br /&gt;&#91;Removing a Suppression from a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression.htm) and&lt;br /&gt;&#91;Removing a Suppression from Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression-multiple.htm).&lt;br /&gt;&lt;br /&gt;For important limits information, see&lt;br /&gt;&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).&lt;br /&gt;&lt;br /&gt;This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.&lt;br /&gt;Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,&lt;br /&gt;or transactions, per second (TPS) for a given tenancy.&lt;br /&gt;
+Deletes the specified alarm suppression. For more information, see<br />&#91;Removing a Suppression from a Single Alarm&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression.htm) and<br />&#91;Removing a Suppression from Multiple Alarms&#93;(/iaas/Content/Monitoring/Tasks/delete-alarm-suppression-multiple.htm).<br /><br />For important limits information, see<br />&#91;Limits on Monitoring&#93;(/iaas/Content/Monitoring/Concepts/monitoringoverview.htm#limits).<br /><br />This call is subject to a Monitoring limit that applies to the total number of requests across all alarm operations.<br />Monitoring might throttle this call to reject an otherwise valid request when the total rate of alarm operations exceeds 10 requests,<br />or transactions, per second (TPS) for a given tenancy.<br />
 
 ```sql
 DELETE FROM oci.monitoring.alarm_suppressions

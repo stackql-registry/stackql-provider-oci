@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-As the name suggests, an `SmtpCredentialSummary` object contains information about an `SmtpCredential`.&lt;br /&gt;The SMTP credential is used for SMTP authentication with&lt;br /&gt;the &#91;Email Delivery Service&#93;(/Content/Email/Concepts/overview.htm).&lt;br /&gt;
+As the name suggests, an `SmtpCredentialSummary` object contains information about an `SmtpCredential`.<br />The SMTP credential is used for SMTP authentication with<br />the &#91;Email Delivery Service&#93;(/Content/Email/Concepts/overview.htm).<br />
 
 <table>
 <thead>
@@ -116,28 +116,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Lists the SMTP credentials for the specified user. The returned object contains the credential's OCID,&lt;br /&gt;the SMTP user name but not the SMTP password. The SMTP password is returned only upon creation.&lt;br /&gt;</td>
+    <td>Lists the SMTP credentials for the specified user. The returned object contains the credential's OCID,<br />the SMTP user name but not the SMTP password. The SMTP password is returned only upon creation.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-description"><code>description</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new SMTP credential for the specified user. An SMTP credential has an SMTP user name and an SMTP password.&lt;br /&gt;You must specify a *description* for the SMTP credential (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateSmtpCredential&#93;(#/en/identity/20160918/SmtpCredentialSummary/UpdateSmtpCredential).&lt;br /&gt;</td>
+    <td>Creates a new SMTP credential for the specified user. An SMTP credential has an SMTP user name and an SMTP password.<br />You must specify a *description* for the SMTP credential (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateSmtpCredential&#93;(#/en/identity/20160918/SmtpCredentialSummary/UpdateSmtpCredential).<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-smtpCredentialId"><code>smtpCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified SMTP credential's description.&lt;br /&gt;</td>
+    <td>Updates the specified SMTP credential's description.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-userId"><code>userId</code></a>, <a href="#parameter-smtpCredentialId"><code>smtpCredentialId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified SMTP credential for the specified user.&lt;br /&gt;</td>
+    <td>Deletes the specified SMTP credential for the specified user.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -193,7 +193,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the SMTP credentials for the specified user. The returned object contains the credential's OCID,&lt;br /&gt;the SMTP user name but not the SMTP password. The SMTP password is returned only upon creation.&lt;br /&gt;
+Lists the SMTP credentials for the specified user. The returned object contains the credential's OCID,<br />the SMTP user name but not the SMTP password. The SMTP password is returned only upon creation.<br />
 
 ```sql
 SELECT
@@ -225,7 +225,7 @@ AND region = '{{ region }}' -- required
 >
 <TabItem value="create">
 
-Creates a new SMTP credential for the specified user. An SMTP credential has an SMTP user name and an SMTP password.&lt;br /&gt;You must specify a *description* for the SMTP credential (although it can be an empty string). It does not&lt;br /&gt;have to be unique, and you can change it anytime with&lt;br /&gt;&#91;UpdateSmtpCredential&#93;(#/en/identity/20160918/SmtpCredentialSummary/UpdateSmtpCredential).&lt;br /&gt;
+Creates a new SMTP credential for the specified user. An SMTP credential has an SMTP user name and an SMTP password.<br />You must specify a *description* for the SMTP credential (although it can be an empty string). It does not<br />have to be unique, and you can change it anytime with<br />&#91;UpdateSmtpCredential&#93;(#/en/identity/20160918/SmtpCredentialSummary/UpdateSmtpCredential).<br />
 
 ```sql
 INSERT INTO oci.identity.smtp_credentials (
@@ -288,7 +288,7 @@ username
 >
 <TabItem value="replace">
 
-Updates the specified SMTP credential's description.&lt;br /&gt;
+Updates the specified SMTP credential's description.<br />
 
 ```sql
 REPLACE oci.identity.smtp_credentials
@@ -323,7 +323,7 @@ username;
 >
 <TabItem value="delete">
 
-Deletes the specified SMTP credential for the specified user.&lt;br /&gt;
+Deletes the specified SMTP credential for the specified user.<br />
 
 ```sql
 DELETE FROM oci.identity.smtp_credentials

@@ -692,7 +692,7 @@ Get the details of the specified Autonomous AI Database.
 </TabItem>
 <TabItem value="list">
 
-An Oracle Autonomous AI Database.&lt;br /&gt;    &lt;br /&gt;**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.&lt;br /&gt;
+An Oracle Autonomous AI Database.<br />    <br />**Warning:** Oracle recommends that you avoid using any confidential information when you supply string values using the API.<br />
 
 <table>
 <thead>
@@ -1363,35 +1363,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the details of the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Gets the details of the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-autonomousContainerDatabaseId"><code>autonomousContainerDatabaseId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-infrastructureType"><code>infrastructureType</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-lifecycleStateNotEqualTo"><code>lifecycleStateNotEqualTo</code></a>, <a href="#parameter-dbWorkload"><code>dbWorkload</code></a>, <a href="#parameter-dbVersion"><code>dbVersion</code></a>, <a href="#parameter-isFreeTier"><code>isFreeTier</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-isRefreshableClone"><code>isRefreshableClone</code></a>, <a href="#parameter-isDataGuardEnabled"><code>isDataGuardEnabled</code></a>, <a href="#parameter-isResourcePoolLeader"><code>isResourcePoolLeader</code></a>, <a href="#parameter-resourcePoolLeaderId"><code>resourcePoolLeaderId</code></a></td>
-    <td>Gets a list of Autonomous AI Databases based on the query parameters specified.&lt;br /&gt;</td>
+    <td>Gets a list of Autonomous AI Databases based on the query parameters specified.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a new Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Creates a new Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates one or more attributes of the specified Autonomous AI Database. See the UpdateAutonomousDatabaseDetails resource for a full list of attributes that can be updated.&lt;br /&gt;</td>
+    <td>Updates one or more attributes of the specified Autonomous AI Database. See the UpdateAutonomousDatabaseDetails resource for a full list of attributes that can be updated.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-mustDeleteAssociatedLongTermBackups"><code>mustDeleteAssociatedLongTermBackups</code></a></td>
-    <td>Deletes the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Deletes the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#resource_pool_shapes"><CopyableCode code="resource_pool_shapes" /></a></td>
@@ -1405,7 +1405,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Move the Autonomous AI Database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Autonomous AI Databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;</td>
+    <td>Move the Autonomous AI Database and its dependent resources to the specified compartment.<br />For more information about moving Autonomous AI Databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#change_disaster_recovery_configuration"><CopyableCode code="change_disaster_recovery_configuration" /></a></td>
@@ -1419,14 +1419,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Associate an Autonomous AI Database with a different subscription.&lt;br /&gt;</td>
+    <td>Associate an Autonomous AI Database with a different subscription.<br /></td>
 </tr>
 <tr>
     <td><a href="#configure_autonomous_database_vault_key"><CopyableCode code="configure_autonomous_database_vault_key" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Configures the Autonomous AI Database Vault service &#91;key&#93;(/Content/KeyManagement/Concepts/keyoverview.htm#concepts).&lt;br /&gt;</td>
+    <td>Configures the Autonomous AI Database Vault service &#91;key&#93;(/Content/KeyManagement/Concepts/keyoverview.htm#concepts).<br /></td>
 </tr>
 <tr>
     <td><a href="#configure_saas_admin_user"><CopyableCode code="configure_saas_admin_user" /></a></td>
@@ -1440,49 +1440,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-pdbAdminPassword"><code>pdbAdminPassword</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Asynchronously deregisters this Autonomous AI Database with Data Safe.&lt;br /&gt;</td>
+    <td>Asynchronously deregisters this Autonomous AI Database with Data Safe.<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_autonomous_database_management"><CopyableCode code="disable_autonomous_database_management" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Disables Database Management for the Autonomous AI Database resource.&lt;br /&gt;</td>
+    <td>Disables Database Management for the Autonomous AI Database resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#disable_autonomous_database_operations_insights"><CopyableCode code="disable_autonomous_database_operations_insights" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Disables Operations Insights for the Autonomous AI Database resource.&lt;br /&gt;</td>
+    <td>Disables Operations Insights for the Autonomous AI Database resource.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_autonomous_database_management"><CopyableCode code="enable_autonomous_database_management" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Enables Database Management for Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Enables Database Management for Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#enable_autonomous_database_operations_insights"><CopyableCode code="enable_autonomous_database_operations_insights" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Enables the specified Autonomous AI Database with Operations Insights.&lt;br /&gt;</td>
+    <td>Enables the specified Autonomous AI Database with Operations Insights.<br /></td>
 </tr>
 <tr>
     <td><a href="#fail_over_autonomous_database"><CopyableCode code="fail_over_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-peerDbId"><code>peerDbId</code></a></td>
-    <td>Initiates a failover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.&lt;br /&gt;This API should be called in the remote region where the peer database resides.&lt;br /&gt;Below parameter is optional:&lt;br /&gt;  - `peerDbId`&lt;br /&gt;    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.&lt;br /&gt;    If this parameter is not provided, the failover will happen in the same region.&lt;br /&gt;</td>
+    <td>Initiates a failover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.<br />This API should be called in the remote region where the peer database resides.<br />Below parameter is optional:<br />  - `peerDbId`<br />    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.<br />    If this parameter is not provided, the failover will happen in the same region.<br /></td>
 </tr>
 <tr>
     <td><a href="#generate_autonomous_database_wallet"><CopyableCode code="generate_autonomous_database_wallet" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-password"><code>password</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates and downloads a wallet for the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Creates and downloads a wallet for the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#saas_admin_user_status"><CopyableCode code="saas_admin_user_status" /></a></td>
@@ -1496,35 +1496,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-ttsBundleUrl"><code>ttsBundleUrl</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Imports transportable tablespace for the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Imports transportable tablespace for the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#autonomous_database_manual_refresh"><CopyableCode code="autonomous_database_manual_refresh" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Initiates a data refresh for an Autonomous AI Database refreshable clone. Data is refreshed from the source database to the point of a specified timestamp.&lt;br /&gt;</td>
+    <td>Initiates a data refresh for an Autonomous AI Database refreshable clone. Data is refreshed from the source database to the point of a specified timestamp.<br /></td>
 </tr>
 <tr>
     <td><a href="#register_autonomous_database_data_safe"><CopyableCode code="register_autonomous_database_data_safe" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-pdbAdminPassword"><code>pdbAdminPassword</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Asynchronously registers this Autonomous AI Database with Data Safe.&lt;br /&gt;</td>
+    <td>Asynchronously registers this Autonomous AI Database with Data Safe.<br /></td>
 </tr>
 <tr>
     <td><a href="#restart_autonomous_database"><CopyableCode code="restart_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-isOnlineRestart"><code>isOnlineRestart</code></a></td>
-    <td>Restarts the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Restarts the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#restore_autonomous_database"><CopyableCode code="restore_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Restores an Autonomous AI Database based on the provided request parameters.&lt;br /&gt;</td>
+    <td>Restores an Autonomous AI Database based on the provided request parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#rotate_autonomous_database_encryption_key"><CopyableCode code="rotate_autonomous_database_encryption_key" /></a></td>
@@ -1538,28 +1538,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>This operation shrinks the current allocated storage down to the current actual used data storage (actualUsedDataStorageSizeInTBs). The if the base storage value for the database (dataStorageSizeInTBs) is larger than the actualUsedDataStorageSizeInTBs value, you are billed for the base storage value.&lt;br /&gt;</td>
+    <td>This operation shrinks the current allocated storage down to the current actual used data storage (actualUsedDataStorageSizeInTBs). The if the base storage value for the database (dataStorageSizeInTBs) is larger than the actualUsedDataStorageSizeInTBs value, you are billed for the base storage value.<br /></td>
 </tr>
 <tr>
     <td><a href="#start_autonomous_database"><CopyableCode code="start_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Starts the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Starts the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#stop_autonomous_database"><CopyableCode code="stop_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Stops the specified Autonomous AI Database.&lt;br /&gt;</td>
+    <td>Stops the specified Autonomous AI Database.<br /></td>
 </tr>
 <tr>
     <td><a href="#switchover_autonomous_database"><CopyableCode code="switchover_autonomous_database" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-autonomousDatabaseId"><code>autonomousDatabaseId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-peerDbId"><code>peerDbId</code></a></td>
-    <td>Initiates a switchover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.&lt;br /&gt;This API should be called in the remote region where the peer database resides.&lt;br /&gt;Below parameter is optional:&lt;br /&gt;  - `peerDbId`&lt;br /&gt;    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.&lt;br /&gt;    If this parameter is not provided, the switchover will happen in the same region.&lt;br /&gt;</td>
+    <td>Initiates a switchover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.<br />This API should be called in the remote region where the peer database resides.<br />Below parameter is optional:<br />  - `peerDbId`<br />    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.<br />    If this parameter is not provided, the switchover will happen in the same region.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -1716,7 +1716,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the details of the specified Autonomous AI Database.&lt;br /&gt;
+Gets the details of the specified Autonomous AI Database.<br />
 
 ```sql
 SELECT
@@ -1856,7 +1856,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Gets a list of Autonomous AI Databases based on the query parameters specified.&lt;br /&gt;
+Gets a list of Autonomous AI Databases based on the query parameters specified.<br />
 
 ```sql
 SELECT
@@ -2024,7 +2024,7 @@ AND resourcePoolLeaderId = '{{ resourcePoolLeaderId }}'
 >
 <TabItem value="create">
 
-Creates a new Autonomous AI Database.&lt;br /&gt;
+Creates a new Autonomous AI Database.<br />
 
 ```sql
 INSERT INTO oci.database.autonomous_databases (
@@ -2639,7 +2639,7 @@ whitelistedIps
 >
 <TabItem value="replace">
 
-Updates one or more attributes of the specified Autonomous AI Database. See the UpdateAutonomousDatabaseDetails resource for a full list of attributes that can be updated.&lt;br /&gt;
+Updates one or more attributes of the specified Autonomous AI Database. See the UpdateAutonomousDatabaseDetails resource for a full list of attributes that can be updated.<br />
 
 ```sql
 REPLACE oci.database.autonomous_databases
@@ -2848,7 +2848,7 @@ whitelistedIps;
 >
 <TabItem value="delete">
 
-Deletes the specified Autonomous AI Database.&lt;br /&gt;
+Deletes the specified Autonomous AI Database.<br />
 
 ```sql
 DELETE FROM oci.database.autonomous_databases
@@ -2911,7 +2911,7 @@ EXEC oci.database.autonomous_databases.resource_pool_shapes
 </TabItem>
 <TabItem value="change_compartment">
 
-Move the Autonomous AI Database and its dependent resources to the specified compartment.&lt;br /&gt;For more information about moving Autonomous AI Databases, see&lt;br /&gt;&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).&lt;br /&gt;
+Move the Autonomous AI Database and its dependent resources to the specified compartment.<br />For more information about moving Autonomous AI Databases, see<br />&#91;Moving Database Resources to a Different Compartment&#93;(/Content/Database/Concepts/databaseoverview.htm#moveRes).<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.change_compartment 
@@ -2949,7 +2949,7 @@ EXEC oci.database.autonomous_databases.change_disaster_recovery_configuration
 </TabItem>
 <TabItem value="change_autonomous_database_subscription">
 
-Associate an Autonomous AI Database with a different subscription.&lt;br /&gt;
+Associate an Autonomous AI Database with a different subscription.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.change_autonomous_database_subscription 
@@ -2968,7 +2968,7 @@ EXEC oci.database.autonomous_databases.change_autonomous_database_subscription
 </TabItem>
 <TabItem value="configure_autonomous_database_vault_key">
 
-Configures the Autonomous AI Database Vault service &#91;key&#93;(/Content/KeyManagement/Concepts/keyoverview.htm#concepts).&lt;br /&gt;
+Configures the Autonomous AI Database Vault service &#91;key&#93;(/Content/KeyManagement/Concepts/keyoverview.htm#concepts).<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.configure_autonomous_database_vault_key 
@@ -3011,7 +3011,7 @@ EXEC oci.database.autonomous_databases.configure_saas_admin_user
 </TabItem>
 <TabItem value="deregister_autonomous_database_data_safe">
 
-Asynchronously deregisters this Autonomous AI Database with Data Safe.&lt;br /&gt;
+Asynchronously deregisters this Autonomous AI Database with Data Safe.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.deregister_autonomous_database_data_safe 
@@ -3027,7 +3027,7 @@ EXEC oci.database.autonomous_databases.deregister_autonomous_database_data_safe
 </TabItem>
 <TabItem value="disable_autonomous_database_management">
 
-Disables Database Management for the Autonomous AI Database resource.&lt;br /&gt;
+Disables Database Management for the Autonomous AI Database resource.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.disable_autonomous_database_management 
@@ -3039,7 +3039,7 @@ EXEC oci.database.autonomous_databases.disable_autonomous_database_management
 </TabItem>
 <TabItem value="disable_autonomous_database_operations_insights">
 
-Disables Operations Insights for the Autonomous AI Database resource.&lt;br /&gt;
+Disables Operations Insights for the Autonomous AI Database resource.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.disable_autonomous_database_operations_insights 
@@ -3051,7 +3051,7 @@ EXEC oci.database.autonomous_databases.disable_autonomous_database_operations_in
 </TabItem>
 <TabItem value="enable_autonomous_database_management">
 
-Enables Database Management for Autonomous AI Database.&lt;br /&gt;
+Enables Database Management for Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.enable_autonomous_database_management 
@@ -3063,7 +3063,7 @@ EXEC oci.database.autonomous_databases.enable_autonomous_database_management
 </TabItem>
 <TabItem value="enable_autonomous_database_operations_insights">
 
-Enables the specified Autonomous AI Database with Operations Insights.&lt;br /&gt;
+Enables the specified Autonomous AI Database with Operations Insights.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.enable_autonomous_database_operations_insights 
@@ -3075,7 +3075,7 @@ EXEC oci.database.autonomous_databases.enable_autonomous_database_operations_ins
 </TabItem>
 <TabItem value="fail_over_autonomous_database">
 
-Initiates a failover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.&lt;br /&gt;This API should be called in the remote region where the peer database resides.&lt;br /&gt;Below parameter is optional:&lt;br /&gt;  - `peerDbId`&lt;br /&gt;    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.&lt;br /&gt;    If this parameter is not provided, the failover will happen in the same region.&lt;br /&gt;
+Initiates a failover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.<br />This API should be called in the remote region where the peer database resides.<br />Below parameter is optional:<br />  - `peerDbId`<br />    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.<br />    If this parameter is not provided, the failover will happen in the same region.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.fail_over_autonomous_database 
@@ -3090,7 +3090,7 @@ EXEC oci.database.autonomous_databases.fail_over_autonomous_database
 </TabItem>
 <TabItem value="generate_autonomous_database_wallet">
 
-Creates and downloads a wallet for the specified Autonomous AI Database.&lt;br /&gt;
+Creates and downloads a wallet for the specified Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.generate_autonomous_database_wallet 
@@ -3121,7 +3121,7 @@ EXEC oci.database.autonomous_databases.saas_admin_user_status
 </TabItem>
 <TabItem value="import_transportable_tablespace">
 
-Imports transportable tablespace for the specified Autonomous AI Database.&lt;br /&gt;
+Imports transportable tablespace for the specified Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.import_transportable_tablespace 
@@ -3139,7 +3139,7 @@ EXEC oci.database.autonomous_databases.import_transportable_tablespace
 </TabItem>
 <TabItem value="autonomous_database_manual_refresh">
 
-Initiates a data refresh for an Autonomous AI Database refreshable clone. Data is refreshed from the source database to the point of a specified timestamp.&lt;br /&gt;
+Initiates a data refresh for an Autonomous AI Database refreshable clone. Data is refreshed from the source database to the point of a specified timestamp.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.autonomous_database_manual_refresh 
@@ -3157,7 +3157,7 @@ EXEC oci.database.autonomous_databases.autonomous_database_manual_refresh
 </TabItem>
 <TabItem value="register_autonomous_database_data_safe">
 
-Asynchronously registers this Autonomous AI Database with Data Safe.&lt;br /&gt;
+Asynchronously registers this Autonomous AI Database with Data Safe.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.register_autonomous_database_data_safe 
@@ -3173,7 +3173,7 @@ EXEC oci.database.autonomous_databases.register_autonomous_database_data_safe
 </TabItem>
 <TabItem value="restart_autonomous_database">
 
-Restarts the specified Autonomous AI Database.&lt;br /&gt;
+Restarts the specified Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.restart_autonomous_database 
@@ -3190,7 +3190,7 @@ EXEC oci.database.autonomous_databases.restart_autonomous_database
 </TabItem>
 <TabItem value="restore_autonomous_database">
 
-Restores an Autonomous AI Database based on the provided request parameters.&lt;br /&gt;
+Restores an Autonomous AI Database based on the provided request parameters.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.restore_autonomous_database 
@@ -3226,7 +3226,7 @@ EXEC oci.database.autonomous_databases.rotate_autonomous_database_encryption_key
 </TabItem>
 <TabItem value="shrink_autonomous_database">
 
-This operation shrinks the current allocated storage down to the current actual used data storage (actualUsedDataStorageSizeInTBs). The if the base storage value for the database (dataStorageSizeInTBs) is larger than the actualUsedDataStorageSizeInTBs value, you are billed for the base storage value.&lt;br /&gt;
+This operation shrinks the current allocated storage down to the current actual used data storage (actualUsedDataStorageSizeInTBs). The if the base storage value for the database (dataStorageSizeInTBs) is larger than the actualUsedDataStorageSizeInTBs value, you are billed for the base storage value.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.shrink_autonomous_database 
@@ -3238,7 +3238,7 @@ EXEC oci.database.autonomous_databases.shrink_autonomous_database
 </TabItem>
 <TabItem value="start_autonomous_database">
 
-Starts the specified Autonomous AI Database.&lt;br /&gt;
+Starts the specified Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.start_autonomous_database 
@@ -3250,7 +3250,7 @@ EXEC oci.database.autonomous_databases.start_autonomous_database
 </TabItem>
 <TabItem value="stop_autonomous_database">
 
-Stops the specified Autonomous AI Database.&lt;br /&gt;
+Stops the specified Autonomous AI Database.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.stop_autonomous_database 
@@ -3267,7 +3267,7 @@ EXEC oci.database.autonomous_databases.stop_autonomous_database
 </TabItem>
 <TabItem value="switchover_autonomous_database">
 
-Initiates a switchover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.&lt;br /&gt;This API should be called in the remote region where the peer database resides.&lt;br /&gt;Below parameter is optional:&lt;br /&gt;  - `peerDbId`&lt;br /&gt;    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.&lt;br /&gt;    If this parameter is not provided, the switchover will happen in the same region.&lt;br /&gt;
+Initiates a switchover of the specified Autonomous AI Database to the associated peer database. Applicable only to databases with Disaster Recovery enabled.<br />This API should be called in the remote region where the peer database resides.<br />Below parameter is optional:<br />  - `peerDbId`<br />    Use this parameter to specify the database OCID of the Disaster Recovery peer, which is located in a different (remote) region from the current peer database.<br />    If this parameter is not provided, the switchover will happen in the same region.<br />
 
 ```sql
 EXEC oci.database.autonomous_databases.switchover_autonomous_database 

@@ -122,7 +122,7 @@ The VLAN was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A resource to be used only with the Oracle Cloud VMware Solution.&lt;br /&gt;&lt;br /&gt;Conceptually, a virtual LAN (VLAN) is a broadcast domain that is created&lt;br /&gt;by partitioning and isolating a network at the data link layer (a *layer 2 network*).&lt;br /&gt;VLANs work by using IEEE 802.1Q VLAN tags. Layer 2 traffic is forwarded within the&lt;br /&gt;VLAN based on MAC learning.&lt;br /&gt;&lt;br /&gt;In the Networking service, a VLAN is an object within a VCN. You use VLANs to&lt;br /&gt;partition the VCN at the data link layer (layer 2). A VLAN is analagous to a subnet,&lt;br /&gt;which is an object for partitioning the VCN at the IP layer (layer 3).&lt;br /&gt;
+A resource to be used only with the Oracle Cloud VMware Solution.<br /><br />Conceptually, a virtual LAN (VLAN) is a broadcast domain that is created<br />by partitioning and isolating a network at the data link layer (a *layer 2 network*).<br />VLANs work by using IEEE 802.1Q VLAN tags. Layer 2 traffic is forwarded within the<br />VLAN based on MAC learning.<br /><br />In the Networking service, a VLAN is an object within a VCN. You use VLANs to<br />partition the VCN at the data link layer (layer 2). A VLAN is analagous to a subnet,<br />which is an object for partitioning the VCN at the IP layer (layer 3).<br />
 
 <table>
 <thead>
@@ -230,35 +230,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists the VLANs in the specified VCN and the specified compartment.&lt;br /&gt;</td>
+    <td>Lists the VLANs in the specified VCN and the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-availabilityDomain"><code>availabilityDomain</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-cidrBlock"><code>cidrBlock</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Creates a VLAN in the specified VCN and the specified compartment.&lt;br /&gt;</td>
+    <td>Creates a VLAN in the specified VCN and the specified compartment.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vlanId"><code>vlanId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Updates the specified VLAN. Note that this operation might require changes to all&lt;br /&gt;the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.&lt;br /&gt;</td>
+    <td>Updates the specified VLAN. Note that this operation might require changes to all<br />the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-vlanId"><code>vlanId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Deletes the specified VLAN, but only if there are no VNICs in the VLAN.&lt;br /&gt;</td>
+    <td>Deletes the specified VLAN, but only if there are no VNICs in the VLAN.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-vlanId"><code>vlanId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a VLAN into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a VLAN into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -381,7 +381,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the VLANs in the specified VCN and the specified compartment.&lt;br /&gt;
+Lists the VLANs in the specified VCN and the specified compartment.<br />
 
 ```sql
 SELECT
@@ -426,7 +426,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a VLAN in the specified VCN and the specified compartment.&lt;br /&gt;
+Creates a VLAN in the specified VCN and the specified compartment.<br />
 
 ```sql
 INSERT INTO oci.network.vlans (
@@ -563,7 +563,7 @@ vlanTag
 >
 <TabItem value="replace">
 
-Updates the specified VLAN. Note that this operation might require changes to all&lt;br /&gt;the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.&lt;br /&gt;
+Updates the specified VLAN. Note that this operation might require changes to all<br />the VNICs in the VLAN, which can take a while. The VLAN will be in the UPDATING state until the changes are complete.<br />
 
 ```sql
 REPLACE oci.network.vlans
@@ -607,7 +607,7 @@ vlanTag;
 >
 <TabItem value="delete">
 
-Deletes the specified VLAN, but only if there are no VNICs in the VLAN.&lt;br /&gt;
+Deletes the specified VLAN, but only if there are no VNICs in the VLAN.<br />
 
 ```sql
 DELETE FROM oci.network.vlans
@@ -631,7 +631,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 >
 <TabItem value="change_compartment">
 
-Moves a VLAN into a different compartment within the same tenancy.&lt;br /&gt;For information about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a VLAN into a different compartment within the same tenancy.<br />For information about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.vlans.change_compartment 

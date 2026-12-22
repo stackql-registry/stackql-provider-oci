@@ -228,77 +228,77 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Gets the `ByoipRange` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;</td>
+    <td>Gets the `ByoipRange` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a></td>
-    <td>Lists the `ByoipRange` resources in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;</td>
+    <td>Lists the `ByoipRange` resources in the specified compartment.<br />You can filter the list using query parameters.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a subrange of the BYOIP CIDR block.&lt;br /&gt;</td>
+    <td>Creates a subrange of the BYOIP CIDR block.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the tags or display name associated to the specified BYOIP CIDR block.&lt;br /&gt;</td>
+    <td>Updates the tags or display name associated to the specified BYOIP CIDR block.<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified `ByoipRange` resource.&lt;br /&gt;The resource must be in one of the following states: CREATING, PROVISIONED, ACTIVE, or FAILED.&lt;br /&gt;It must not have any subranges currently allocated to a PublicIpPool object or the deletion will fail.&lt;br /&gt;You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;If the `ByoipRange` resource is currently in the PROVISIONED or ACTIVE state, it will be de-provisioned and then deleted.&lt;br /&gt;</td>
+    <td>Deletes the specified `ByoipRange` resource.<br />The resource must be in one of the following states: CREATING, PROVISIONED, ACTIVE, or FAILED.<br />It must not have any subranges currently allocated to a PublicIpPool object or the deletion will fail.<br />You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />If the `ByoipRange` resource is currently in the PROVISIONED or ACTIVE state, it will be de-provisioned and then deleted.<br /></td>
 </tr>
 <tr>
     <td><a href="#advertise_byoip_range"><CopyableCode code="advertise_byoip_range" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Begins BGP route advertisements for the BYOIP CIDR block you imported to the Oracle Cloud.&lt;br /&gt;The `ByoipRange` resource must be in the PROVISIONED state before the BYOIP CIDR block routes can be advertised with BGP.&lt;br /&gt;</td>
+    <td>Begins BGP route advertisements for the BYOIP CIDR block you imported to the Oracle Cloud.<br />The `ByoipRange` resource must be in the PROVISIONED state before the BYOIP CIDR block routes can be advertised with BGP.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a BYOIP CIDR block to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a BYOIP CIDR block to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#set_origin_asn"><CopyableCode code="set_origin_asn" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-byoasnId"><code>byoasnId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update BYOIP's origin ASN to byoasn.&lt;br /&gt;</td>
+    <td>Update BYOIP's origin ASN to byoasn.<br /></td>
 </tr>
 <tr>
     <td><a href="#set_origin_asn_to_oracle"><CopyableCode code="set_origin_asn_to_oracle" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Update prefix's origin ASN to OCI&lt;br /&gt;</td>
+    <td>Update prefix's origin ASN to OCI<br /></td>
 </tr>
 <tr>
     <td><a href="#validate_byoip_range"><CopyableCode code="validate_byoip_range" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Submits the BYOIP CIDR block you are importing for validation. Do not submit to Oracle for validation if you have not already&lt;br /&gt;modified the information for the BYOIP CIDR block with your Regional Internet Registry. See &#91;To import a CIDR block&#93;(/iaas/Content/Network/Concepts/BYOIP.htm#import_cidr) for details.&lt;br /&gt;</td>
+    <td>Submits the BYOIP CIDR block you are importing for validation. Do not submit to Oracle for validation if you have not already<br />modified the information for the BYOIP CIDR block with your Regional Internet Registry. See &#91;To import a CIDR block&#93;(/iaas/Content/Network/Concepts/BYOIP.htm#import_cidr) for details.<br /></td>
 </tr>
 <tr>
     <td><a href="#withdraw_byoip_range"><CopyableCode code="withdraw_byoip_range" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-byoipRangeId"><code>byoipRangeId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Withdraws BGP route advertisement for the BYOIP CIDR block.&lt;br /&gt;</td>
+    <td>Withdraws BGP route advertisement for the BYOIP CIDR block.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -390,7 +390,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the `ByoipRange` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;
+Gets the `ByoipRange` resource. You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />
 
 ```sql
 SELECT
@@ -419,7 +419,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the `ByoipRange` resources in the specified compartment.&lt;br /&gt;You can filter the list using query parameters.&lt;br /&gt;
+Lists the `ByoipRange` resources in the specified compartment.<br />You can filter the list using query parameters.<br />
 
 ```sql
 SELECT
@@ -461,7 +461,7 @@ AND sortOrder = '{{ sortOrder }}'
 >
 <TabItem value="create">
 
-Creates a subrange of the BYOIP CIDR block.&lt;br /&gt;
+Creates a subrange of the BYOIP CIDR block.<br />
 
 ```sql
 INSERT INTO oci.network.byoip_ranges (
@@ -567,7 +567,7 @@ validationToken
 >
 <TabItem value="replace">
 
-Updates the tags or display name associated to the specified BYOIP CIDR block.&lt;br /&gt;
+Updates the tags or display name associated to the specified BYOIP CIDR block.<br />
 
 ```sql
 REPLACE oci.network.byoip_ranges
@@ -612,7 +612,7 @@ validationToken;
 >
 <TabItem value="delete">
 
-Deletes the specified `ByoipRange` resource.&lt;br /&gt;The resource must be in one of the following states: CREATING, PROVISIONED, ACTIVE, or FAILED.&lt;br /&gt;It must not have any subranges currently allocated to a PublicIpPool object or the deletion will fail.&lt;br /&gt;You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).&lt;br /&gt;If the `ByoipRange` resource is currently in the PROVISIONED or ACTIVE state, it will be de-provisioned and then deleted.&lt;br /&gt;
+Deletes the specified `ByoipRange` resource.<br />The resource must be in one of the following states: CREATING, PROVISIONED, ACTIVE, or FAILED.<br />It must not have any subranges currently allocated to a PublicIpPool object or the deletion will fail.<br />You must specify the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm).<br />If the `ByoipRange` resource is currently in the PROVISIONED or ACTIVE state, it will be de-provisioned and then deleted.<br />
 
 ```sql
 DELETE FROM oci.network.byoip_ranges
@@ -641,7 +641,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="advertise_byoip_range">
 
-Begins BGP route advertisements for the BYOIP CIDR block you imported to the Oracle Cloud.&lt;br /&gt;The `ByoipRange` resource must be in the PROVISIONED state before the BYOIP CIDR block routes can be advertised with BGP.&lt;br /&gt;
+Begins BGP route advertisements for the BYOIP CIDR block you imported to the Oracle Cloud.<br />The `ByoipRange` resource must be in the PROVISIONED state before the BYOIP CIDR block routes can be advertised with BGP.<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.advertise_byoip_range 
@@ -653,7 +653,7 @@ EXEC oci.network.byoip_ranges.advertise_byoip_range
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a BYOIP CIDR block to a different compartment. For information&lt;br /&gt;about moving resources between compartments, see&lt;br /&gt;&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a BYOIP CIDR block to a different compartment. For information<br />about moving resources between compartments, see<br />&#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.change_compartment 
@@ -670,7 +670,7 @@ EXEC oci.network.byoip_ranges.change_compartment
 </TabItem>
 <TabItem value="set_origin_asn">
 
-Update BYOIP's origin ASN to byoasn.&lt;br /&gt;
+Update BYOIP's origin ASN to byoasn.<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.set_origin_asn 
@@ -689,7 +689,7 @@ EXEC oci.network.byoip_ranges.set_origin_asn
 </TabItem>
 <TabItem value="set_origin_asn_to_oracle">
 
-Update prefix's origin ASN to OCI&lt;br /&gt;
+Update prefix's origin ASN to OCI<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.set_origin_asn_to_oracle 
@@ -702,7 +702,7 @@ EXEC oci.network.byoip_ranges.set_origin_asn_to_oracle
 </TabItem>
 <TabItem value="validate_byoip_range">
 
-Submits the BYOIP CIDR block you are importing for validation. Do not submit to Oracle for validation if you have not already&lt;br /&gt;modified the information for the BYOIP CIDR block with your Regional Internet Registry. See &#91;To import a CIDR block&#93;(/iaas/Content/Network/Concepts/BYOIP.htm#import_cidr) for details.&lt;br /&gt;
+Submits the BYOIP CIDR block you are importing for validation. Do not submit to Oracle for validation if you have not already<br />modified the information for the BYOIP CIDR block with your Regional Internet Registry. See &#91;To import a CIDR block&#93;(/iaas/Content/Network/Concepts/BYOIP.htm#import_cidr) for details.<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.validate_byoip_range 
@@ -714,7 +714,7 @@ EXEC oci.network.byoip_ranges.validate_byoip_range
 </TabItem>
 <TabItem value="withdraw_byoip_range">
 
-Withdraws BGP route advertisement for the BYOIP CIDR block.&lt;br /&gt;
+Withdraws BGP route advertisement for the BYOIP CIDR block.<br />
 
 ```sql
 EXEC oci.network.byoip_ranges.withdraw_byoip_range 

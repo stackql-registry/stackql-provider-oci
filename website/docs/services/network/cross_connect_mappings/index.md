@@ -126,7 +126,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-virtualCircuitId"><code>virtualCircuitId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the Cross Connect mapping Details for the specified&lt;br /&gt;virtual circuit.&lt;br /&gt;</td>
+    <td>Lists the Cross Connect mapping Details for the specified<br />virtual circuit.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -172,7 +172,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the Cross Connect mapping Details for the specified&lt;br /&gt;virtual circuit.&lt;br /&gt;
+Lists the Cross Connect mapping Details for the specified<br />virtual circuit.<br />
 
 ```sql
 SELECT

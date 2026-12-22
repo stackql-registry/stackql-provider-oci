@@ -183,14 +183,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-workRequestId"><code>workRequestId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Returns the specified work request.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Work Request's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-work-request.htm).&lt;br /&gt;</td>
+    <td>Returns the specified work request.<br />For more information, see<br />&#91;Getting a Work Request's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-work-request.htm).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-resourceId"><code>resourceId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-opc-request-id"><code>opc-request-id</code></a></td>
-    <td>Lists the work requests in the specified compartment or for the specified resource.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Work Requests&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request.htm).&lt;br /&gt;</td>
+    <td>Lists the work requests in the specified compartment or for the specified resource.<br />For more information, see<br />&#91;Listing Work Requests&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request.htm).<br /></td>
 </tr>
 </tbody>
 </table>
@@ -257,7 +257,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the specified work request.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Getting a Work Request's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-work-request.htm).&lt;br /&gt;
+Returns the specified work request.<br />For more information, see<br />&#91;Getting a Work Request's Details&#93;(/iaas/Content/ResourceManager/Tasks/get-work-request.htm).<br />
 
 ```sql
 SELECT
@@ -279,7 +279,7 @@ AND opc-request-id = '{{ opc-request-id }}'
 </TabItem>
 <TabItem value="list">
 
-Lists the work requests in the specified compartment or for the specified resource.&lt;br /&gt;For more information, see&lt;br /&gt;&#91;Listing Work Requests&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request.htm).&lt;br /&gt;
+Lists the work requests in the specified compartment or for the specified resource.<br />For more information, see<br />&#91;Listing Work Requests&#93;(/iaas/Content/ResourceManager/Tasks/list-work-request.htm).<br />
 
 ```sql
 SELECT

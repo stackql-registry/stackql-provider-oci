@@ -97,7 +97,7 @@ The network security group was retrieved.
 </TabItem>
 <TabItem value="list">
 
-A *network security group* (NSG) provides virtual firewall rules for a specific set of&lt;br /&gt;&#91;VNICs&#93;(#/en/iaas/latest/Vnic/) in a VCN. Compare NSGs with &#91;SecurityLists&#93;(#/en/iaas/latest/SecurityList/),&lt;br /&gt;which provide virtual firewall rules to all the VNICs in a *subnet*.&lt;br /&gt;&lt;br /&gt;A network security group consists of two items:&lt;br /&gt;&lt;br /&gt;  * The set of &#91;VNICs&#93;(#/en/iaas/latest/Vnic/) that all have the same security rule needs (for&lt;br /&gt;    example, a group of Compute instances all running the same application)&lt;br /&gt;  * A set of NSG &#91;SecurityRules&#93;(#/en/iaas/latest/SecurityRule/) that apply to the VNICs in the group&lt;br /&gt;&lt;br /&gt;After creating an NSG, you can add VNICs and security rules to it. For example, when you create&lt;br /&gt;an instance, you can specify one or more NSGs to add the instance to (see&lt;br /&gt;&#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails)). Or you can add an existing&lt;br /&gt;instance to an NSG with &#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;To add security rules to an NSG, see&lt;br /&gt;&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;To list the VNICs in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).&lt;br /&gt;&lt;br /&gt;To list the security rules in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;For more information about network security groups, see&lt;br /&gt;&#91;Network Security Groups&#93;(/iaas/Content/Network/Concepts/networksecuritygroups.htm).&lt;br /&gt;&lt;br /&gt;**Important:** Oracle Cloud Infrastructure Compute service images automatically include firewall rules (for example,&lt;br /&gt;Linux iptables, Windows firewall). If there are issues with some type of access to an instance,&lt;br /&gt;make sure all of the following are set correctly:&lt;br /&gt;&lt;br /&gt;  * Any security rules in any NSGs the instance's VNIC belongs to&lt;br /&gt;  * Any &#91;SecurityLists&#93;(#/en/iaas/latest/SecurityList/) associated with the instance's subnet&lt;br /&gt;  * The instance's OS firewall rules&lt;br /&gt;&lt;br /&gt;To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,&lt;br /&gt;talk to an administrator. If you're an administrator who needs to write policies to give users access, see&lt;br /&gt;&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).&lt;br /&gt;
+A *network security group* (NSG) provides virtual firewall rules for a specific set of<br />&#91;VNICs&#93;(#/en/iaas/latest/Vnic/) in a VCN. Compare NSGs with &#91;SecurityLists&#93;(#/en/iaas/latest/SecurityList/),<br />which provide virtual firewall rules to all the VNICs in a *subnet*.<br /><br />A network security group consists of two items:<br /><br />  * The set of &#91;VNICs&#93;(#/en/iaas/latest/Vnic/) that all have the same security rule needs (for<br />    example, a group of Compute instances all running the same application)<br />  * A set of NSG &#91;SecurityRules&#93;(#/en/iaas/latest/SecurityRule/) that apply to the VNICs in the group<br /><br />After creating an NSG, you can add VNICs and security rules to it. For example, when you create<br />an instance, you can specify one or more NSGs to add the instance to (see<br />&#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails)). Or you can add an existing<br />instance to an NSG with &#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br /><br />To add security rules to an NSG, see<br />&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules).<br /><br />To list the VNICs in an NSG, see<br />&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).<br /><br />To list the security rules in an NSG, see<br />&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).<br /><br />For more information about network security groups, see<br />&#91;Network Security Groups&#93;(/iaas/Content/Network/Concepts/networksecuritygroups.htm).<br /><br />**Important:** Oracle Cloud Infrastructure Compute service images automatically include firewall rules (for example,<br />Linux iptables, Windows firewall). If there are issues with some type of access to an instance,<br />make sure all of the following are set correctly:<br /><br />  * Any security rules in any NSGs the instance's VNIC belongs to<br />  * Any &#91;SecurityLists&#93;(#/en/iaas/latest/SecurityList/) associated with the instance's subnet<br />  * The instance's OS firewall rules<br /><br />To use any of the API operations, you must be authorized in an IAM policy. If you're not authorized,<br />talk to an administrator. If you're an administrator who needs to write policies to give users access, see<br />&#91;Getting Started with Policies&#93;(/iaas/Content/Identity/Concepts/policygetstarted.htm).<br />
 
 <table>
 <thead>
@@ -173,56 +173,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Gets the specified network security group's information.&lt;br /&gt;&lt;br /&gt;To list the VNICs in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).&lt;br /&gt;&lt;br /&gt;To list the security rules in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).&lt;br /&gt;</td>
+    <td>Gets the specified network security group's information.<br /><br />To list the VNICs in an NSG, see<br />&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).<br /><br />To list the security rules in an NSG, see<br />&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).<br /></td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vlanId"><code>vlanId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a>, <a href="#parameter-displayName"><code>displayName</code></a>, <a href="#parameter-sortBy"><code>sortBy</code></a>, <a href="#parameter-sortOrder"><code>sortOrder</code></a>, <a href="#parameter-lifecycleState"><code>lifecycleState</code></a></td>
-    <td>Lists either the network security groups in the specified compartment, or those associated with the specified VLAN.&lt;br /&gt;You must specify either a `vlanId` or a `compartmentId`, but not both. If you specify a `vlanId`, all other parameters are ignored.&lt;br /&gt;</td>
+    <td>Lists either the network security groups in the specified compartment, or those associated with the specified VLAN.<br />You must specify either a `vlanId` or a `compartmentId`, but not both. If you specify a `vlanId`, all other parameters are ignored.<br /></td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-vcnId"><code>vcnId</code></a></td>
     <td><a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Creates a new network security group for the specified VCN.&lt;br /&gt;</td>
+    <td>Creates a new network security group for the specified VCN.<br /></td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Updates the specified network security group.&lt;br /&gt;&lt;br /&gt;To add or remove an existing VNIC from the group, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.&lt;br /&gt;For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).&lt;br /&gt;&lt;br /&gt;To add or remove security rules from the group, use&lt;br /&gt;&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)&lt;br /&gt;or&lt;br /&gt;&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;To edit the contents of existing security rules in the group, use&lt;br /&gt;&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).&lt;br /&gt;</td>
+    <td>Updates the specified network security group.<br /><br />To add or remove an existing VNIC from the group, use<br />&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br /><br />To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.<br />For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).<br /><br />To add or remove security rules from the group, use<br />&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)<br />or<br />&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).<br /><br />To edit the contents of existing security rules in the group, use<br />&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).<br /></td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-if-match"><code>if-match</code></a></td>
-    <td>Deletes the specified network security group. The group must not contain any VNICs.&lt;br /&gt;&lt;br /&gt;To get a list of the VNICs in a network security group, use&lt;br /&gt;&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).&lt;br /&gt;Each returned &#91;NetworkSecurityGroupVnic&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/) object&lt;br /&gt;contains both the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC and the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC's parent resource (for example,&lt;br /&gt;the Compute instance that the VNIC is attached to).&lt;br /&gt;</td>
+    <td>Deletes the specified network security group. The group must not contain any VNICs.<br /><br />To get a list of the VNICs in a network security group, use<br />&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).<br />Each returned &#91;NetworkSecurityGroupVnic&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/) object<br />contains both the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC and the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC's parent resource (for example,<br />the Compute instance that the VNIC is attached to).<br /></td>
 </tr>
 <tr>
     <td><a href="#add_network_security_group_security_rules"><CopyableCode code="add_network_security_group_security_rules" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Adds up to 25 security rules to the specified network security group. Adding more than 25 rules requires multiple operations.&lt;br /&gt;</td>
+    <td>Adds up to 25 security rules to the specified network security group. Adding more than 25 rules requires multiple operations.<br /></td>
 </tr>
 <tr>
     <td><a href="#change_compartment"><CopyableCode code="change_compartment" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a>, <a href="#parameter-compartmentId"><code>compartmentId</code></a></td>
     <td><a href="#parameter-opc-request-id"><code>opc-request-id</code></a>, <a href="#parameter-opc-retry-token"><code>opc-retry-token</code></a></td>
-    <td>Moves a network security group into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;</td>
+    <td>Moves a network security group into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br /></td>
 </tr>
 <tr>
     <td><a href="#remove_network_security_group_security_rules"><CopyableCode code="remove_network_security_group_security_rules" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-networkSecurityGroupId"><code>networkSecurityGroupId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td></td>
-    <td>Removes one or more security rules from the specified network security group.&lt;br /&gt;</td>
+    <td>Removes one or more security rules from the specified network security group.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -324,7 +324,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the specified network security group's information.&lt;br /&gt;&lt;br /&gt;To list the VNICs in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).&lt;br /&gt;&lt;br /&gt;To list the security rules in an NSG, see&lt;br /&gt;&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).&lt;br /&gt;
+Gets the specified network security group's information.<br /><br />To list the VNICs in an NSG, see<br />&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).<br /><br />To list the security rules in an NSG, see<br />&#91;ListNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/ListNetworkSecurityGroupSecurityRules).<br />
 
 ```sql
 SELECT
@@ -344,7 +344,7 @@ AND region = '{{ region }}' -- required
 </TabItem>
 <TabItem value="list">
 
-Lists either the network security groups in the specified compartment, or those associated with the specified VLAN.&lt;br /&gt;You must specify either a `vlanId` or a `compartmentId`, but not both. If you specify a `vlanId`, all other parameters are ignored.&lt;br /&gt;
+Lists either the network security groups in the specified compartment, or those associated with the specified VLAN.<br />You must specify either a `vlanId` or a `compartmentId`, but not both. If you specify a `vlanId`, all other parameters are ignored.<br />
 
 ```sql
 SELECT
@@ -384,7 +384,7 @@ AND lifecycleState = '{{ lifecycleState }}'
 >
 <TabItem value="create">
 
-Creates a new network security group for the specified VCN.&lt;br /&gt;
+Creates a new network security group for the specified VCN.<br />
 
 ```sql
 INSERT INTO oci.network.network_security_groups (
@@ -471,7 +471,7 @@ vcnId
 >
 <TabItem value="replace">
 
-Updates the specified network security group.&lt;br /&gt;&lt;br /&gt;To add or remove an existing VNIC from the group, use&lt;br /&gt;&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).&lt;br /&gt;&lt;br /&gt;To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.&lt;br /&gt;For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).&lt;br /&gt;&lt;br /&gt;To add or remove security rules from the group, use&lt;br /&gt;&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)&lt;br /&gt;or&lt;br /&gt;&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).&lt;br /&gt;&lt;br /&gt;To edit the contents of existing security rules in the group, use&lt;br /&gt;&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).&lt;br /&gt;
+Updates the specified network security group.<br /><br />To add or remove an existing VNIC from the group, use<br />&#91;UpdateVnic&#93;(#/en/iaas/latest/Vnic/UpdateVnic).<br /><br />To add a VNIC to the group *when you create the VNIC*, specify the NSG's &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) during creation.<br />For example, see the `nsgIds` attribute in &#91;CreateVnicDetails&#93;(#/en/iaas/latest/datatypes/CreateVnicDetails).<br /><br />To add or remove security rules from the group, use<br />&#91;AddNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/AddNetworkSecurityGroupSecurityRules)<br />or<br />&#91;RemoveNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/RemoveNetworkSecurityGroupSecurityRules).<br /><br />To edit the contents of existing security rules in the group, use<br />&#91;UpdateNetworkSecurityGroupSecurityRules&#93;(#/en/iaas/latest/SecurityRule/UpdateNetworkSecurityGroupSecurityRules).<br />
 
 ```sql
 REPLACE oci.network.network_security_groups
@@ -507,7 +507,7 @@ vcnId;
 >
 <TabItem value="delete">
 
-Deletes the specified network security group. The group must not contain any VNICs.&lt;br /&gt;&lt;br /&gt;To get a list of the VNICs in a network security group, use&lt;br /&gt;&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).&lt;br /&gt;Each returned &#91;NetworkSecurityGroupVnic&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/) object&lt;br /&gt;contains both the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC and the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC's parent resource (for example,&lt;br /&gt;the Compute instance that the VNIC is attached to).&lt;br /&gt;
+Deletes the specified network security group. The group must not contain any VNICs.<br /><br />To get a list of the VNICs in a network security group, use<br />&#91;ListNetworkSecurityGroupVnics&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/ListNetworkSecurityGroupVnics).<br />Each returned &#91;NetworkSecurityGroupVnic&#93;(#/en/iaas/latest/NetworkSecurityGroupVnic/) object<br />contains both the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC and the &#91;OCID&#93;(/iaas/Content/General/Concepts/identifiers.htm) of the VNIC's parent resource (for example,<br />the Compute instance that the VNIC is attached to).<br />
 
 ```sql
 DELETE FROM oci.network.network_security_groups
@@ -532,7 +532,7 @@ AND if-match = '{{ if-match }}'
 >
 <TabItem value="add_network_security_group_security_rules">
 
-Adds up to 25 security rules to the specified network security group. Adding more than 25 rules requires multiple operations.&lt;br /&gt;
+Adds up to 25 security rules to the specified network security group. Adding more than 25 rules requires multiple operations.<br />
 
 ```sql
 EXEC oci.network.network_security_groups.add_network_security_group_security_rules 
@@ -547,7 +547,7 @@ EXEC oci.network.network_security_groups.add_network_security_group_security_rul
 </TabItem>
 <TabItem value="change_compartment">
 
-Moves a network security group into a different compartment within the same tenancy. For&lt;br /&gt;information about moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).&lt;br /&gt;
+Moves a network security group into a different compartment within the same tenancy. For<br />information about moving resources between compartments, see &#91;Moving Resources to a Different Compartment&#93;(/iaas/Content/Identity/Tasks/managingcompartments.htm#moveRes).<br />
 
 ```sql
 EXEC oci.network.network_security_groups.change_compartment 
@@ -564,7 +564,7 @@ EXEC oci.network.network_security_groups.change_compartment
 </TabItem>
 <TabItem value="remove_network_security_group_security_rules">
 
-Removes one or more security rules from the specified network security group.&lt;br /&gt;
+Removes one or more security rules from the specified network security group.<br />
 
 ```sql
 EXEC oci.network.network_security_groups.remove_network_security_group_security_rules 

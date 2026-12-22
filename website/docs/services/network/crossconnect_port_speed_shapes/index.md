@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-An individual port speed level for cross-connects.&lt;br /&gt;
+An individual port speed level for cross-connects.<br />
 
 <table>
 <thead>
@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-compartmentId"><code>compartmentId</code></a>, <a href="#parameter-region"><code>region</code></a></td>
     <td><a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-page"><code>page</code></a></td>
-    <td>Lists the available port speeds for cross-connects. You need this information&lt;br /&gt;so you can specify your desired port speed (that is, shape) when you create a&lt;br /&gt;cross-connect.&lt;br /&gt;</td>
+    <td>Lists the available port speeds for cross-connects. You need this information<br />so you can specify your desired port speed (that is, shape) when you create a<br />cross-connect.<br /></td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Lists the available port speeds for cross-connects. You need this information&lt;br /&gt;so you can specify your desired port speed (that is, shape) when you create a&lt;br /&gt;cross-connect.&lt;br /&gt;
+Lists the available port speeds for cross-connects. You need this information<br />so you can specify your desired port speed (that is, shape) when you create a<br />cross-connect.<br />
 
 ```sql
 SELECT
